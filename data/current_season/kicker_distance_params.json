@@ -1,0 +1,1014 @@
+{
+  "_model": "career attempt-distance profile shrunk to a league prior, then league make rates by bucket -> expected yards per made FG",
+  "_seasons": "2021-2025",
+  "_source": "pro-football-reference season kicking pages",
+  "_caveat": "bucket midpoints compress within-bucket spread, so per-kicker deltas are a floor; persistence may be situational rather than physical, so treat a kicker who changed teams as unknown",
+  "shrink_pseudo_attempts": 114,
+  "bucket_midpoints": {
+    "0_19": 17.0,
+    "20_29": 24.5,
+    "30_39": 34.5,
+    "40_49": 44.5,
+    "50_plus": 53.0
+  },
+  "league_attempt_share": {
+    "0_19": 0.0022,
+    "20_29": 0.2169,
+    "30_39": 0.28,
+    "40_49": 0.2802,
+    "50_plus": 0.2207
+  },
+  "league_make_rate": {
+    "0_19": 1.0,
+    "20_29": 0.9802,
+    "30_39": 0.9339,
+    "40_49": 0.7984,
+    "50_plus": 0.6864
+  },
+  "league_yards_per_made_fg": 37.87,
+  "league_made_share": {
+    "0_19": 0.0026,
+    "20_29": 0.2497,
+    "30_39": 0.3071,
+    "40_49": 0.2627,
+    "50_plus": 0.1779
+  },
+  "kickers": {
+    "Austin Seibert": {
+      "career_attempts": 48,
+      "seasons": 4,
+      "teams": [
+        "DET",
+        "NYJ",
+        "WAS"
+      ],
+      "yards_per_made_fg": 37.88,
+      "made_share": {
+        "0_19": 0.0019,
+        "20_29": 0.2466,
+        "30_39": 0.3038,
+        "40_49": 0.283,
+        "50_plus": 0.1649
+      },
+      "shrink_weight": 0.296
+    },
+    "Brandon McManus": {
+      "career_attempts": 155,
+      "seasons": 5,
+      "teams": [
+        "DEN",
+        "GNB",
+        "JAX"
+      ],
+      "yards_per_made_fg": 38.18,
+      "made_share": {
+        "0_19": 0.0011,
+        "20_29": 0.2527,
+        "30_39": 0.2907,
+        "40_49": 0.2591,
+        "50_plus": 0.1963
+      },
+      "shrink_weight": 0.576
+    },
+    "Brett Maher": {
+      "career_attempts": 73,
+      "seasons": 3,
+      "teams": [
+        "DAL",
+        "LAR",
+        "NOR"
+      ],
+      "yards_per_made_fg": 38.11,
+      "made_share": {
+        "0_19": 0.0016,
+        "20_29": 0.2518,
+        "30_39": 0.294,
+        "40_49": 0.2615,
+        "50_plus": 0.1911
+      },
+      "shrink_weight": 0.39
+    },
+    "Brian Johnson": {
+      "career_attempts": 10,
+      "seasons": 1,
+      "teams": [
+        "2TM"
+      ],
+      "yards_per_made_fg": 37.32,
+      "made_share": {
+        "0_19": 0.0024,
+        "20_29": 0.2742,
+        "30_39": 0.3069,
+        "40_49": 0.2475,
+        "50_plus": 0.169
+      },
+      "shrink_weight": 0.081
+    },
+    "Cairo Santos": {
+      "career_attempts": 146,
+      "seasons": 5,
+      "teams": [
+        "CHI"
+      ],
+      "yards_per_made_fg": 38.19,
+      "made_share": {
+        "0_19": 0.0012,
+        "20_29": 0.2432,
+        "30_39": 0.2875,
+        "40_49": 0.2965,
+        "50_plus": 0.1716
+      },
+      "shrink_weight": 0.561
+    },
+    "Chase McLaughlin": {
+      "career_attempts": 158,
+      "seasons": 5,
+      "teams": [
+        "CLE",
+        "IND",
+        "TAM"
+      ],
+      "yards_per_made_fg": 38.26,
+      "made_share": {
+        "0_19": 0.0011,
+        "20_29": 0.2547,
+        "30_39": 0.2922,
+        "40_49": 0.2395,
+        "50_plus": 0.2125
+      },
+      "shrink_weight": 0.581
+    },
+    "Chris Boswell": {
+      "career_attempts": 175,
+      "seasons": 5,
+      "teams": [
+        "PIT"
+      ],
+      "yards_per_made_fg": 38.67,
+      "made_share": {
+        "0_19": 0.0011,
+        "20_29": 0.2492,
+        "30_39": 0.2651,
+        "40_49": 0.2694,
+        "50_plus": 0.2153
+      },
+      "shrink_weight": 0.605
+    },
+    "Daniel Carlson": {
+      "career_attempts": 177,
+      "seasons": 5,
+      "teams": [
+        "LVR"
+      ],
+      "yards_per_made_fg": 37.57,
+      "made_share": {
+        "0_19": 0.001,
+        "20_29": 0.2753,
+        "30_39": 0.2969,
+        "40_49": 0.241,
+        "50_plus": 0.1857
+      },
+      "shrink_weight": 0.608
+    },
+    "Dustin Hopkins": {
+      "career_attempts": 107,
+      "seasons": 4,
+      "teams": [
+        "2TM",
+        "CLE",
+        "LAC"
+      ],
+      "yards_per_made_fg": 37.99,
+      "made_share": {
+        "0_19": 0.0067,
+        "20_29": 0.2438,
+        "30_39": 0.2879,
+        "40_49": 0.2929,
+        "50_plus": 0.1687
+      },
+      "shrink_weight": 0.484
+    },
+    "Eddy Pi\u00f1eiro": {
+      "career_attempts": 127,
+      "seasons": 5,
+      "teams": [
+        "CAR",
+        "NYJ",
+        "SFO"
+      ],
+      "yards_per_made_fg": 37.92,
+      "made_share": {
+        "0_19": 0.0012,
+        "20_29": 0.2223,
+        "30_39": 0.335,
+        "40_49": 0.2943,
+        "50_plus": 0.1471
+      },
+      "shrink_weight": 0.527
+    },
+    "Evan McPherson": {
+      "career_attempts": 143,
+      "seasons": 5,
+      "teams": [
+        "CIN"
+      ],
+      "yards_per_made_fg": 38.96,
+      "made_share": {
+        "0_19": 0.0058,
+        "20_29": 0.2311,
+        "30_39": 0.2601,
+        "40_49": 0.2855,
+        "50_plus": 0.2174
+      },
+      "shrink_weight": 0.556
+    },
+    "Graham Gano": {
+      "career_attempts": 103,
+      "seasons": 5,
+      "teams": [
+        "NYG"
+      ],
+      "yards_per_made_fg": 38.6,
+      "made_share": {
+        "0_19": 0.0014,
+        "20_29": 0.2069,
+        "30_39": 0.3354,
+        "40_49": 0.2651,
+        "50_plus": 0.1913
+      },
+      "shrink_weight": 0.474
+    },
+    "Greg Joseph": {
+      "career_attempts": 121,
+      "seasons": 4,
+      "teams": [
+        "3TM",
+        "MIN"
+      ],
+      "yards_per_made_fg": 37.59,
+      "made_share": {
+        "0_19": 0.0063,
+        "20_29": 0.2677,
+        "30_39": 0.2932,
+        "40_49": 0.2508,
+        "50_plus": 0.1821
+      },
+      "shrink_weight": 0.515
+    },
+    "Greg Zuerlein": {
+      "career_attempts": 125,
+      "seasons": 4,
+      "teams": [
+        "DAL",
+        "NYJ"
+      ],
+      "yards_per_made_fg": 37.97,
+      "made_share": {
+        "0_19": 0.0013,
+        "20_29": 0.2246,
+        "30_39": 0.3384,
+        "40_49": 0.2737,
+        "50_plus": 0.1621
+      },
+      "shrink_weight": 0.523
+    },
+    "Harrison Butker": {
+      "career_attempts": 150,
+      "seasons": 5,
+      "teams": [
+        "KAN"
+      ],
+      "yards_per_made_fg": 37.32,
+      "made_share": {
+        "0_19": 0.01,
+        "20_29": 0.2589,
+        "30_39": 0.3259,
+        "40_49": 0.2257,
+        "50_plus": 0.1796
+      },
+      "shrink_weight": 0.568
+    },
+    "Jake Elliott": {
+      "career_attempts": 151,
+      "seasons": 5,
+      "teams": [
+        "PHI"
+      ],
+      "yards_per_made_fg": 37.72,
+      "made_share": {
+        "0_19": 0.0011,
+        "20_29": 0.2545,
+        "30_39": 0.3134,
+        "40_49": 0.2575,
+        "50_plus": 0.1735
+      },
+      "shrink_weight": 0.57
+    },
+    "Jason Myers": {
+      "career_attempts": 180,
+      "seasons": 5,
+      "teams": [
+        "SEA"
+      ],
+      "yards_per_made_fg": 38.4,
+      "made_share": {
+        "0_19": 0.001,
+        "20_29": 0.2112,
+        "30_39": 0.3442,
+        "40_49": 0.2559,
+        "50_plus": 0.1876
+      },
+      "shrink_weight": 0.612
+    },
+    "Jason Sanders": {
+      "career_attempts": 132,
+      "seasons": 4,
+      "teams": [
+        "MIA"
+      ],
+      "yards_per_made_fg": 38.37,
+      "made_share": {
+        "0_19": 0.0012,
+        "20_29": 0.2342,
+        "30_39": 0.3047,
+        "40_49": 0.2682,
+        "50_plus": 0.1918
+      },
+      "shrink_weight": 0.536
+    },
+    "Joey Slye": {
+      "career_attempts": 147,
+      "seasons": 5,
+      "teams": [
+        "3TM",
+        "NWE",
+        "TEN",
+        "WAS"
+      ],
+      "yards_per_made_fg": 38.19,
+      "made_share": {
+        "0_19": 0.0057,
+        "20_29": 0.2518,
+        "30_39": 0.2788,
+        "40_49": 0.2673,
+        "50_plus": 0.1963
+      },
+      "shrink_weight": 0.563
+    },
+    "Justin Tucker": {
+      "career_attempts": 147,
+      "seasons": 4,
+      "teams": [
+        "BAL"
+      ],
+      "yards_per_made_fg": 37.98,
+      "made_share": {
+        "0_19": 0.0012,
+        "20_29": 0.2598,
+        "30_39": 0.2904,
+        "40_49": 0.2592,
+        "50_plus": 0.1894
+      },
+      "shrink_weight": 0.563
+    },
+    "Ka'imi Fairbairn": {
+      "career_attempts": 168,
+      "seasons": 5,
+      "teams": [
+        "HOU"
+      ],
+      "yards_per_made_fg": 38.0,
+      "made_share": {
+        "0_19": 0.0011,
+        "20_29": 0.2612,
+        "30_39": 0.3004,
+        "40_49": 0.2302,
+        "50_plus": 0.2071
+      },
+      "shrink_weight": 0.595
+    },
+    "Mason Crosby": {
+      "career_attempts": 70,
+      "seasons": 3,
+      "teams": [
+        "GNB",
+        "NYG"
+      ],
+      "yards_per_made_fg": 36.87,
+      "made_share": {
+        "0_19": 0.0016,
+        "20_29": 0.2823,
+        "30_39": 0.323,
+        "40_49": 0.2411,
+        "50_plus": 0.152
+      },
+      "shrink_weight": 0.38
+    },
+    "Matt Ammendola": {
+      "career_attempts": 35,
+      "seasons": 3,
+      "teams": [
+        "2TM",
+        "HOU",
+        "NYJ"
+      ],
+      "yards_per_made_fg": 37.15,
+      "made_share": {
+        "0_19": 0.0098,
+        "20_29": 0.266,
+        "30_39": 0.3132,
+        "40_49": 0.2492,
+        "50_plus": 0.1618
+      },
+      "shrink_weight": 0.235
+    },
+    "Matt Gay": {
+      "career_attempts": 165,
+      "seasons": 5,
+      "teams": [
+        "2TM",
+        "IND",
+        "LAR"
+      ],
+      "yards_per_made_fg": 37.91,
+      "made_share": {
+        "0_19": 0.0011,
+        "20_29": 0.2552,
+        "30_39": 0.3187,
+        "40_49": 0.222,
+        "50_plus": 0.2031
+      },
+      "shrink_weight": 0.591
+    },
+    "Matt Prater": {
+      "career_attempts": 121,
+      "seasons": 5,
+      "teams": [
+        "ARI",
+        "BUF"
+      ],
+      "yards_per_made_fg": 38.15,
+      "made_share": {
+        "0_19": 0.0013,
+        "20_29": 0.2345,
+        "30_39": 0.3272,
+        "40_49": 0.2438,
+        "50_plus": 0.1932
+      },
+      "shrink_weight": 0.515
+    },
+    "Matthew Wright": {
+      "career_attempts": 64,
+      "seasons": 5,
+      "teams": [
+        "2TM",
+        "3TM",
+        "CAR",
+        "JAX"
+      ],
+      "yards_per_made_fg": 37.74,
+      "made_share": {
+        "0_19": 0.0017,
+        "20_29": 0.2365,
+        "30_39": 0.3369,
+        "40_49": 0.2619,
+        "50_plus": 0.1631
+      },
+      "shrink_weight": 0.359
+    },
+    "Michael Badgley": {
+      "career_attempts": 66,
+      "seasons": 4,
+      "teams": [
+        "2TM",
+        "DET"
+      ],
+      "yards_per_made_fg": 37.84,
+      "made_share": {
+        "0_19": 0.0017,
+        "20_29": 0.234,
+        "30_39": 0.3151,
+        "40_49": 0.3058,
+        "50_plus": 0.1435
+      },
+      "shrink_weight": 0.366
+    },
+    "Nick Folk": {
+      "career_attempts": 157,
+      "seasons": 5,
+      "teams": [
+        "NWE",
+        "NYJ",
+        "TEN"
+      ],
+      "yards_per_made_fg": 37.71,
+      "made_share": {
+        "0_19": 0.0054,
+        "20_29": 0.262,
+        "30_39": 0.2868,
+        "40_49": 0.2729,
+        "50_plus": 0.1729
+      },
+      "shrink_weight": 0.579
+    },
+    "Randy Bullock": {
+      "career_attempts": 57,
+      "seasons": 3,
+      "teams": [
+        "NYG",
+        "TEN"
+      ],
+      "yards_per_made_fg": 37.72,
+      "made_share": {
+        "0_19": 0.0017,
+        "20_29": 0.2324,
+        "30_39": 0.3245,
+        "40_49": 0.3048,
+        "50_plus": 0.1366
+      },
+      "shrink_weight": 0.333
+    },
+    "Riley Patterson": {
+      "career_attempts": 103,
+      "seasons": 5,
+      "teams": [
+        "2TM",
+        "3TM",
+        "DET",
+        "JAX",
+        "MIA"
+      ],
+      "yards_per_made_fg": 37.47,
+      "made_share": {
+        "0_19": 0.0014,
+        "20_29": 0.2296,
+        "30_39": 0.3596,
+        "40_49": 0.2691,
+        "50_plus": 0.1403
+      },
+      "shrink_weight": 0.474
+    },
+    "Robbie Gould": {
+      "career_attempts": 55,
+      "seasons": 2,
+      "teams": [
+        "SFO"
+      ],
+      "yards_per_made_fg": 37.03,
+      "made_share": {
+        "0_19": 0.0018,
+        "20_29": 0.302,
+        "30_39": 0.2633,
+        "40_49": 0.2856,
+        "50_plus": 0.1474
+      },
+      "shrink_weight": 0.325
+    },
+    "Rodrigo Blankenship": {
+      "career_attempts": 19,
+      "seasons": 2,
+      "teams": [
+        "2TM",
+        "IND"
+      ],
+      "yards_per_made_fg": 37.74,
+      "made_share": {
+        "0_19": 0.0023,
+        "20_29": 0.2568,
+        "30_39": 0.2956,
+        "40_49": 0.281,
+        "50_plus": 0.1643
+      },
+      "shrink_weight": 0.143
+    },
+    "Ryan Succop": {
+      "career_attempts": 68,
+      "seasons": 2,
+      "teams": [
+        "TAM"
+      ],
+      "yards_per_made_fg": 36.99,
+      "made_share": {
+        "0_19": 0.0016,
+        "20_29": 0.2924,
+        "30_39": 0.2857,
+        "40_49": 0.2749,
+        "50_plus": 0.1453
+      },
+      "shrink_weight": 0.373
+    },
+    "Tyler Bass": {
+      "career_attempts": 121,
+      "seasons": 4,
+      "teams": [
+        "BUF"
+      ],
+      "yards_per_made_fg": 37.03,
+      "made_share": {
+        "0_19": 0.0013,
+        "20_29": 0.2645,
+        "30_39": 0.3358,
+        "40_49": 0.2557,
+        "50_plus": 0.1427
+      },
+      "shrink_weight": 0.515
+    },
+    "Younghoe Koo": {
+      "career_attempts": 146,
+      "seasons": 5,
+      "teams": [
+        "2TM",
+        "ATL"
+      ],
+      "yards_per_made_fg": 37.76,
+      "made_share": {
+        "0_19": 0.0057,
+        "20_29": 0.2646,
+        "30_39": 0.2825,
+        "40_49": 0.2668,
+        "50_plus": 0.1804
+      },
+      "shrink_weight": 0.561
+    },
+    "Zane Gonzalez": {
+      "career_attempts": 51,
+      "seasons": 3,
+      "teams": [
+        "ATL",
+        "CAR",
+        "WAS"
+      ],
+      "yards_per_made_fg": 39.08,
+      "made_share": {
+        "0_19": 0.0019,
+        "20_29": 0.2251,
+        "30_39": 0.2563,
+        "40_49": 0.3173,
+        "50_plus": 0.1995
+      },
+      "shrink_weight": 0.309
+    },
+    "Cade York": {
+      "career_attempts": 45,
+      "seasons": 2,
+      "teams": [
+        "2TM",
+        "CLE"
+      ],
+      "yards_per_made_fg": 37.68,
+      "made_share": {
+        "0_19": 0.0019,
+        "20_29": 0.2506,
+        "30_39": 0.3225,
+        "40_49": 0.2524,
+        "50_plus": 0.1726
+      },
+      "shrink_weight": 0.283
+    },
+    "Cameron Dicker": {
+      "career_attempts": 138,
+      "seasons": 4,
+      "teams": [
+        "2TM",
+        "LAC"
+      ],
+      "yards_per_made_fg": 37.69,
+      "made_share": {
+        "0_19": 0.0058,
+        "20_29": 0.2493,
+        "30_39": 0.3078,
+        "40_49": 0.2706,
+        "50_plus": 0.1664
+      },
+      "shrink_weight": 0.547
+    },
+    "Wil Lutz": {
+      "career_attempts": 131,
+      "seasons": 4,
+      "teams": [
+        "DEN",
+        "NOR"
+      ],
+      "yards_per_made_fg": 37.25,
+      "made_share": {
+        "0_19": 0.0012,
+        "20_29": 0.2497,
+        "30_39": 0.3583,
+        "40_49": 0.2307,
+        "50_plus": 0.16
+      },
+      "shrink_weight": 0.534
+    },
+    "Anders Carlson": {
+      "career_attempts": 48,
+      "seasons": 2,
+      "teams": [
+        "2TM",
+        "GNB"
+      ],
+      "yards_per_made_fg": 37.83,
+      "made_share": {
+        "0_19": 0.0019,
+        "20_29": 0.2391,
+        "30_39": 0.3235,
+        "40_49": 0.271,
+        "50_plus": 0.1646
+      },
+      "shrink_weight": 0.296
+    },
+    "Blake Grupe": {
+      "career_attempts": 105,
+      "seasons": 3,
+      "teams": [
+        "2TM",
+        "NOR"
+      ],
+      "yards_per_made_fg": 37.81,
+      "made_share": {
+        "0_19": 0.0014,
+        "20_29": 0.2616,
+        "30_39": 0.3053,
+        "40_49": 0.2397,
+        "50_plus": 0.1921
+      },
+      "shrink_weight": 0.479
+    },
+    "Brandon Aubrey": {
+      "career_attempts": 127,
+      "seasons": 3,
+      "teams": [
+        "DAL"
+      ],
+      "yards_per_made_fg": 38.96,
+      "made_share": {
+        "0_19": 0.0013,
+        "20_29": 0.2319,
+        "30_39": 0.2866,
+        "40_49": 0.2451,
+        "50_plus": 0.2352
+      },
+      "shrink_weight": 0.527
+    },
+    "Chad Ryland": {
+      "career_attempts": 90,
+      "seasons": 3,
+      "teams": [
+        "ARI",
+        "NWE"
+      ],
+      "yards_per_made_fg": 38.29,
+      "made_share": {
+        "0_19": 0.0015,
+        "20_29": 0.2249,
+        "30_39": 0.3123,
+        "40_49": 0.2902,
+        "50_plus": 0.1711
+      },
+      "shrink_weight": 0.441
+    },
+    "Jake Moody": {
+      "career_attempts": 82,
+      "seasons": 3,
+      "teams": [
+        "3TM",
+        "SFO"
+      ],
+      "yards_per_made_fg": 37.26,
+      "made_share": {
+        "0_19": 0.0015,
+        "20_29": 0.2782,
+        "30_39": 0.2995,
+        "40_49": 0.2609,
+        "50_plus": 0.1599
+      },
+      "shrink_weight": 0.418
+    },
+    "Lucas Havrisik": {
+      "career_attempts": 24,
+      "seasons": 2,
+      "teams": [
+        "GNB",
+        "LAR"
+      ],
+      "yards_per_made_fg": 37.52,
+      "made_share": {
+        "0_19": 0.0022,
+        "20_29": 0.2721,
+        "30_39": 0.2924,
+        "40_49": 0.2636,
+        "50_plus": 0.1697
+      },
+      "shrink_weight": 0.174
+    },
+    "Brayden Narveson": {
+      "career_attempts": 18,
+      "seasons": 1,
+      "teams": [
+        "2TM"
+      ],
+      "yards_per_made_fg": 37.81,
+      "made_share": {
+        "0_19": 0.0023,
+        "20_29": 0.2501,
+        "30_39": 0.2979,
+        "40_49": 0.2902,
+        "50_plus": 0.1595
+      },
+      "shrink_weight": 0.136
+    },
+    "Cam Little": {
+      "career_attempts": 63,
+      "seasons": 2,
+      "teams": [
+        "JAX"
+      ],
+      "yards_per_made_fg": 38.2,
+      "made_share": {
+        "0_19": 0.0017,
+        "20_29": 0.2466,
+        "30_39": 0.2922,
+        "40_49": 0.2712,
+        "50_plus": 0.1884
+      },
+      "shrink_weight": 0.356
+    },
+    "Jake Bates": {
+      "career_attempts": 63,
+      "seasons": 2,
+      "teams": [
+        "DET"
+      ],
+      "yards_per_made_fg": 38.56,
+      "made_share": {
+        "0_19": 0.0017,
+        "20_29": 0.2211,
+        "30_39": 0.3117,
+        "40_49": 0.2719,
+        "50_plus": 0.1935
+      },
+      "shrink_weight": 0.356
+    },
+    "John Parker Romo": {
+      "career_attempts": 26,
+      "seasons": 2,
+      "teams": [
+        "ATL",
+        "MIN"
+      ],
+      "yards_per_made_fg": 37.61,
+      "made_share": {
+        "0_19": 0.0021,
+        "20_29": 0.2431,
+        "30_39": 0.3343,
+        "40_49": 0.2593,
+        "50_plus": 0.1612
+      },
+      "shrink_weight": 0.186
+    },
+    "Joshua Karty": {
+      "career_attempts": 49,
+      "seasons": 2,
+      "teams": [
+        "LAR"
+      ],
+      "yards_per_made_fg": 37.18,
+      "made_share": {
+        "0_19": 0.0018,
+        "20_29": 0.2783,
+        "30_39": 0.3131,
+        "40_49": 0.2393,
+        "50_plus": 0.1676
+      },
+      "shrink_weight": 0.3
+    },
+    "Spencer Shrader": {
+      "career_attempts": 19,
+      "seasons": 2,
+      "teams": [
+        "3TM",
+        "IND"
+      ],
+      "yards_per_made_fg": 37.27,
+      "made_share": {
+        "0_19": 0.0022,
+        "20_29": 0.2726,
+        "30_39": 0.3103,
+        "40_49": 0.2515,
+        "50_plus": 0.1634
+      },
+      "shrink_weight": 0.143
+    },
+    "Will Reichard": {
+      "career_attempts": 65,
+      "seasons": 2,
+      "teams": [
+        "MIN"
+      ],
+      "yards_per_made_fg": 38.73,
+      "made_share": {
+        "0_19": 0.0017,
+        "20_29": 0.2328,
+        "30_39": 0.2974,
+        "40_49": 0.2438,
+        "50_plus": 0.2243
+      },
+      "shrink_weight": 0.363
+    },
+    "Andre Szmyt": {
+      "career_attempts": 27,
+      "seasons": 1,
+      "teams": [
+        "CLE"
+      ],
+      "yards_per_made_fg": 37.93,
+      "made_share": {
+        "0_19": 0.0021,
+        "20_29": 0.2344,
+        "30_39": 0.3335,
+        "40_49": 0.2521,
+        "50_plus": 0.178
+      },
+      "shrink_weight": 0.191
+    },
+    "Andres Borregales": {
+      "career_attempts": 32,
+      "seasons": 1,
+      "teams": [
+        "NWE"
+      ],
+      "yards_per_made_fg": 37.48,
+      "made_share": {
+        "0_19": 0.018,
+        "20_29": 0.2412,
+        "30_39": 0.306,
+        "40_49": 0.2745,
+        "50_plus": 0.1603
+      },
+      "shrink_weight": 0.219
+    },
+    "Charlie Smyth": {
+      "career_attempts": 16,
+      "seasons": 1,
+      "teams": [
+        "NOR"
+      ],
+      "yards_per_made_fg": 38.45,
+      "made_share": {
+        "0_19": 0.0023,
+        "20_29": 0.2295,
+        "30_39": 0.3052,
+        "40_49": 0.2683,
+        "50_plus": 0.1946
+      },
+      "shrink_weight": 0.123
+    },
+    "Harrison Mevis": {
+      "career_attempts": 13,
+      "seasons": 1,
+      "teams": [
+        "LAR"
+      ],
+      "yards_per_made_fg": 37.81,
+      "made_share": {
+        "0_19": 0.0024,
+        "20_29": 0.251,
+        "30_39": 0.3011,
+        "40_49": 0.2797,
+        "50_plus": 0.1658
+      },
+      "shrink_weight": 0.102
+    },
+    "Ryan Fitzgerald": {
+      "career_attempts": 29,
+      "seasons": 1,
+      "teams": [
+        "CAR"
+      ],
+      "yards_per_made_fg": 37.81,
+      "made_share": {
+        "0_19": 0.0021,
+        "20_29": 0.247,
+        "30_39": 0.3133,
+        "40_49": 0.268,
+        "50_plus": 0.1697
+      },
+      "shrink_weight": 0.203
+    },
+    "Tyler Loop": {
+      "career_attempts": 34,
+      "seasons": 1,
+      "teams": [
+        "BAL"
+      ],
+      "yards_per_made_fg": 37.27,
+      "made_share": {
+        "0_19": 0.002,
+        "20_29": 0.2679,
+        "30_39": 0.3154,
+        "40_49": 0.2572,
+        "50_plus": 0.1575
+      },
+      "shrink_weight": 0.23
+    }
+  }
+}

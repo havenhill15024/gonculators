@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Gonculators</title>
+<meta name="theme-color" content="#14281d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Gonculators">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root {
+    --field: #14281d;
+    --field-2: #1d3a2a;
+    --chalk: #f4f1e8;
+    --ink: #1b1f1c;
+    --muted: #6b726d;
+    --line: #e3dfd3;
+    --card: #ffffff;
+    --gold: #c9a227;
+    --good: #2f7d4f;
+    --warn: #a8641b;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--chalk); color: var(--ink);
+    font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  header {
+    background: linear-gradient(180deg, var(--field) 0%, var(--field-2) 100%);
+    color: #fff; padding: calc(env(safe-area-inset-top) + 18px) 18px 22px;
+    position: relative; overflow: hidden;
+  }
+  /* yard lines */
+  header::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: repeating-linear-gradient(90deg, transparent 0 47px, rgba(255,255,255,.06) 47px 49px);
+  }
+  header .eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+  header h1 { margin: 4px 0 6px; font-size: 28px; letter-spacing: -.01em; }
+  header .sub { font-size: 15px; opacity: .85; }
+  main { padding: 14px 14px calc(env(safe-area-inset-bottom) + 28px); max-width: 640px; margin: 0 auto; }
+  section { background: var(--card); border-radius: var(--radius); margin: 0 0 14px; box-shadow: 0 1px 2px rgba(0,0,0,.06); overflow: hidden; }
+  section h2 { margin: 0; padding: 14px 16px 10px; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; align-items: baseline; }
+  section h2 .right { letter-spacing: 0; text-transform: none; font-size: 13px; color: var(--ink); font-weight: 600; }
+  .row { display: grid; grid-template-columns: 52px 1fr auto; gap: 10px; align-items: center; padding: 11px 16px; border-top: 1px solid var(--line); }
+  .slot { font-size: 12px; font-weight: 700; text-align: center; padding: 5px 0; border-radius: 8px; background: #edf3ee; color: var(--field); }
+  .who .name { font-weight: 600; }
+  .who .meta { font-size: 13px; color: var(--muted); }
+  .pts { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 17px; text-align: right; }
+  .pts small { display: block; font-size: 11px; font-weight: 500; color: var(--muted); }
+  .note { grid-column: 2 / 4; font-size: 13px; color: var(--warn); margin-top: -4px; }
+  .muted { color: var(--muted); }
+  .tag.inj { background: #fbe3df; color: #9a3b2f; }
+  .tag.q { background: #fdf0d2; color: #8a5a00; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 99px; background: #f3e9d6; color: var(--warn); margin-left: 4px; vertical-align: 1px; }
+  .pick { padding: 14px 16px; border-top: 1px solid var(--line); }
+  .pick .line { display: flex; gap: 10px; align-items: baseline; }
+  .pick .verb { font-size: 12px; font-weight: 800; letter-spacing: .06em; width: 44px; flex: none; }
+  .pick .add { color: var(--good); }
+  .pick .drop { color: #9a3b2f; }
+  .pick .why { font-size: 14px; color: var(--muted); margin: 6px 0 0 54px; }
+  .empty { padding: 4px 16px 16px; color: var(--muted); }
+  .last { display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; padding: 4px 8px 16px; }
+  .last .big { font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .last .lbl { font-size: 12px; color: var(--muted); }
+  footer { text-align: center; font-size: 12px; color: var(--muted); padding: 4px 18px 10px; }
+  .err { margin: 20px; padding: 16px; background: #fff3f0; border-radius: var(--radius); color: #7a2a1f; }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Haven Hill FFL</div>
+  <h1 id="team">The Gonculators</h1>
+  <div class="sub" id="sub">Loading…</div>
+</header>
+<main id="app"></main>
+<footer id="foot"></footer>
+
+<script>
+// Everything on this page is worked out ahead of time by the nightly build
+// (scripts/build_season.mjs). This file only lays it out. If a number looks
+// wrong, the fix belongs in the builder, not here.
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const pts = v => (v == null ? '' : Number(v).toFixed(1));
+
+function ago(iso) {
+  const mins = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (mins < 1) return 'just now';
+  if (mins < 60) return `${mins} min ago`;
+  const h = Math.round(mins / 60);
+  if (h < 36) return `${h} hour${h === 1 ? '' : 's'} ago`;
+  return new Date(iso).toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
+}
+
+// Injury tag beside a name. Questionable is amber; anything worse is red.
+function injTag(inj) {
+  if (!inj) return '';
+  const cls = inj.label === 'Q' ? 'q' : 'inj';
+  const title = [inj.status, inj.bodyPart].filter(Boolean).join(', ');
+  return `<span class="tag ${cls}" title="${esc(title)}">${esc(inj.label)}</span>`;
+}
+
+function gameLine(r) {
+  if (!r) return '';
+  const m = r.matchup;
+  const parts = [r.team];
+  if (m?.opponent) parts.push(`${m.isHome ? 'vs' : 'at'} ${m.opponent}`);
+  return parts.join(' ');
+}
+
+function render(d) {
+  const tw = d.thisWeek;
+  const rec = d.season?.record;
+  const last = d.weeks?.filter(w => w.scored).at(-1);
+  $('#team').textContent = d.league.franchiseName;
+  $('#sub').textContent = [
+    `Week ${tw.week}`,
+    rec ? `${rec.w}-${rec.l}${rec.t ? `-${rec.t}` : ''}` : null,
+    d.league.divisionName ? `${d.league.divisionName} division` : null,
+  ].filter(Boolean).join('  ·  ');
+
+  const roster = new Map((tw.roster ?? []).map(r => [String(r.playerId), r]));
+  let html = '';
+
+  // ---- Lineup ----------------------------------------------------------
+  const L = tw.lineup;
+  if (!L) {
+    html += `<section><h2>Start these</h2><div class="empty">Projections for week ${tw.week} aren't out yet. They usually appear by Tuesday; this page updates itself every morning.</div></section>`;
+  } else {
+    html += `<section><h2>Start these <span class="right">${pts(L.total)} projected</span></h2>`;
+    for (const s of L.starters) {
+      if (!s.name) {
+        html += `<div class="row"><div class="slot">${esc(s.slot)}</div><div class="who"><div class="name muted">Nobody available</div></div><div></div></div>`;
+        continue;
+      }
+      const r = roster.get(String(s.playerId));
+      html += `<div class="row">
+        <div class="slot">${esc(s.slot)}</div>
+        <div class="who"><div class="name">${esc(s.name)}${injTag(s.injury)}</div><div class="meta">${esc(gameLine(r) || s.team)}${s.injury?.bodyPart ? ` · ${esc(s.injury.bodyPart)}` : ''}</div></div>
+        <div class="pts">${pts(s.projected)}<small>pts</small></div>
+        ${s.closeCall ? `<div class="note">Close call with ${esc(s.closeCall.name)} (${pts(s.closeCall.projected)}). ${s.injury ? 'Check his status before kickoff.' : 'Either is fine.'}</div>` : ''}
+      </div>`;
+    }
+    html += `</section>`;
+
+    const sitting = [
+      ...L.bench.map(b => ({ ...b, why: null })),
+      ...L.unprojected.map(u => ({ ...u, why: u.reason === 'bye' ? 'Bye' : u.reason === 'out' ? null : 'Not expected to play' })),
+    ];
+    if (sitting.length) {
+      html += `<section><h2>On the bench</h2>`;
+      for (const b of sitting) {
+        const r = roster.get(String(b.playerId));
+        html += `<div class="row">
+          <div class="slot" style="background:#f2f0ea;color:#555">${esc(b.position)}</div>
+          <div class="who"><div class="name">${esc(b.name)}${b.why ? `<span class="tag">${esc(b.why)}</span>` : ''}${injTag(b.injury)}</div><div class="meta">${esc(gameLine(r) || b.team || '')}${b.injury?.bodyPart ? ` · ${esc(b.injury.bodyPart)}` : ''}</div></div>
+          <div class="pts">${b.projected == null ? '' : pts(b.projected)}${b.projected == null ? '' : '<small>pts</small>'}</div>
+        </div>`;
+      }
+      html += `</section>`;
+    }
+  }
+
+  // ---- Waivers ---------------------------------------------------------
+  html += `<section><h2>Waiver wire <span class="right">$5 per pickup</span></h2>`;
+  const picks = tw.pickups ?? [];
+  if (!L) {
+    html += `<div class="empty">Waiver advice appears once this week's projections are in.</div>`;
+  } else if (!picks.length) {
+    html += `<div class="empty">Nobody out there is worth $5 this week. Keep the roster as it is.</div>`;
+  } else {
+    for (const p of picks) {
+      const bye = p.coversBye?.length ? ` and covers the week ${p.coversBye.join(', ')} bye` : '';
+      html += `<div class="pick">
+        <div class="line"><span class="verb add">ADD</span><span><b>${esc(p.add.name)}</b>${injTag(p.add.injury)} <span class="muted">${esc(p.add.position)}, ${esc(p.add.team)}</span></span></div>
+        ${p.drop ? `<div class="line" style="margin-top:4px"><span class="verb drop">DROP</span><span>${esc(p.drop.name)} <span class="muted">${esc(p.drop.position)}</span></span></div>` : ''}
+        <div class="why">Projects ${pts(p.add.projected)}, about ${pts(p.gain)} more than ${esc(p.replaces?.name ?? 'your current starter')}${bye}.${
+          p.alternatives?.length ? ` If he's gone: ${p.alternatives.map(a => esc(a.name)).join(' or ').replace(/\.$/, '')}.` : ''}</div>
+      </div>`;
+    }
+  }
+  html += `</section>`;
+
+  // ---- Last week -------------------------------------------------------
+  if (last?.me) {
+    const m = last.me;
+    const res = m.result === 'W' ? 'Won' : m.result === 'L' ? 'Lost' : 'Tied';
+    html += `<section><h2>Week ${last.week} <span class="right">${res}${m.opponentName ? ` vs ${esc(m.opponentName)}` : ''}</span></h2>
+      <div class="last">
+        <div><div class="big">${pts(m.score)}</div><div class="lbl">scored</div></div>
+        <div><div class="big">${pts(m.optimalScore)}</div><div class="lbl">best possible</div></div>
+        <div><div class="big">${pts(m.benchGap)}</div><div class="lbl">left on bench</div></div>
+      </div></section>`;
+  }
+
+  $('#app').innerHTML = html;
+  $('#foot').innerHTML = `Updated ${esc(ago(d.generated))}. Projections and injury tags from Sleeper, scored with Haven Hill's rules.<br>Q questionable · D doubtful · Out, IR will not play.`;
+}
+
+fetch('season.json', { cache: 'no-store' })
+  .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+  .then(render)
+  .catch(err => {
+    $('#sub').textContent = '';
+    $('#app').innerHTML = `<div class="err">Couldn't load this week's numbers (${esc(err.message)}). Try again in a minute.</div>`;
+  });
+</script>
+</body>
+</html>

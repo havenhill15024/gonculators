@@ -1,0 +1,4128 @@
+{
+  "generated": "2026-12-03T20:29:30.813Z",
+  "hasMoneyModel": false,
+  "positions": [
+    "QB",
+    "RB",
+    "WR",
+    "TE",
+    "K",
+    "DEF"
+  ],
+  "pointUnit": "points",
+  "league": {
+    "id": "haven_hill",
+    "name": "Haven Hill 2026",
+    "divisionName": "Gold",
+    "poolSize": 12,
+    "franchiseId": "0004",
+    "franchiseName": "The Gonculators",
+    "owner": "Tom Dinnin Sr"
+  },
+  "season": {
+    "weeksScored": 12,
+    "money": 0,
+    "points": 0,
+    "pointsPossible": 0,
+    "benchGap": 242,
+    "record": {
+      "w": 10,
+      "l": 2,
+      "t": 0
+    }
+  },
+  "divisionSeason": [
+    {
+      "id": "0004",
+      "name": "The Gonculators",
+      "owner": "Tom Dinnin Sr",
+      "isMe": true,
+      "total": 1577.6,
+      "perWeek": 131.467,
+      "money": 2561.6,
+      "benchGap": 20.167,
+      "rank": 1
+    },
+    {
+      "id": "0006",
+      "name": "Moldy Cheeseheads",
+      "owner": "Dillon Stenger",
+      "isMe": false,
+      "total": 1480.5,
+      "perWeek": 123.375,
+      "money": 1396.4,
+      "benchGap": 20.542,
+      "rank": 2
+    },
+    {
+      "id": "0001",
+      "name": "Alone at Last",
+      "owner": "Chris Dinnin",
+      "isMe": false,
+      "total": 1471.1,
+      "perWeek": 122.592,
+      "money": 1283.6,
+      "benchGap": 27.758,
+      "rank": 3
+    },
+    {
+      "id": "0005",
+      "name": "Renegade Reapers",
+      "owner": "Sam Szewcow",
+      "isMe": false,
+      "total": 1337.1,
+      "perWeek": 111.425,
+      "money": -324.4,
+      "benchGap": 21.558,
+      "rank": 4
+    },
+    {
+      "id": "0010",
+      "name": "Young Gun",
+      "owner": "TJ Dinnin",
+      "isMe": false,
+      "total": 1271.6,
+      "perWeek": 105.967,
+      "money": -1110.4,
+      "benchGap": 22.117,
+      "rank": 5
+    },
+    {
+      "id": "0003",
+      "name": "Success Squad",
+      "owner": "Gerry Szewcow",
+      "isMe": false,
+      "total": 1263.8,
+      "perWeek": 105.317,
+      "money": -1204,
+      "benchGap": 24.35,
+      "rank": 6
+    }
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "scored": true,
+      "breakeven": null,
+      "hasSchedule": true,
+      "me": {
+        "score": 98.9,
+        "optimalScore": 115,
+        "benchGap": 16.1,
+        "result": "W",
+        "rank": 5,
+        "money": null,
+        "points": null,
+        "benchContext": {
+          "gap": 16.1,
+          "divisionMean": 26.683,
+          "divisionBest": 3.2,
+          "rank": 2,
+          "of": 6,
+          "vsDivision": -10.583,
+          "dollarsIfAverage": -127,
+          "dollarsIfOptimal": 193.2
+        },
+        "opponentId": "0002",
+        "opponentName": "Lone Wolf"
+      },
+      "division": [
+        {
+          "id": "0005",
+          "name": "Renegade Reapers",
+          "owner": "Sam Szewcow",
+          "score": 142.4,
+          "optimalScore": 145.6,
+          "benchGap": 3.2,
+          "result": "W",
+          "vsBreakeven": 28.808,
+          "money": 345.7,
+          "rank": 1
+        },
+        {
+          "id": "0001",
+          "name": "Alone at Last",
+          "owner": "Chris Dinnin",
+          "score": 130.1,
+          "optimalScore": 162.8,
+          "benchGap": 32.7,
+          "result": "W",
+          "vsBreakeven": 16.508,
+          "money": 198.1,
+          "rank": 2
+        },
+        {
+          "id": "0003",
+          "name": "Success Squad",
+          "owner": "Gerry Szewcow",
+          "score": 113.4,
+          "optimalScore": 139.6,
+          "benchGap": 26.2,
+          "result": "W",
+          "vsBreakeven": -0.192,
+          "money": -2.3,
+          "rank": 3
+        },
+        {
+          "id": "0006",
+          "name": "Moldy Cheeseheads",
+          "owner": "Dillon Stenger",
+          "score": 109.8,
+          "optimalScore": 149.6,
+          "benchGap": 39.8,
+          "result": "L",
+          "vsBreakeven": -3.792,
+          "money": -45.5,
+          "rank": 4
+        },
+        {
+          "id": "0004",
+          "name": "The Gonculators",
+          "owner": "Tom Dinnin Sr",
+          "score": 98.9,
+          "optimalScore": 115,
+          "benchGap": 16.1,
+          "result": "W",
+          "vsBreakeven": -14.692,
+          "money": -176.3,
+          "rank": 5
+        },
+        {
+          "id": "0010",
+          "name": "Young Gun",
+          "owner": "TJ Dinnin",
+          "score": 91.3,
+          "optimalScore": 133.4,
+          "benchGap": 42.1,
+          "result": "L",
+          "vsBreakeven": -22.292,
+          "money": -267.5,
+          "rank": 6
+        }
+      ],
+      "divisionMean": 114.317,
+      "meanBenchGap": 26.683
+    },
+    {
+      "week": 2,
+      "scored": true,
+      "breakeven": null,
+      "hasSchedule": true,
+      "me": {
+        "score": 125.2,
+        "optimalScore": 155.1,
+        "benchGap": 29.9,
+        "result": "W",
+        "rank": 3,
+        "money": null,
+        "points": null,
+        "benchContext": {
+          "gap": 29.9,
+          "divisionMean": 22.733,
+          "divisionBest": 1.4,
+          "rank": 4,
+          "of": 6,
+          "vsDivision": 7.167,
+          "dollarsIfAverage": 86,
+          "dollarsIfOptimal": 358.8
+        },
+        "opponentId": "0007",
+        "opponentName": "Giannetta University"
+      },
+      "division": [
+        {
+          "id": "0010",
+          "name": "Young Gun",
+          "owner": "TJ Dinnin",
+          "score": 144.8,
+          "optimalScore": 166.2,
+          "benchGap": 21.4,
+          "result": "W",
+          "vsBreakeven": 27.05,
+          "money": 324.6,
+          "rank": 1
+        },
+        {
+          "id": "0005",
+          "name": "Renegade Reapers",
+          "owner": "Sam Szewcow",
+          "score": 127.6,
+          "optimalScore": 138.6,
+          "benchGap": 11,
+          "result": "L",
+          "vsBreakeven": 9.85,
+          "money": 118.2,
+          "rank": 2
+        },
+        {
+          "id": "0004",
+          "name": "The Gonculators",
+          "owner": "Tom Dinnin Sr",
+          "score": 125.2,
+          "optimalScore": 155.1,
+          "benchGap": 29.9,
+          "result": "W",
+          "vsBreakeven": 7.45,
+          "money": 89.4,
+          "rank": 3
+        },
+        {
+          "id": "0003",
+          "name": "Success Squad",
+          "owner": "Gerry Szewcow",
+          "score": 114.8,
+          "optimalScore": 146.1,
+          "benchGap": 31.3,
+          "result": "W",
+          "vsBreakeven": -2.95,
+          "money": -35.4,
+          "rank": 4
+        },
+        {
+          "id": "0006",
+          "name": "Moldy Cheeseheads",
+          "owner": "Dillon Stenger",
+          "score": 114.5,
+          "optimalScore": 155.9,
+          "benchGap": 41.4,
+          "result": "W",
+          "vsBreakeven": -3.25,
+          "money": -39,
+          "rank": 5
+        },
+        {
+          "id": "0001",
+          "name": "Alone at Last",
+          "owner": "Chris Dinnin",
+          "score": 93.6,
+          "optimalScore": 95,
+          "benchGap": 1.4,
+          "result": "L",
+          "vsBreakeven": -24.15,
+          "money": -289.8,
+          "rank": 6
+        }
+      ],
+      "divisionMean": 120.083,
+      "meanBenchGap": 22.733
+    },
+    {
+      "week": 3,
+      "scored": true,
+      "breakeven": null,
+      "hasSchedule": true,
+      "me": {
+        "score": 133.8,
+        "optimalScore": 156.4,
+        "benchGap": 22.6,
+        "result": "W",
+        "rank": 2,
+        "money": null,
+        "points": null,
+        "benchContext": {
+          "gap": 22.6,
+          "divisionMean": 23.333,
+          "divisionBest": 5.9,
+          "rank": 3,
+          "of": 6,
+          "vsDivision": -0.733,
+          "dollarsIfAverage": -8.8,
+          "dollarsIfOptimal": 271.2
+        },
+        "opponentId": "0010",
+        "opponentName": "Young Gun"
+      },
+      "division": [
+        {
+          "id": "0006",
+          "name": "Moldy Cheeseheads",
+          "owner": "Dillon Stenger",
+          "score": 157.5,
+          "optimalScore": 168,
+          "benchGap": 10.5,
+          "result": "L",
+          "vsBreakeven": 43.267,
+          "money": 519.2,
+          "rank": 1
+        },
+        {
+          "id": "0004",
+          "name": "The Gonculators",
+          "owner": "Tom Dinnin Sr",
+          "score": 133.8,
+          "optimalScore": 156.4,
+          "benchGap": 22.6,
+          "result": "W",
+          "vsBreakeven": 19.567,
+          "money": 234.8,
+          "rank": 2
+        },
+        {
+          "id": "0001",
+          "name": "Alone at Last",
+          "owner": "Chris Dinnin",
+          "score": 125.6,
+          "optimalScore": 150.1,
+          "benchGap": 24.5,
+          "result": "W",
+          "vsBreakeven": 11.367,
+          "money": 136.4,
+          "rank": 3
+        },
+        {
+          "id": "0005",
+          "name": "Renegade Reapers",
+          "owner": "Sam Szewcow",
+          "score": 108.1,
+          "optimalScore": 150.9,
+          "benchGap": 42.8,
+          "result": "W",
+          "vsBreakeven": -6.133,
+          "money": -73.6,
+          "rank": 4
+        },
+        {
+          "id": "0003",
+          "name": "Success Squad",
+          "owner": "Gerry Szewcow",
+          "score": 97.9,
+          "optimalScore": 131.6,
+          "benchGap": 33.7,
+          "result": "W",
+          "vsBreakeven": -16.333,
+          "money": -196,
+          "rank": 5
+        },
+        {
+          "id": "0010",
+          "name": "Young Gun",
+          "owner": "TJ Dinnin",
+          "score": 97.3,
+          "optimalScore": 103.2,
+          "benchGap": 5.9,
+          "result": "L",
+          "vsBreakeven": -16.933,
+          "money": -203.2,
+          "rank": 6
+        }
+      ],
+      "divisionMean": 120.033,
+      "meanBenchGap": 23.333
+    },
+    {
+      "week": 4,
+      "scored": true,
+      "breakeven": null,
+      "hasSchedule": true,
+      "me": {
+        "score": 169.7,
+        "optimalScore": 172.8,
+        "benchGap": 3.1,
+        "result": "W",
+        "rank": 1,
+        "money": null,
+        "points": null,
+        "benchContext": {
+          "gap": 3.1,
+          "divisionMean": 19.783,
+          "divisionBest": 3.1,
+          "rank": 1,
+          "of": 6,
+          "vsDivision": -16.683,
+          "dollarsIfAverage": -200.2,
+          "dollarsIfOptimal": 37.2
+        },
+        "opponentId": "0001",
+        "opponentName": "Alone at Last"
+      },
+      "division": [
+        {
+          "id": "0004",
+          "name": "The Gonculators",
+          "owner": "Tom Dinnin Sr",
+          "score": 169.7,
+          "optimalScore": 172.8,
+          "benchGap": 3.1,
+          "result": "W",
+          "vsBreakeven": 46.492,
+          "money": 557.9,
+          "rank": 1
+        },
+        {
+          "id": "0001",
+          "name": "Alone at Last",
+          "owner": "Chris Dinnin",
+          "score": 159.2,
+          "optimalScore": 172.2,
+          "benchGap": 13,
+          "result": "L",
+          "vsBreakeven": 35.992,
+          "money": 431.9,
+          "rank": 2
+        },
+        {
+          "id": "0005",
+          "name": "Renegade Reapers",
+          "owner": "Sam Szewcow",
+          "score": 142.6,
+          "optimalScore": 167.9,
+          "benchGap": 25.3,
+          "result": "W",
+          "vsBreakeven": 19.392,
+          "money": 232.7,
+          "rank": 3
+        },
+        {
+          "id": "0006",
+          "name": "Moldy Cheeseheads",
+          "owner": "Dillon Stenger",
+          "score": 112,
+          "optimalScore": 132.9,
+          "benchGap": 20.9,
+          "result": "W",
+          "vsBreakeven": -11.208,
+          "money": -134.5,
+          "rank": 4
+        },
+        {
+          "id": "0010",
+          "name": "Young Gun",
+          "owner": "TJ Dinnin",
+          "score": 90.7,
+          "optimalScore": 120.3,
+          "benchGap": 29.6,
+          "result": "W",
+          "vsBreakeven": -32.508,
+          "money": -390.1,
+          "rank": 5
+        },
+        {
+          "id": "0003",
+          "name": "Success Squad",
+          "owner": "Gerry Szewcow",
+          "score": 90.6,
+          "optimalScore": 117.4,
+          "benchGap": 26.8,
+          "result": "L",
+          "vsBreakeven": -32.608,
+          "money": -391.3,
+          "rank": 6
+        }
+      ],
+      "divisionMean": 127.467,
+      "meanBenchGap": 19.783
+    },
+    {
+      "week": 5,
+      "scored": true,
+      "breakeven": null,
+      "hasSchedule": true,
+      "me": {
+        "score": 152.9,
+        "optimalScore": 169.5,
+        "benchGap": 16.6,
+        "result": "W",
+        "rank": 1,
+        "money": null,
+        "points": null,
+        "benchContext": {
+          "gap": 16.6,
+          "divisionMean": 28.25,
+          "divisionBest": 0,
+          "rank": 3,
+          "of": 6,
+          "vsDivision": -11.65,
+          "dollarsIfAverage": -139.8,
+          "dollarsIfOptimal": 199.2
+        },
+        "opponentId": "0003",
+        "opponentName": "Success Squad"
+      },
+      "division": [
+        {
+          "id": "0004",
+          "name": "The Gonculators",
+          "owner": "Tom Dinnin Sr",
+          "score": 152.9,
+          "optimalScore": 169.5,
+          "benchGap": 16.6,
+          "result": "W",
+          "vsBreakeven": 33.625,
+          "money": 403.5,
+          "rank": 1
+        },
+        {
+          "id": "0010",
+          "name": "Young Gun",
+          "owner": "TJ Dinnin",
+          "score": 150.2,
+          "optimalScore": 165.8,
+          "benchGap": 15.6,
+          "result": "W",
+          "vsBreakeven": 30.925,
+          "money": 371.1,
+          "rank": 2
+        },
+        {
+          "id": "0003",
+          "name": "Success Squad",
+          "owner": "Gerry Szewcow",
+          "score": 135.9,
+          "optimalScore": 135.9,
+          "benchGap": 0,
+          "result": "L",
+          "vsBreakeven": 16.625,
+          "money": 199.5,
+          "rank": 3
+        },
+        {
+          "id": "0001",
+          "name": "Alone at Last",
+          "owner": "Chris Dinnin",
+          "score": 128,
+          "optimalScore": 200.1,
+          "benchGap": 72.1,
+          "result": "W",
+          "vsBreakeven": 8.725,
+          "money": 104.7,
+          "rank": 4
+        },
+        {
+          "id": "0006",
+          "name": "Moldy Cheeseheads",
+          "owner": "Dillon Stenger",
+          "score": 101.5,
+          "optimalScore": 136.8,
+          "benchGap": 35.3,
+          "result": "L",
+          "vsBreakeven": -17.775,
+          "money": -213.3,
+          "rank": 5
+        },
+        {
+          "id": "0005",
+          "name": "Renegade Reapers",
+          "owner": "Sam Szewcow",
+          "score": 98.1,
+          "optimalScore": 128,
+          "benchGap": 29.9,
+          "result": "L",
+          "vsBreakeven": -21.175,
+          "money": -254.1,
+          "rank": 6
+        }
+      ],
+      "divisionMean": 127.767,
+      "meanBenchGap": 28.25
+    },
+    {
+      "week": 6,
+      "scored": true,
+      "breakeven": null,
+      "hasSchedule": true,
+      "me": {
+        "score": 131,
+        "optimalScore": 156.5,
+        "benchGap": 25.5,
+        "result": "W",
+        "rank": 1,
+        "money": null,
+        "points": null,
+        "benchContext": {
+          "gap": 25.5,
+          "divisionMean": 20.933,
+          "divisionBest": 12,
+          "rank": 5,
+          "of": 6,
+          "vsDivision": 4.567,
+          "dollarsIfAverage": 54.8,
+          "dollarsIfOptimal": 306
+        },
+        "opponentId": "0012",
+        "opponentName": "Solitary Man"
+      },
+      "division": [
+        {
+          "id": "0004",
+          "name": "The Gonculators",
+          "owner": "Tom Dinnin Sr",
+          "score": 131,
+          "optimalScore": 156.5,
+          "benchGap": 25.5,
+          "result": "W",
+          "vsBreakeven": 28.325,
+          "money": 339.9,
+          "rank": 1
+        },
+        {
+          "id": "0006",
+          "name": "Moldy Cheeseheads",
+          "owner": "Dillon Stenger",
+          "score": 117.8,
+          "optimalScore": 152.3,
+          "benchGap": 34.5,
+          "result": "W",
+          "vsBreakeven": 15.125,
+          "money": 181.5,
+          "rank": 2
+        },
+        {
+          "id": "0001",
+          "name": "Alone at Last",
+          "owner": "Chris Dinnin",
+          "score": 112.3,
+          "optimalScore": 130.3,
+          "benchGap": 18,
+          "result": "L",
+          "vsBreakeven": 9.625,
+          "money": 115.5,
+          "rank": 3
+        },
+        {
+          "id": "0005",
+          "name": "Renegade Reapers",
+          "owner": "Sam Szewcow",
+          "score": 110.5,
+          "optimalScore": 124.7,
+          "benchGap": 14.2,
+          "result": "W",
+          "vsBreakeven": 7.825,
+          "money": 93.9,
+          "rank": 4
+        },
+        {
+          "id": "0003",
+          "name": "Success Squad",
+          "owner": "Gerry Szewcow",
+          "score": 99.6,
+          "optimalScore": 111.6,
+          "benchGap": 12,
+          "result": "L",
+          "vsBreakeven": -3.075,
+          "money": -36.9,
+          "rank": 5
+        },
+        {
+          "id": "0010",
+          "name": "Young Gun",
+          "owner": "TJ Dinnin",
+          "score": 91.1,
+          "optimalScore": 112.5,
+          "benchGap": 21.4,
+          "result": "L",
+          "vsBreakeven": -11.575,
+          "money": -138.9,
+          "rank": 6
+        }
+      ],
+      "divisionMean": 110.383,
+      "meanBenchGap": 20.933
+    },
+    {
+      "week": 7,
+      "scored": true,
+      "breakeven": null,
+      "hasSchedule": true,
+      "me": {
+        "score": 158.3,
+        "optimalScore": 167.6,
+        "benchGap": 9.3,
+        "result": "W",
+        "rank": 1,
+        "money": null,
+        "points": null,
+        "benchContext": {
+          "gap": 9.3,
+          "divisionMean": 27.567,
+          "divisionBest": 3,
+          "rank": 2,
+          "of": 6,
+          "vsDivision": -18.267,
+          "dollarsIfAverage": -219.2,
+          "dollarsIfOptimal": 111.6
+        },
+        "opponentId": "0011",
+        "opponentName": "Montezuma's Revenge"
+      },
+      "division": [
+        {
+          "id": "0004",
+          "name": "The Gonculators",
+          "owner": "Tom Dinnin Sr",
+          "score": 158.3,
+          "optimalScore": 167.6,
+          "benchGap": 9.3,
+          "result": "W",
+          "vsBreakeven": 53.683,
+          "money": 644.2,
+          "rank": 1
+        },
+        {
+          "id": "0005",
+          "name": "Renegade Reapers",
+          "owner": "Sam Szewcow",
+          "score": 120.3,
+          "optimalScore": 161.8,
+          "benchGap": 41.5,
+          "result": "W",
+          "vsBreakeven": 15.683,
+          "money": 188.2,
+          "rank": 2
+        },
+        {
+          "id": "0001",
+          "name": "Alone at Last",
+          "owner": "Chris Dinnin",
+          "score": 110.3,
+          "optimalScore": 166.8,
+          "benchGap": 56.5,
+          "result": "L",
+          "vsBreakeven": 5.683,
+          "money": 68.2,
+          "rank": 3
+        },
+        {
+          "id": "0010",
+          "name": "Young Gun",
+          "owner": "TJ Dinnin",
+          "score": 97.2,
+          "optimalScore": 134.1,
+          "benchGap": 36.9,
+          "result": "L",
+          "vsBreakeven": -7.417,
+          "money": -89,
+          "rank": 4
+        },
+        {
+          "id": "0006",
+          "name": "Moldy Cheeseheads",
+          "owner": "Dillon Stenger",
+          "score": 89.6,
+          "optimalScore": 107.8,
+          "benchGap": 18.2,
+          "result": "W",
+          "vsBreakeven": -15.017,
+          "money": -180.2,
+          "rank": 5
+        },
+        {
+          "id": "0003",
+          "name": "Success Squad",
+          "owner": "Gerry Szewcow",
+          "score": 82.6,
+          "optimalScore": 85.6,
+          "benchGap": 3,
+          "result": "L",
+          "vsBreakeven": -22.017,
+          "money": -264.2,
+          "rank": 6
+        }
+      ],
+      "divisionMean": 109.717,
+      "meanBenchGap": 27.567
+    },
+    {
+      "week": 8,
+      "scored": true,
+      "breakeven": null,
+      "hasSchedule": true,
+      "me": {
+        "score": 154.2,
+        "optimalScore": 170,
+        "benchGap": 15.8,
+        "result": "W",
+        "rank": 1,
+        "money": null,
+        "points": null,
+        "benchContext": {
+          "gap": 15.8,
+          "divisionMean": 22.683,
+          "divisionBest": 9.7,
+          "rank": 3,
+          "of": 6,
+          "vsDivision": -6.883,
+          "dollarsIfAverage": -82.6,
+          "dollarsIfOptimal": 189.6
+        },
+        "opponentId": "0005",
+        "opponentName": "Renegade Reapers"
+      },
+      "division": [
+        {
+          "id": "0004",
+          "name": "The Gonculators",
+          "owner": "Tom Dinnin Sr",
+          "score": 154.2,
+          "optimalScore": 170,
+          "benchGap": 15.8,
+          "result": "W",
+          "vsBreakeven": 40.617,
+          "money": 487.4,
+          "rank": 1
+        },
+        {
+          "id": "0003",
+          "name": "Success Squad",
+          "owner": "Gerry Szewcow",
+          "score": 129.7,
+          "optimalScore": 162.1,
+          "benchGap": 32.4,
+          "result": "W",
+          "vsBreakeven": 16.117,
+          "money": 193.4,
+          "rank": 2
+        },
+        {
+          "id": "0006",
+          "name": "Moldy Cheeseheads",
+          "owner": "Dillon Stenger",
+          "score": 127,
+          "optimalScore": 138.3,
+          "benchGap": 11.3,
+          "result": "W",
+          "vsBreakeven": 13.417,
+          "money": 161,
+          "rank": 3
+        },
+        {
+          "id": "0010",
+          "name": "Young Gun",
+          "owner": "TJ Dinnin",
+          "score": 107.5,
+          "optimalScore": 117.2,
+          "benchGap": 9.7,
+          "result": "L",
+          "vsBreakeven": -6.083,
+          "money": -73,
+          "rank": 4
+        },
+        {
+          "id": "0001",
+          "name": "Alone at Last",
+          "owner": "Chris Dinnin",
+          "score": 106.4,
+          "optimalScore": 128.3,
+          "benchGap": 21.9,
+          "result": "L",
+          "vsBreakeven": -7.183,
+          "money": -86.2,
+          "rank": 5
+        },
+        {
+          "id": "0005",
+          "name": "Renegade Reapers",
+          "owner": "Sam Szewcow",
+          "score": 94.1,
+          "optimalScore": 139.1,
+          "benchGap": 45,
+          "result": "L",
+          "vsBreakeven": -19.483,
+          "money": -233.8,
+          "rank": 6
+        }
+      ],
+      "divisionMean": 119.817,
+      "meanBenchGap": 22.683
+    },
+    {
+      "week": 9,
+      "scored": true,
+      "breakeven": null,
+      "hasSchedule": true,
+      "me": {
+        "score": 88.6,
+        "optimalScore": 150.8,
+        "benchGap": 62.2,
+        "result": "L",
+        "rank": 6,
+        "money": null,
+        "points": null,
+        "benchContext": {
+          "gap": 62.2,
+          "divisionMean": 23.067,
+          "divisionBest": 0.3,
+          "rank": 6,
+          "of": 6,
+          "vsDivision": 39.133,
+          "dollarsIfAverage": 469.6,
+          "dollarsIfOptimal": 746.4
+        },
+        "opponentId": "0006",
+        "opponentName": "Moldy Cheeseheads"
+      },
+      "division": [
+        {
+          "id": "0001",
+          "name": "Alone at Last",
+          "owner": "Chris Dinnin",
+          "score": 143.2,
+          "optimalScore": 177.7,
+          "benchGap": 34.5,
+          "result": "W",
+          "vsBreakeven": 31.4,
+          "money": 376.8,
+          "rank": 1
+        },
+        {
+          "id": "0006",
+          "name": "Moldy Cheeseheads",
+          "owner": "Dillon Stenger",
+          "score": 133.6,
+          "optimalScore": 145.6,
+          "benchGap": 12,
+          "result": "W",
+          "vsBreakeven": 21.8,
+          "money": 261.6,
+          "rank": 2
+        },
+        {
+          "id": "0005",
+          "name": "Renegade Reapers",
+          "owner": "Sam Szewcow",
+          "score": 110.5,
+          "optimalScore": 110.8,
+          "benchGap": 0.3,
+          "result": "L",
+          "vsBreakeven": -1.3,
+          "money": -15.6,
+          "rank": 3
+        },
+        {
+          "id": "0003",
+          "name": "Success Squad",
+          "owner": "Gerry Szewcow",
+          "score": 98.1,
+          "optimalScore": 107.4,
+          "benchGap": 9.3,
+          "result": "L",
+          "vsBreakeven": -13.7,
+          "money": -164.4,
+          "rank": 4
+        },
+        {
+          "id": "0010",
+          "name": "Young Gun",
+          "owner": "TJ Dinnin",
+          "score": 91.3,
+          "optimalScore": 111.4,
+          "benchGap": 20.1,
+          "result": "W",
+          "vsBreakeven": -20.5,
+          "money": -246,
+          "rank": 5
+        },
+        {
+          "id": "0004",
+          "name": "The Gonculators",
+          "owner": "Tom Dinnin Sr",
+          "score": 88.6,
+          "optimalScore": 150.8,
+          "benchGap": 62.2,
+          "result": "L",
+          "vsBreakeven": -23.2,
+          "money": -278.4,
+          "rank": 6
+        }
+      ],
+      "divisionMean": 110.883,
+      "meanBenchGap": 23.067
+    },
+    {
+      "week": 10,
+      "scored": true,
+      "breakeven": null,
+      "hasSchedule": true,
+      "me": {
+        "score": 113.5,
+        "optimalScore": 141.1,
+        "benchGap": 27.6,
+        "result": "L",
+        "rank": 3,
+        "money": null,
+        "points": null,
+        "benchContext": {
+          "gap": 27.6,
+          "divisionMean": 18.917,
+          "divisionBest": 1.1,
+          "rank": 5,
+          "of": 6,
+          "vsDivision": 8.683,
+          "dollarsIfAverage": 104.2,
+          "dollarsIfOptimal": 331.2
+        },
+        "opponentId": "0008",
+        "opponentName": "Pyr Pressure"
+      },
+      "division": [
+        {
+          "id": "0006",
+          "name": "Moldy Cheeseheads",
+          "owner": "Dillon Stenger",
+          "score": 133.2,
+          "optimalScore": 135.6,
+          "benchGap": 2.4,
+          "result": "L",
+          "vsBreakeven": 17.8,
+          "money": 213.6,
+          "rank": 1
+        },
+        {
+          "id": "0003",
+          "name": "Success Squad",
+          "owner": "Gerry Szewcow",
+          "score": 119.2,
+          "optimalScore": 164.3,
+          "benchGap": 45.1,
+          "result": "W",
+          "vsBreakeven": 3.8,
+          "money": 45.6,
+          "rank": 2
+        },
+        {
+          "id": "0004",
+          "name": "The Gonculators",
+          "owner": "Tom Dinnin Sr",
+          "score": 113.5,
+          "optimalScore": 141.1,
+          "benchGap": 27.6,
+          "result": "L",
+          "vsBreakeven": -1.9,
+          "money": -22.8,
+          "rank": 3
+        },
+        {
+          "id": "0001",
+          "name": "Alone at Last",
+          "owner": "Chris Dinnin",
+          "score": 102.7,
+          "optimalScore": 127,
+          "benchGap": 24.3,
+          "result": "W",
+          "vsBreakeven": -12.7,
+          "money": -152.4,
+          "rank": 4
+        },
+        {
+          "id": "0005",
+          "name": "Renegade Reapers",
+          "owner": "Sam Szewcow",
+          "score": 94.9,
+          "optimalScore": 96,
+          "benchGap": 1.1,
+          "result": "W",
+          "vsBreakeven": -20.5,
+          "money": -246,
+          "rank": 5
+        },
+        {
+          "id": "0010",
+          "name": "Young Gun",
+          "owner": "TJ Dinnin",
+          "score": 86.3,
+          "optimalScore": 99.3,
+          "benchGap": 13,
+          "result": "L",
+          "vsBreakeven": -29.1,
+          "money": -349.2,
+          "rank": 6
+        }
+      ],
+      "divisionMean": 108.3,
+      "meanBenchGap": 18.917
+    },
+    {
+      "week": 11,
+      "scored": true,
+      "breakeven": null,
+      "hasSchedule": true,
+      "me": {
+        "score": 95.3,
+        "optimalScore": 99.2,
+        "benchGap": 3.9,
+        "result": "W",
+        "rank": 6,
+        "money": null,
+        "points": null,
+        "benchContext": {
+          "gap": 3.9,
+          "divisionMean": 13.367,
+          "divisionBest": 3.9,
+          "rank": 1,
+          "of": 6,
+          "vsDivision": -9.467,
+          "dollarsIfAverage": -113.6,
+          "dollarsIfOptimal": 46.8
+        },
+        "opponentId": "0009",
+        "opponentName": "Mad Bashers"
+      },
+      "division": [
+        {
+          "id": "0003",
+          "name": "Success Squad",
+          "owner": "Gerry Szewcow",
+          "score": 128.7,
+          "optimalScore": 168.3,
+          "benchGap": 39.6,
+          "result": "L",
+          "vsBreakeven": 17.525,
+          "money": 210.3,
+          "rank": 1
+        },
+        {
+          "id": "0001",
+          "name": "Alone at Last",
+          "owner": "Chris Dinnin",
+          "score": 125.9,
+          "optimalScore": 140.9,
+          "benchGap": 15,
+          "result": "W",
+          "vsBreakeven": 14.725,
+          "money": 176.7,
+          "rank": 2
+        },
+        {
+          "id": "0010",
+          "name": "Young Gun",
+          "owner": "TJ Dinnin",
+          "score": 123.4,
+          "optimalScore": 133.3,
+          "benchGap": 9.9,
+          "result": "L",
+          "vsBreakeven": 12.225,
+          "money": 146.7,
+          "rank": 3
+        },
+        {
+          "id": "0006",
+          "name": "Moldy Cheeseheads",
+          "owner": "Dillon Stenger",
+          "score": 108.7,
+          "optimalScore": 115.5,
+          "benchGap": 6.8,
+          "result": "L",
+          "vsBreakeven": -2.475,
+          "money": -29.7,
+          "rank": 4
+        },
+        {
+          "id": "0005",
+          "name": "Renegade Reapers",
+          "owner": "Sam Szewcow",
+          "score": 98.6,
+          "optimalScore": 103.6,
+          "benchGap": 5,
+          "result": "L",
+          "vsBreakeven": -12.575,
+          "money": -150.9,
+          "rank": 5
+        },
+        {
+          "id": "0004",
+          "name": "The Gonculators",
+          "owner": "Tom Dinnin Sr",
+          "score": 95.3,
+          "optimalScore": 99.2,
+          "benchGap": 3.9,
+          "result": "W",
+          "vsBreakeven": -15.875,
+          "money": -190.5,
+          "rank": 6
+        }
+      ],
+      "divisionMean": 113.433,
+      "meanBenchGap": 13.367
+    },
+    {
+      "week": 12,
+      "scored": true,
+      "breakeven": null,
+      "hasSchedule": true,
+      "me": {
+        "score": 156.2,
+        "optimalScore": 165.6,
+        "benchGap": 9.4,
+        "result": "W",
+        "rank": 2,
+        "money": null,
+        "points": null,
+        "benchContext": {
+          "gap": 9.4,
+          "divisionMean": 25.667,
+          "divisionBest": 9.4,
+          "rank": 1,
+          "of": 6,
+          "vsDivision": -16.267,
+          "dollarsIfAverage": -195.2,
+          "dollarsIfOptimal": 112.8
+        },
+        "opponentId": "0002",
+        "opponentName": "Lone Wolf"
+      },
+      "division": [
+        {
+          "id": "0006",
+          "name": "Moldy Cheeseheads",
+          "owner": "Dillon Stenger",
+          "score": 175.3,
+          "optimalScore": 188.7,
+          "benchGap": 13.4,
+          "result": "W",
+          "vsBreakeven": 58.475,
+          "money": 701.7,
+          "rank": 1
+        },
+        {
+          "id": "0004",
+          "name": "The Gonculators",
+          "owner": "Tom Dinnin Sr",
+          "score": 156.2,
+          "optimalScore": 165.6,
+          "benchGap": 9.4,
+          "result": "W",
+          "vsBreakeven": 39.375,
+          "money": 472.5,
+          "rank": 2
+        },
+        {
+          "id": "0001",
+          "name": "Alone at Last",
+          "owner": "Chris Dinnin",
+          "score": 133.8,
+          "optimalScore": 153,
+          "benchGap": 19.2,
+          "result": "W",
+          "vsBreakeven": 16.975,
+          "money": 203.7,
+          "rank": 3
+        },
+        {
+          "id": "0010",
+          "name": "Young Gun",
+          "owner": "TJ Dinnin",
+          "score": 100.5,
+          "optimalScore": 140.3,
+          "benchGap": 39.8,
+          "result": "L",
+          "vsBreakeven": -16.325,
+          "money": -195.9,
+          "rank": 4
+        },
+        {
+          "id": "0005",
+          "name": "Renegade Reapers",
+          "owner": "Sam Szewcow",
+          "score": 89.4,
+          "optimalScore": 128.8,
+          "benchGap": 39.4,
+          "result": "L",
+          "vsBreakeven": -27.425,
+          "money": -329.1,
+          "rank": 5
+        },
+        {
+          "id": "0003",
+          "name": "Success Squad",
+          "owner": "Gerry Szewcow",
+          "score": 53.3,
+          "optimalScore": 86.1,
+          "benchGap": 32.8,
+          "result": "L",
+          "vsBreakeven": -63.525,
+          "money": -762.3,
+          "rank": 6
+        }
+      ],
+      "divisionMean": 118.083,
+      "meanBenchGap": 25.667
+    }
+  ],
+  "strength": null,
+  "players": [
+    {
+      "playerId": "14802",
+      "name": "Jonathan Taylor",
+      "position": "RB",
+      "team": "IND",
+      "standardTeam": "IND",
+      "bye": 13,
+      "drafted": null,
+      "weeksBeforeAcquired": 0,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 25.1,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 14.5
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 27.2,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 11.7
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 9.2,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 11.55
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 20.7,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 19.6
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 11.2,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 15.8
+        },
+        {
+          "week": 6,
+          "status": "played",
+          "score": 22.1,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 9.8
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 18,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 18.55
+        },
+        {
+          "week": 8,
+          "status": "played",
+          "score": 8.7,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 11.9
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 11.4,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 9.1
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 12.3,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 13.9
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 6.7,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 12.9
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 33.9,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 15.5
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 12,
+        "weeksMissed": 0,
+        "weeksOnBye": 0,
+        "total": 206.5,
+        "perWeek": 17.208,
+        "best": 33.9,
+        "worst": 6.7,
+        "floor": 9.6,
+        "reliability": 0.5,
+        "downsideDeviation": 2.553,
+        "value": 15.932,
+        "recentForm": 16.075,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 1,
+      "positionCount": 4
+    },
+    {
+      "playerId": "15751",
+      "name": "Drake London",
+      "position": "WR",
+      "team": "ATL",
+      "standardTeam": "ATL",
+      "bye": 11,
+      "drafted": null,
+      "weeksBeforeAcquired": 0,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 5.5,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 11.3
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 8.9,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 9.65
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 33.4,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 12.5
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 14.6,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 12.6
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 21.8,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 19.8
+        },
+        {
+          "week": 6,
+          "status": "played",
+          "score": 12.2,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 14.3
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 18.6,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 11.9
+        },
+        {
+          "week": 8,
+          "status": "played",
+          "score": 1.8,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 13.7
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 11.8,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 11.3
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 19.9,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 12.7
+        },
+        {
+          "week": 11,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 15.7
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 19.8,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 14
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 11,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 168.3,
+        "perWeek": 15.3,
+        "best": 33.4,
+        "worst": 1.8,
+        "floor": 8.9,
+        "reliability": 0.636,
+        "downsideDeviation": 4.048,
+        "value": 13.276,
+        "recentForm": 13.325,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 3,
+      "positionCount": 6
+    },
+    {
+      "playerId": "16615",
+      "name": "Malik Nabers",
+      "position": "WR",
+      "team": "NYG",
+      "standardTeam": "NYG",
+      "bye": 8,
+      "drafted": null,
+      "weeksBeforeAcquired": 0,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 12.9,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 11.3
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 1.1,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 9.65
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 7.6,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 12.5
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 25.2,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 12.6
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 31.1,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 19.8
+        },
+        {
+          "week": 6,
+          "status": "played",
+          "score": 33.5,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 14.3
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 21.1,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 11.9
+        },
+        {
+          "week": 8,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 13.7
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 9.3,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 11.3
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 9.4,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 12.7
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 17.5,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 15.7
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 11.7,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 14
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 11,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 180.4,
+        "perWeek": 16.4,
+        "best": 33.5,
+        "worst": 1.1,
+        "floor": 9.3,
+        "reliability": 0.545,
+        "downsideDeviation": 3.265,
+        "value": 14.767,
+        "recentForm": 11.975,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 2,
+      "positionCount": 6
+    },
+    {
+      "playerId": "14835",
+      "name": "Tee Higgins",
+      "position": "WR",
+      "team": "CIN",
+      "standardTeam": "CIN",
+      "bye": 6,
+      "drafted": null,
+      "weeksBeforeAcquired": 0,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 8.9,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 11.3
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 14.5,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 9.65
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 20,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 12.5
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 31.7,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 12.6
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 4.2,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 19.8
+        },
+        {
+          "week": 6,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 14.3
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 28.8,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 11.9
+        },
+        {
+          "week": 8,
+          "status": "played",
+          "score": 40.5,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 13.7
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 18.2,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 11.3
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 11.6,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 12.7
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 11.3,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 15.7
+        },
+        {
+          "week": 12,
+          "status": "pending",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 14
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 10,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 189.7,
+        "perWeek": 18.97,
+        "best": 40.5,
+        "worst": 4.2,
+        "floor": 10.82,
+        "reliability": 0.6,
+        "downsideDeviation": 5.193,
+        "value": 16.373,
+        "recentForm": 20.4,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 1,
+      "positionCount": 6
+    },
+    {
+      "playerId": "12611",
+      "name": "Jared Goff",
+      "position": "QB",
+      "team": "DET",
+      "standardTeam": "DET",
+      "bye": 6,
+      "drafted": null,
+      "weeksBeforeAcquired": 0,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 23,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 18
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 45,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 31.5
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 32,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 22
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 30,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 22.5
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 36,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 27.5
+        },
+        {
+          "week": 6,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 24
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 34,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 22
+        },
+        {
+          "week": 8,
+          "status": "played",
+          "score": 17,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 29
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 12,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 20
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 32,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 24
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 29,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 24
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 27,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 18.5
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 11,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 317,
+        "perWeek": 28.818,
+        "best": 45,
+        "worst": 12,
+        "floor": 23,
+        "reliability": 0.818,
+        "downsideDeviation": 4.348,
+        "value": 26.644,
+        "recentForm": 25,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 1,
+      "positionCount": 2
+    },
+    {
+      "playerId": "17052",
+      "name": "Bhayshul Tuten",
+      "position": "RB",
+      "team": "JAC",
+      "standardTeam": "JAX",
+      "bye": 7,
+      "drafted": null,
+      "weeksBeforeAcquired": 0,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 9.8,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 14.5
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 13.2,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 11.7
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 16,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 11.55
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 11.1,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 19.6
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 11.6,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 15.8
+        },
+        {
+          "week": 6,
+          "status": "played",
+          "score": 22.7,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 9.8
+        },
+        {
+          "week": 7,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 18.55
+        },
+        {
+          "week": 8,
+          "status": "played",
+          "score": 30.9,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 11.9
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 7.9,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 9.1
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 19.3,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 13.9
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 8.3,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 12.9
+        },
+        {
+          "week": 12,
+          "status": "pending",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 15.5
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 10,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 150.8,
+        "perWeek": 15.08,
+        "best": 30.9,
+        "worst": 7.9,
+        "floor": 9.5,
+        "reliability": 0.5,
+        "downsideDeviation": 3.669,
+        "value": 13.246,
+        "recentForm": 16.6,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 2,
+      "positionCount": 4
+    },
+    {
+      "playerId": "17070",
+      "name": "Luther Burden",
+      "position": "WR",
+      "team": "CHI",
+      "standardTeam": "CHI",
+      "bye": 10,
+      "drafted": null,
+      "weeksBeforeAcquired": 0,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 11.5,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 11.3
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 6.2,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 9.65
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 18.8,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 12.5
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 11.4,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 12.6
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 8.9,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 19.8
+        },
+        {
+          "week": 6,
+          "status": "played",
+          "score": 17.5,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 14.3
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 25.7,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 11.9
+        },
+        {
+          "week": 8,
+          "status": "played",
+          "score": 17.6,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 13.7
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 21.7,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 11.3
+        },
+        {
+          "week": 10,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 12.7
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 3.3,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 15.7
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 7.5,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 14
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 11,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 150.1,
+        "perWeek": 13.645,
+        "best": 25.7,
+        "worst": 3.3,
+        "floor": 7.5,
+        "reliability": 0.545,
+        "downsideDeviation": 5.462,
+        "value": 10.914,
+        "recentForm": 12.525,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 4,
+      "positionCount": 6
+    },
+    {
+      "playerId": "0524",
+      "name": "Minnesota Vikings",
+      "position": "DEF",
+      "team": "MIN",
+      "standardTeam": "MIN",
+      "bye": 6,
+      "drafted": null,
+      "weeksBeforeAcquired": 0,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 5,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 9.5
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 18,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 17
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 20,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 9
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 16,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 11
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 20,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 12.5
+        },
+        {
+          "week": 6,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 12
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 13,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 7
+        },
+        {
+          "week": 8,
+          "status": "played",
+          "score": 10,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 11.5
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 7,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 13
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 19,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 12
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 5,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 11.5
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 21,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 12.5
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 11,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 154,
+        "perWeek": 14,
+        "best": 21,
+        "worst": 5,
+        "floor": 7,
+        "reliability": 0.636,
+        "downsideDeviation": 3.026,
+        "value": 12.487,
+        "recentForm": 13,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 1,
+      "positionCount": 1
+    },
+    {
+      "playerId": "14800",
+      "name": "J.K. Dobbins",
+      "position": "RB",
+      "team": "DEN",
+      "standardTeam": "DEN",
+      "bye": 10,
+      "drafted": null,
+      "weeksBeforeAcquired": 0,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 3.6,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 14.5
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 3.6,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 11.7
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 6.3,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 11.55
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 7.2,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 19.6
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 14.4,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 15.8
+        },
+        {
+          "week": 6,
+          "status": "played",
+          "score": 12.6,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 9.8
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 7.3,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 18.55
+        },
+        {
+          "week": 8,
+          "status": "played",
+          "score": 1.3,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 11.9
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 3.2,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 9.1
+        },
+        {
+          "week": 10,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 13.9
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 0,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 12.9
+        },
+        {
+          "week": 12,
+          "status": "pending",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 15.5
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 10,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 59.5,
+        "perWeek": 5.95,
+        "best": 14.4,
+        "worst": 0,
+        "floor": 2.82,
+        "reliability": 0.1,
+        "downsideDeviation": 8.988,
+        "value": 1.456,
+        "recentForm": 2.95,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 3,
+      "positionCount": 4
+    },
+    {
+      "playerId": "12860",
+      "name": "Ka'imi Fairbairn",
+      "position": "K",
+      "team": "HOU",
+      "standardTeam": "HOU",
+      "bye": 8,
+      "drafted": null,
+      "weeksBeforeAcquired": 0,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 9,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 6.5
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 7,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 6.5
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 5,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 11
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 16,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 8.5
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 17,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 12
+        },
+        {
+          "week": 6,
+          "status": "played",
+          "score": 11,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 7.5
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 11,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 11
+        },
+        {
+          "week": 8,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 9.5
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 17,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 11.5
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 7,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 7
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 6,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 8.5
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 18,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 10
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 11,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 124,
+        "perWeek": 11.273,
+        "best": 18,
+        "worst": 5,
+        "floor": 7,
+        "reliability": 0.818,
+        "downsideDeviation": 1.96,
+        "value": 10.293,
+        "recentForm": 12,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 1,
+      "positionCount": 1
+    },
+    {
+      "playerId": "14782",
+      "name": "Jordan Love",
+      "position": "QB",
+      "team": "GBP",
+      "standardTeam": "GB",
+      "bye": 11,
+      "drafted": null,
+      "weeksBeforeAcquired": 0,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 25,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 18
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 17,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 31.5
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 21,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 22
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 26,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 22.5
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 42,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 27.5
+        },
+        {
+          "week": 6,
+          "status": "played",
+          "score": 21,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 24
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 21,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 22
+        },
+        {
+          "week": 8,
+          "status": "played",
+          "score": 36,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 29
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 52,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 20
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 14,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 24
+        },
+        {
+          "week": 11,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 24
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 10,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 18.5
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 11,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 285,
+        "perWeek": 25.909,
+        "best": 52,
+        "worst": 10,
+        "floor": 17,
+        "reliability": 0.455,
+        "downsideDeviation": 5.981,
+        "value": 22.919,
+        "recentForm": 28,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 2,
+      "positionCount": 2
+    },
+    {
+      "playerId": "14136",
+      "name": "Deebo Samuel",
+      "position": "WR",
+      "team": "SFO",
+      "standardTeam": "SF",
+      "bye": 8,
+      "drafted": null,
+      "weeksBeforeAcquired": 0,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 17,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 11.3
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 6.5,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 9.65
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 14.4,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 12.5
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 17,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 12.6
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 4.5,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 19.8
+        },
+        {
+          "week": 6,
+          "status": "pending",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 14.3
+        },
+        {
+          "week": 7,
+          "status": "pending",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 11.9
+        },
+        {
+          "week": 8,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 13.7
+        },
+        {
+          "week": 9,
+          "status": "pending",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 11.3
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 23.9,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 12.7
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 7.7,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 15.7
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 16.9,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 14
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 8,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 107.9,
+        "perWeek": 13.488,
+        "best": 23.9,
+        "worst": 4.5,
+        "floor": 6.98,
+        "reliability": 0.625,
+        "downsideDeviation": 6.205,
+        "value": 10.385,
+        "recentForm": 13.25,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 5,
+      "positionCount": 6
+    },
+    {
+      "playerId": "16287",
+      "name": "Tre Tucker",
+      "position": "WR",
+      "team": "LVR",
+      "standardTeam": "LV",
+      "bye": 13,
+      "drafted": null,
+      "weeksBeforeAcquired": 0,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 4.7,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 11.3
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 24.9,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 9.65
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 8.3,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 12.5
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 8.4,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 12.6
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 7.5,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 19.8
+        },
+        {
+          "week": 6,
+          "status": "played",
+          "score": 24.7,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 14.3
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 23.3,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 11.9
+        },
+        {
+          "week": 8,
+          "status": "played",
+          "score": 0,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 13.7
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 9.5,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 11.3
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 1.9,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 12.7
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 7,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 15.7
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 3.4,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 14
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 12,
+        "weeksMissed": 0,
+        "weeksOnBye": 0,
+        "total": 123.6,
+        "perWeek": 10.3,
+        "best": 24.9,
+        "worst": 0,
+        "floor": 3.66,
+        "reliability": 0.25,
+        "downsideDeviation": 7.777,
+        "value": 6.412,
+        "recentForm": 5.45,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 6,
+      "positionCount": 6
+    },
+    {
+      "playerId": "15889",
+      "name": "Chigoziem Okonkwo",
+      "position": "TE",
+      "team": "WAS",
+      "standardTeam": "WAS",
+      "bye": 7,
+      "drafted": null,
+      "weeksBeforeAcquired": 4,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 3.6,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 9.8
+        },
+        {
+          "week": 2,
+          "status": "did_not_play",
+          "score": null,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 10.850000000000001
+        },
+        {
+          "week": 3,
+          "status": "did_not_play",
+          "score": null,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 12.9
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 2.5,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 11.9
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 10,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 11.6
+        },
+        {
+          "week": 6,
+          "status": "played",
+          "score": 13.9,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 10.8
+        },
+        {
+          "week": 7,
+          "status": "bye",
+          "score": null,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 11.55
+        },
+        {
+          "week": 8,
+          "status": "played",
+          "score": 5.2,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 7.35
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 11.7,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 10
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 6.4,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 5
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 10.6,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 4.8
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 6.8,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 7.4
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 9,
+        "weeksMissed": 2,
+        "weeksOnBye": 1,
+        "total": 70.7,
+        "perWeek": 7.856,
+        "best": 13.9,
+        "worst": 2.5,
+        "floor": 4.56,
+        "reliability": 0.444,
+        "downsideDeviation": 3.864,
+        "value": 5.924,
+        "recentForm": 8.875,
+        "recentWeeks": 4,
+        "availability": 0.818,
+        "lambda": 0.5
+      },
+      "positionRank": 2,
+      "positionCount": 2
+    },
+    {
+      "playerId": "17485",
+      "name": "Kaelon Black",
+      "position": "RB",
+      "team": "SFO",
+      "standardTeam": "SF",
+      "bye": 8,
+      "drafted": null,
+      "weeksBeforeAcquired": 7,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 8,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 14.5
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 2.5,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 11.7
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 1.7,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 11.55
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 1.3,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 19.6
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 1.6,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 15.8
+        },
+        {
+          "week": 6,
+          "status": "played",
+          "score": 4.7,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 9.8
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 11.9,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 18.55
+        },
+        {
+          "week": 8,
+          "status": "bye",
+          "score": null,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 11.9
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 7,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 9.1
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 13.6,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 13.9
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 2.5,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 12.9
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 0.6,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 15.5
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 11,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 55.4,
+        "perWeek": 5.036,
+        "best": 13.6,
+        "worst": 0.6,
+        "floor": 1.6,
+        "reliability": 0,
+        "downsideDeviation": 10.293,
+        "value": -0.11,
+        "recentForm": 5.925,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 4,
+      "positionCount": 4
+    },
+    {
+      "playerId": "14138",
+      "name": "T.J. Hockenson",
+      "position": "TE",
+      "team": "MIN",
+      "standardTeam": "MIN",
+      "bye": 6,
+      "drafted": null,
+      "weeksBeforeAcquired": 8,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 12.6,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 9.8
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 5.9,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 10.850000000000001
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 3.1,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 12.9
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 27.9,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 11.9
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 1.7,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 11.6
+        },
+        {
+          "week": 6,
+          "status": "bye",
+          "score": null,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 10.8
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 12.5,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 11.55
+        },
+        {
+          "week": 8,
+          "status": "played",
+          "score": 14.8,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 7.35
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 7.3,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 10
+        },
+        {
+          "week": 10,
+          "status": "pending",
+          "score": null,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 5
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 11.5,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 4.8
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 17.3,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 7.4
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 10,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 114.6,
+        "perWeek": 11.46,
+        "best": 27.9,
+        "worst": 1.7,
+        "floor": 5.34,
+        "reliability": 0.6,
+        "downsideDeviation": 4.752,
+        "value": 9.084,
+        "recentForm": 12.725,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 1,
+      "positionCount": 2
+    }
+  ],
+  "thisWeek": {
+    "week": 13,
+    "lineup": null,
+    "pickups": [],
+    "divisionMoves": null,
+    "rosterLimit": 16,
+    "rosterUsed": 16,
+    "rosterReserved": [],
+    "irLimit": 1,
+    "taxiLimit": 0,
+    "ready": false,
+    "projectionFiles": [],
+    "projectionSource": null,
+    "projections": null,
+    "article": null,
+    "projectedUnmatched": null,
+    "waivers": null,
+    "byes": {
+      "fullStrength": 133.429,
+      "weeks": [
+        {
+          "week": 13,
+          "total": 131.301,
+          "loss": 2.128,
+          "unfilled": [],
+          "onBye": [
+            {
+              "name": "Jonathan Taylor",
+              "position": "RB",
+              "team": "IND"
+            },
+            {
+              "name": "Tre Tucker",
+              "position": "WR",
+              "team": "LV"
+            }
+          ],
+          "degraded": [
+            {
+              "slot": "RB",
+              "was": "Jonathan Taylor",
+              "now": null,
+              "drop": 2.128
+            }
+          ]
+        },
+        {
+          "week": 14,
+          "total": 133.429,
+          "loss": 0,
+          "unfilled": [],
+          "onBye": [],
+          "degraded": []
+        },
+        {
+          "week": 15,
+          "total": 133.429,
+          "loss": 0,
+          "unfilled": [],
+          "onBye": [],
+          "degraded": []
+        },
+        {
+          "week": 16,
+          "total": 133.429,
+          "loss": 0,
+          "unfilled": [],
+          "onBye": [],
+          "degraded": []
+        },
+        {
+          "week": 17,
+          "total": 133.429,
+          "loss": 0,
+          "unfilled": [],
+          "onBye": [],
+          "degraded": []
+        },
+        {
+          "week": 18,
+          "total": 133.429,
+          "loss": 0,
+          "unfilled": [],
+          "onBye": [],
+          "degraded": []
+        }
+      ],
+      "trouble": [
+        {
+          "week": 13,
+          "total": 131.301,
+          "loss": 2.128,
+          "unfilled": [],
+          "onBye": [
+            {
+              "name": "Jonathan Taylor",
+              "position": "RB",
+              "team": "IND"
+            },
+            {
+              "name": "Tre Tucker",
+              "position": "WR",
+              "team": "LV"
+            }
+          ],
+          "degraded": [
+            {
+              "slot": "RB",
+              "was": "Jonathan Taylor",
+              "now": null,
+              "drop": 2.128
+            }
+          ]
+        }
+      ],
+      "band": 2
+    },
+    "projectionDir": "data/current_season/weeks/wk13/projections/",
+    "scheduleLoaded": true,
+    "lineSource": "ESPN / DraftKings",
+    "lineTotals": true,
+    "lines": [
+      {
+        "team": "ARI",
+        "spread": 4.5,
+        "total": 38.5
+      },
+      {
+        "team": "ATL",
+        "spread": 5.5,
+        "total": 54.5
+      },
+      {
+        "team": "BUF",
+        "spread": -9.5,
+        "total": 42.5
+      },
+      {
+        "team": "CAR",
+        "spread": 6.5,
+        "total": 43.5
+      },
+      {
+        "team": "CHI",
+        "spread": -3.5,
+        "total": 47.5
+      },
+      {
+        "team": "CIN",
+        "spread": -7,
+        "total": 43.5
+      },
+      {
+        "team": "CLE",
+        "spread": 7,
+        "total": 43.5
+      },
+      {
+        "team": "DAL",
+        "spread": 6.5,
+        "total": 51.5
+      },
+      {
+        "team": "DEN",
+        "spread": -14.5,
+        "total": 35.5
+      },
+      {
+        "team": "DET",
+        "spread": -5.5,
+        "total": 54.5
+      },
+      {
+        "team": "GB",
+        "spread": -7.5,
+        "total": 43.5
+      },
+      {
+        "team": "HOU",
+        "spread": -2.5,
+        "total": 39.5
+      },
+      {
+        "team": "JAX",
+        "spread": 3.5,
+        "total": 47.5
+      },
+      {
+        "team": "KC",
+        "spread": -2.5,
+        "total": 43.5
+      },
+      {
+        "team": "LAC",
+        "spread": 7,
+        "total": 40.5
+      },
+      {
+        "team": "LAR",
+        "spread": 2.5,
+        "total": 43.5
+      },
+      {
+        "team": "MIA",
+        "spread": 14.5,
+        "total": 35.5
+      },
+      {
+        "team": "MIN",
+        "spread": -6.5,
+        "total": 43.5
+      },
+      {
+        "team": "NE",
+        "spread": 9.5,
+        "total": 42.5
+      },
+      {
+        "team": "NO",
+        "spread": 7.5,
+        "total": 43.5
+      },
+      {
+        "team": "NYG",
+        "spread": 6.5,
+        "total": 46.5
+      },
+      {
+        "team": "PHI",
+        "spread": -4.5,
+        "total": 38.5
+      },
+      {
+        "team": "PIT",
+        "spread": 2.5,
+        "total": 39.5
+      },
+      {
+        "team": "SEA",
+        "spread": -6.5,
+        "total": 51.5
+      },
+      {
+        "team": "SF",
+        "spread": -6.5,
+        "total": 46.5
+      },
+      {
+        "team": "TB",
+        "spread": -7,
+        "total": 40.5
+      },
+      {
+        "team": "TEN",
+        "spread": 5.5,
+        "total": 45.5
+      },
+      {
+        "team": "WAS",
+        "spread": -5.5,
+        "total": 45.5
+      }
+    ],
+    "unpricedPositions": [],
+    "roster": [
+      {
+        "playerId": "14802",
+        "name": "Jonathan Taylor",
+        "position": "RB",
+        "team": "IND",
+        "onBye": true,
+        "spread": null,
+        "gameTotal": null,
+        "matchup": null,
+        "seasonPerWeek": 17.208,
+        "floor": 9.6,
+        "value": 15.932
+      },
+      {
+        "playerId": "15751",
+        "name": "Drake London",
+        "position": "WR",
+        "team": "ATL",
+        "onBye": false,
+        "spread": 5.5,
+        "gameTotal": 54.5,
+        "matchup": {
+          "opponent": "DET",
+          "isHome": true,
+          "rank": 29,
+          "against": "pass",
+          "favourable": "good"
+        },
+        "seasonPerWeek": 15.3,
+        "floor": 8.9,
+        "value": 13.276
+      },
+      {
+        "playerId": "16615",
+        "name": "Malik Nabers",
+        "position": "WR",
+        "team": "NYG",
+        "onBye": false,
+        "spread": 6.5,
+        "gameTotal": 46.5,
+        "matchup": {
+          "opponent": "SF",
+          "isHome": true,
+          "rank": 14,
+          "against": "pass",
+          "favourable": "neutral"
+        },
+        "seasonPerWeek": 16.4,
+        "floor": 9.3,
+        "value": 14.767
+      },
+      {
+        "playerId": "14835",
+        "name": "Tee Higgins",
+        "position": "WR",
+        "team": "CIN",
+        "onBye": false,
+        "spread": -7,
+        "gameTotal": 43.5,
+        "matchup": {
+          "opponent": "CLE",
+          "isHome": false,
+          "rank": 7,
+          "against": "pass",
+          "favourable": "bad"
+        },
+        "seasonPerWeek": 18.97,
+        "floor": 10.82,
+        "value": 16.373
+      },
+      {
+        "playerId": "12611",
+        "name": "Jared Goff",
+        "position": "QB",
+        "team": "DET",
+        "onBye": false,
+        "spread": -5.5,
+        "gameTotal": 54.5,
+        "matchup": {
+          "opponent": "ATL",
+          "isHome": false,
+          "rank": 28,
+          "against": "pass",
+          "favourable": "good"
+        },
+        "seasonPerWeek": 28.818,
+        "floor": 23,
+        "value": 26.644
+      },
+      {
+        "playerId": "17052",
+        "name": "Bhayshul Tuten",
+        "position": "RB",
+        "team": "JAX",
+        "onBye": false,
+        "spread": 3.5,
+        "gameTotal": 47.5,
+        "matchup": {
+          "opponent": "CHI",
+          "isHome": false,
+          "rank": 13,
+          "against": "rush",
+          "favourable": "neutral"
+        },
+        "seasonPerWeek": 15.08,
+        "floor": 9.5,
+        "value": 13.246
+      },
+      {
+        "playerId": "17070",
+        "name": "Luther Burden",
+        "position": "WR",
+        "team": "CHI",
+        "onBye": false,
+        "spread": -3.5,
+        "gameTotal": 47.5,
+        "matchup": {
+          "opponent": "JAX",
+          "isHome": true,
+          "rank": 20,
+          "against": "pass",
+          "favourable": "neutral"
+        },
+        "seasonPerWeek": 13.645,
+        "floor": 7.5,
+        "value": 10.914
+      },
+      {
+        "playerId": "0524",
+        "name": "Minnesota Vikings",
+        "position": "DEF",
+        "team": "MIN",
+        "onBye": false,
+        "spread": -6.5,
+        "gameTotal": 43.5,
+        "matchup": {
+          "opponent": "CAR",
+          "isHome": true,
+          "rank": null,
+          "against": null,
+          "favourable": null
+        },
+        "seasonPerWeek": 14,
+        "floor": 7,
+        "value": 12.487
+      },
+      {
+        "playerId": "14800",
+        "name": "J.K. Dobbins",
+        "position": "RB",
+        "team": "DEN",
+        "onBye": false,
+        "spread": -14.5,
+        "gameTotal": 35.5,
+        "matchup": {
+          "opponent": "MIA",
+          "isHome": true,
+          "rank": 15,
+          "against": "rush",
+          "favourable": "neutral"
+        },
+        "seasonPerWeek": 5.95,
+        "floor": 2.82,
+        "value": 1.456
+      },
+      {
+        "playerId": "12860",
+        "name": "Ka'imi Fairbairn",
+        "position": "K",
+        "team": "HOU",
+        "onBye": false,
+        "spread": -2.5,
+        "gameTotal": 39.5,
+        "matchup": {
+          "opponent": "PIT",
+          "isHome": false,
+          "rank": null,
+          "against": null,
+          "favourable": null
+        },
+        "seasonPerWeek": 11.273,
+        "floor": 7,
+        "value": 10.293
+      },
+      {
+        "playerId": "14782",
+        "name": "Jordan Love",
+        "position": "QB",
+        "team": "GB",
+        "onBye": false,
+        "spread": -7.5,
+        "gameTotal": 43.5,
+        "matchup": {
+          "opponent": "NO",
+          "isHome": false,
+          "rank": 10,
+          "against": "pass",
+          "favourable": "bad"
+        },
+        "seasonPerWeek": 25.909,
+        "floor": 17,
+        "value": 22.919
+      },
+      {
+        "playerId": "14136",
+        "name": "Deebo Samuel",
+        "position": "WR",
+        "team": "SF",
+        "onBye": false,
+        "spread": -6.5,
+        "gameTotal": 46.5,
+        "matchup": {
+          "opponent": "NYG",
+          "isHome": false,
+          "rank": 5,
+          "against": "pass",
+          "favourable": "bad"
+        },
+        "seasonPerWeek": 13.488,
+        "floor": 6.98,
+        "value": 10.385
+      },
+      {
+        "playerId": "16287",
+        "name": "Tre Tucker",
+        "position": "WR",
+        "team": "LV",
+        "onBye": true,
+        "spread": null,
+        "gameTotal": null,
+        "matchup": null,
+        "seasonPerWeek": 10.3,
+        "floor": 3.66,
+        "value": 6.412
+      },
+      {
+        "playerId": "15889",
+        "name": "Chigoziem Okonkwo",
+        "position": "TE",
+        "team": "WAS",
+        "onBye": false,
+        "spread": -5.5,
+        "gameTotal": 45.5,
+        "matchup": {
+          "opponent": "TEN",
+          "isHome": false,
+          "rank": 32,
+          "against": "pass",
+          "favourable": "good"
+        },
+        "seasonPerWeek": 7.856,
+        "floor": 4.56,
+        "value": 5.924
+      },
+      {
+        "playerId": "17485",
+        "name": "Kaelon Black",
+        "position": "RB",
+        "team": "SF",
+        "onBye": false,
+        "spread": -6.5,
+        "gameTotal": 46.5,
+        "matchup": {
+          "opponent": "NYG",
+          "isHome": false,
+          "rank": 22,
+          "against": "rush",
+          "favourable": "good"
+        },
+        "seasonPerWeek": 5.036,
+        "floor": 1.6,
+        "value": -0.11
+      },
+      {
+        "playerId": "14138",
+        "name": "T.J. Hockenson",
+        "position": "TE",
+        "team": "MIN",
+        "onBye": false,
+        "spread": -6.5,
+        "gameTotal": 43.5,
+        "matchup": {
+          "opponent": "CAR",
+          "isHome": true,
+          "rank": 11,
+          "against": "pass",
+          "favourable": "neutral"
+        },
+        "seasonPerWeek": 11.46,
+        "floor": 5.34,
+        "value": 9.084
+      }
+    ]
+  },
+  "warnings": [],
+  "notes": []
+}

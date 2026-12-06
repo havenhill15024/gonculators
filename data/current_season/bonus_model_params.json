@@ -1,0 +1,97 @@
+{
+  "_model": "expected_games = G * Phi((total/G - threshold)/s)",
+  "_seasons": "2021-2025",
+  "groups": {
+    "WR_rec": {
+      "stat": "rec_yds",
+      "spread_s": 34,
+      "thresholds": [
+        100,
+        150
+      ],
+      "n": 396,
+      "r2": {
+        "100": 0.702,
+        "150": 0.425
+      }
+    },
+    "TE_rec": {
+      "stat": "rec_yds",
+      "spread_s": 29,
+      "thresholds": [
+        100,
+        150
+      ],
+      "n": 161,
+      "r2": {
+        "100": 0.661,
+        "150": -0.019
+      }
+    },
+    "RB_rush": {
+      "stat": "rush_yds",
+      "spread_s": 37,
+      "thresholds": [
+        100,
+        150
+      ],
+      "n": 481,
+      "r2": {
+        "100": 0.828,
+        "150": 0.587
+      }
+    },
+    "RB_rec": {
+      "stat": "rec_yds",
+      "spread_s": 29,
+      "thresholds": [
+        100,
+        150
+      ],
+      "n": 147,
+      "r2": {
+        "100": 0.091,
+        "150": null
+      }
+    },
+    "QB_pass": {
+      "stat": "pass_yds",
+      "spread_s": 73,
+      "thresholds": [
+        300,
+        400
+      ],
+      "n": 163,
+      "r2": {
+        "300": 0.756,
+        "400": 0.396
+      }
+    },
+    "QB_rush": {
+      "stat": "rush_yds",
+      "spread_s": 30,
+      "thresholds": [
+        100,
+        150
+      ],
+      "n": 203,
+      "r2": {
+        "100": 0.768,
+        "150": 0.096
+      }
+    },
+    "WR_rush": {
+      "stat": "rush_yds",
+      "spread_s": 15,
+      "thresholds": [
+        100,
+        150
+      ],
+      "n": 66,
+      "r2": {
+        "100": null,
+        "150": null
+      }
+    }
+  }
+}

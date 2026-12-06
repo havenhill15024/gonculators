@@ -1,0 +1,546 @@
+{
+  "$schema": "../schema/league-config.schema.json",
+  "schema_version": "1.0",
+  "league": {
+    "id": "haven_hill",
+    "name": "Haven Hill FFL",
+    "season": 2026,
+    "notes": "12-team H2H, two conferences of six, 14-week regular season, 3 playoff weeks. Serpentine 16-round draft. Rules source: 'Haven Hill Fantasy Football League Rules 2025.docx' (2025-2026 season)."
+  },
+  "positions": [
+    "QB",
+    "RB",
+    "WR",
+    "TE",
+    "K",
+    "DEF"
+  ],
+  "roster": {
+    "size": 16,
+    "ir_slots": 1,
+    "starters": [
+      {
+        "slot_name": "QB",
+        "eligible": [
+          "QB"
+        ],
+        "count": 1
+      },
+      {
+        "slot_name": "RB",
+        "eligible": [
+          "RB"
+        ],
+        "count": 1
+      },
+      {
+        "slot_name": "WR",
+        "eligible": [
+          "WR"
+        ],
+        "count": 2
+      },
+      {
+        "slot_name": "TE",
+        "eligible": [
+          "TE"
+        ],
+        "count": 1
+      },
+      {
+        "slot_name": "FLEX",
+        "eligible": [
+          "RB",
+          "WR",
+          "TE"
+        ],
+        "count": 1
+      },
+      {
+        "slot_name": "K",
+        "eligible": [
+          "K"
+        ],
+        "count": 1
+      },
+      {
+        "slot_name": "DEF",
+        "eligible": [
+          "DEF"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "draft": {
+    "teams": 12,
+    "rounds": 16,
+    "order_type": "serpentine",
+    "round_one_order": null
+  },
+  "scoring": {
+    "point_unit": "points",
+    "notes": "Rushing/receiving yardage scoring applies to RB/WR/TE only. QBs get no RUSHING/RECEIVING yardage points, but do score passing yards (1 per 20), 300/400-yard bonuses, -2 per INT and per-game completion % tiers (see rules below; note corrected 2026-11-17). League is PPR (1 point per reception for RB/WR/TE), confirmed via MFL export CC rule. For per_game tiered rules (completion_pct, points_allowed, yards_allowed) on season-total projections, the engine treats the season average as the per-game value for every game. points_allowed maps to MFL OPA+STPA (opponent offense + special teams scoring), not total points on scoreboard against the defense.",
+    "rules": [
+      {
+        "id": "passing_td",
+        "type": "flat_per_occurrence",
+        "positions": [
+          "QB",
+          "RB",
+          "WR",
+          "TE",
+          "K"
+        ],
+        "stat": "passing_td",
+        "points_each": 5,
+        "description": "5 points per passing TD. K included for fake kick pass."
+      },
+      {
+        "id": "rushing_td",
+        "type": "flat_per_occurrence",
+        "positions": [
+          "QB",
+          "RB",
+          "WR",
+          "TE",
+          "K"
+        ],
+        "stat": "rushing_td",
+        "points_each": 5,
+        "description": "5 points per rushing TD. K included for fake kick run."
+      },
+      {
+        "id": "receiving_td",
+        "type": "flat_per_occurrence",
+        "positions": [
+          "QB",
+          "RB",
+          "WR",
+          "TE",
+          "K"
+        ],
+        "stat": "receiving_td",
+        "points_each": 5,
+        "description": "5 points per receiving TD."
+      },
+      {
+        "id": "return_td",
+        "type": "flat_per_occurrence",
+        "positions": [
+          "RB",
+          "WR",
+          "TE"
+        ],
+        "stat": "return_td",
+        "points_each": 5,
+        "description": "5 points per punt or kickoff return TD. RB/WR/TE only per rules."
+      },
+      {
+        "id": "fumble_recovery_td",
+        "type": "flat_per_occurrence",
+        "positions": [
+          "QB",
+          "RB",
+          "WR",
+          "TE",
+          "K"
+        ],
+        "stat": "fumble_recovery_td",
+        "points_each": 5,
+        "description": "5 points per offensive fumble recovery TD."
+      },
+      {
+        "id": "two_point_conversion",
+        "type": "flat_per_occurrence",
+        "positions": [
+          "QB",
+          "RB",
+          "WR",
+          "TE",
+          "K"
+        ],
+        "stat": "two_point_conversions",
+        "points_each": 2,
+        "description": "2 points per pass/rush/rec 2PC."
+      },
+      {
+        "id": "passing_yards",
+        "type": "per_unit",
+        "positions": [
+          "QB"
+        ],
+        "stat": "passing_yards",
+        "points_per_unit": 1,
+        "unit_size": 20,
+        "description": "1 point per 20 passing yards (floored)."
+      },
+      {
+        "id": "passing_yards_bonus",
+        "type": "tiered",
+        "positions": [
+          "QB"
+        ],
+        "stat": "passing_yards",
+        "scope": "per_game",
+        "tiers": [
+          {
+            "at_least": 300,
+            "points": 3
+          },
+          {
+            "at_least": 400,
+            "points": 5
+          }
+        ],
+        "description": "300-399 pass yards: +3; 400+: +5 (highest tier wins per game)."
+      },
+      {
+        "id": "interception_thrown",
+        "type": "flat_per_occurrence",
+        "positions": [
+          "QB"
+        ],
+        "stat": "interceptions_thrown",
+        "points_each": -2,
+        "description": "-2 per interception thrown."
+      },
+      {
+        "id": "completion_pct",
+        "type": "tiered",
+        "positions": [
+          "QB"
+        ],
+        "stat": "passing_completion_pct",
+        "scope": "per_game",
+        "tiers": [
+          {
+            "at_least": 0,
+            "points": -5
+          },
+          {
+            "at_least": 55.01,
+            "points": 0
+          },
+          {
+            "at_least": 63.01,
+            "points": 3
+          },
+          {
+            "at_least": 67.01,
+            "points": 6
+          },
+          {
+            "at_least": 72.01,
+            "points": 9
+          }
+        ],
+        "description": "Completion %: 0-55 -5; 55.01-63 0; 63.01-67 +3; 67.01-72 +6; 72.01+ +9. Per game.",
+        "stat_is_rate": true,
+        "per_game_sd": 8
+      },
+      {
+        "id": "rushing_yards",
+        "type": "per_unit",
+        "positions": [
+          "RB",
+          "WR",
+          "TE"
+        ],
+        "stat": "rushing_yards",
+        "points_per_unit": 1,
+        "unit_size": 10,
+        "description": "1 point per 10 rushing yards (floored)."
+      },
+      {
+        "id": "receiving_yards",
+        "type": "per_unit",
+        "positions": [
+          "RB",
+          "WR",
+          "TE"
+        ],
+        "stat": "receiving_yards",
+        "points_per_unit": 1,
+        "unit_size": 10,
+        "description": "1 point per 10 receiving yards (floored)."
+      },
+      {
+        "id": "rushing_yards_bonus",
+        "type": "tiered",
+        "positions": [
+          "RB",
+          "WR",
+          "TE"
+        ],
+        "stat": "rushing_yards",
+        "scope": "per_game",
+        "tiers": [
+          {
+            "at_least": 100,
+            "points": 3
+          },
+          {
+            "at_least": 150,
+            "points": 5
+          }
+        ],
+        "description": "100+ rush yards in a game: +3; 150+: +5. Highest tier wins (not additive)."
+      },
+      {
+        "id": "receiving_yards_bonus",
+        "type": "tiered",
+        "positions": [
+          "RB",
+          "WR",
+          "TE"
+        ],
+        "stat": "receiving_yards",
+        "scope": "per_game",
+        "tiers": [
+          {
+            "at_least": 100,
+            "points": 3
+          },
+          {
+            "at_least": 150,
+            "points": 5
+          }
+        ],
+        "description": "100+ rec yards in a game: +3; 150+: +5. Separate from rushing bonus per rules doc."
+      },
+      {
+        "id": "reception",
+        "type": "per_unit",
+        "positions": [
+          "RB",
+          "WR",
+          "TE"
+        ],
+        "stat": "receptions",
+        "points_per_unit": 1,
+        "unit_size": 1,
+        "description": "1 point per reception (PPR). Confirmed against MFL export (CC rule, range 0-99, *1). Rules doc did not mention PPR."
+      },
+      {
+        "id": "extra_point",
+        "type": "flat_per_occurrence",
+        "positions": [
+          "K"
+        ],
+        "stat": "extra_points_made",
+        "points_each": 1,
+        "description": "1 point per XP made."
+      },
+      {
+        "id": "field_goal_distance",
+        "type": "tiered",
+        "positions": [
+          "K"
+        ],
+        "stat": "field_goal_yards",
+        "scope": "per_event",
+        "tiers": [
+          {
+            "at_least": 0,
+            "points": 3
+          },
+          {
+            "at_least": 40,
+            "points": 4
+          },
+          {
+            "at_least": 50,
+            "points": 5
+          }
+        ],
+        "description": "FG value by distance: 0-39: 3; 40-49: 4; 50+: 5. Applied per FG (per_event scope)."
+      },
+      {
+        "id": "defensive_fumble_recovery",
+        "type": "flat_per_occurrence",
+        "positions": [
+          "DEF"
+        ],
+        "stat": "defensive_fumbles_recovered",
+        "points_each": 2,
+        "description": "2 points per defensive fumble recovery. Confirmed against MFL export (FC rule)."
+      },
+      {
+        "id": "defensive_interception",
+        "type": "flat_per_occurrence",
+        "positions": [
+          "DEF"
+        ],
+        "stat": "defensive_interceptions",
+        "points_each": 2,
+        "description": "2 points per defensive interception. Confirmed against MFL export (IC rule)."
+      },
+      {
+        "id": "safety",
+        "type": "flat_per_occurrence",
+        "positions": [
+          "DEF"
+        ],
+        "stat": "safeties",
+        "points_each": 2,
+        "description": "2 points per safety."
+      },
+      {
+        "id": "defensive_st_td",
+        "type": "flat_per_occurrence",
+        "positions": [
+          "DEF"
+        ],
+        "stat": "defensive_td",
+        "points_each": 5,
+        "description": "5 points per defensive or special teams TD: int return, fumble rec, blocked punt/FG, punt return, KO return, missed FG return."
+      },
+      {
+        "id": "defensive_2pt_return",
+        "type": "flat_per_occurrence",
+        "positions": [
+          "DEF"
+        ],
+        "stat": "defensive_2pt_return",
+        "points_each": 2,
+        "description": "2 points per 2-point conversion returned for TD by defense."
+      },
+      {
+        "id": "points_allowed",
+        "type": "tiered",
+        "positions": [
+          "DEF"
+        ],
+        "stat": "points_allowed",
+        "scope": "per_game",
+        "tiers": [
+          {
+            "at_least": 0,
+            "points": 10
+          },
+          {
+            "at_least": 1,
+            "points": 7
+          },
+          {
+            "at_least": 7,
+            "points": 4
+          },
+          {
+            "at_least": 21,
+            "points": 1
+          },
+          {
+            "at_least": 30,
+            "points": -2
+          },
+          {
+            "at_least": 40,
+            "points": -5
+          },
+          {
+            "at_least": 50,
+            "points": -10
+          }
+        ],
+        "description": "Points allowed tiers (per game, opponent offense + special teams scoring only, excluding pick-6/fumble return TDs against you): 0=10; 1-6=7; 7-20=4; 21-29=1; 30-39=-2; 40-49=-5; 50+=-10."
+      },
+      {
+        "id": "yards_allowed",
+        "type": "tiered",
+        "positions": [
+          "DEF"
+        ],
+        "stat": "yards_allowed",
+        "scope": "per_game",
+        "tiers": [
+          {
+            "at_least": 0,
+            "points": 10
+          },
+          {
+            "at_least": 200,
+            "points": 7
+          },
+          {
+            "at_least": 300,
+            "points": 4
+          },
+          {
+            "at_least": 400,
+            "points": 0
+          },
+          {
+            "at_least": 500,
+            "points": -5
+          }
+        ],
+        "description": "Net yards allowed tiers (per game): 0-199=10; 200-299=7; 300-399=4; 400-499=0; 500+=-5."
+      }
+    ],
+    "vbd_multipliers": {
+      "QB": 1.0,
+      "RB": 1.0,
+      "WR": 1.0,
+      "TE": 1.0,
+      "K": 0.5,
+      "DEF": 0.5
+    },
+    "tier_break_multiplier": 2.0,
+    "adp_sd": 11,
+    "flex_fill_need_by_position": {
+      "TE": 0.5
+    }
+  },
+  "in_season": {
+    "notes": "Gift copy for The Gonculators (franchise 0004). Built from Chris's Haven Hill tool, December 2026. Projections come from Sleeper's free API rather than Footballguys; see scripts/fetch_sleeper.mjs.",
+    "mfl": {
+      "host": "www45",
+      "league_id": "71627",
+      "season": 2026,
+      "franchise_id": "0004",
+      "franchise_name": "The Gonculators",
+      "division_id": "01",
+      "division_name": "Gold",
+      "pool_size": 12,
+      "position_map": {
+        "QB": "QB",
+        "RB": "RB",
+        "WR": "WR",
+        "TE": "TE",
+        "PK": "K",
+        "Def": "DEF"
+      },
+      "position_map_notes": "Unlike Dutch, TE is a REAL position here with its own starting slot, so it must NOT be collapsed into WR. There is no offensive-team position. The peer group for any comparison is the whole 12-team league rather than the 6-team division, since the league is small enough that splitting it halves an already thin sample. Five different Dinnins own teams in this league, which is why findFranchise refuses to resolve a bare surname."
+    },
+    "waivers": {
+      "model": "fee_per_claim",
+      "max_per_season": null,
+      "max_per_week": null,
+      "fee_per_claim_usd": 5,
+      "roster_size_fixed": 16,
+      "order": "reverse_standings",
+      "process_times": [
+        "24 hours before the first game of the week",
+        "Saturday 1:00 pm"
+      ],
+      "notes": "COMPLETELY DIFFERENT CONSTRAINT FROM DUTCH, and the recommendation logic must reflect it. Dutch rations claims (7 for the season, 1 per week, free), so the question there is whether a target is worth one of a scarce few. Haven Hill has no claim limit but charges $5 a pickup and fixes the roster at exactly 16, so every add forces a drop. The question here is whether the add beats the worst player you would drop by more than the fee is worth, and whether the reverse-standings waiver order will even let you land him. Rules source: 'Haven Hill Fantasy Football League Rules 2025.docx'. Chris is the commissioner and receives the waiver emails."
+    },
+    "roster": {
+      "ir_slots": 1,
+      "ir_notes": "One IR slot, usable on any rostered player with no injury-report requirement. It opens a roster spot, but the $5 fee still applies to the replacement."
+    },
+    "consistency": {
+      "floor_percentile": 20,
+      "downside_lambda": 0.5,
+      "recent_form_weeks": 4
+    },
+    "schedule": {
+      "regular_season_weeks": 14,
+      "playoff_weeks": 3,
+      "trade_deadline_week": 11,
+      "notes": "Head to head, two six-team divisions. Top three in each division play for the Super Bowl, bottom three for the Toilet Bowl. No trades after week 11."
+    }
+  }
+}
