@@ -1,0 +1,67 @@
+name: Refresh the page
+
+on:
+  schedule:
+    # Times are UTC (Eastern + 5 hours in winter).
+    - cron: '17 10 * * *'      # daily, 5:17 am
+    - cron: '31 23 * * 1,4'    # Thu and Mon, 6:31 pm, before the night game
+    - cron: '41 15 * * 0'      # Sunday 10:41 am
+    - cron: '41 16 * * 0'      # Sunday 11:41 am, after 1 pm inactives
+    - cron: '41 19 * * 0'      # Sunday 2:41 pm, after late-game inactives
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch from MyFantasyLeague
+        continue-on-error: true
+        env:
+          MFL_API_KEY: ${{ secrets.MFL_API_KEY }}
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+        run: node scripts/fetch_mfl.mjs --catch-up --league haven_hill
+
+      - name: Fetch projections from Sleeper
+        continue-on-error: true
+        env:
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+        run: node scripts/fetch_sleeper.mjs
+
+      - name: Build
+        run: node scripts/build_season.mjs
+
+      - name: Save the new data back to the repository
+        run: |
+          git config user.name "gonculators-bot"
+          git config user.email "gonculators-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Data refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
+
+      - name: Assemble the site
+        run: cp data/current_season/season.haven_hill.json site/season.json
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
