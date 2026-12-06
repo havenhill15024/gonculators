@@ -1070,12 +1070,14 @@ const lineupThisWeek = (() => {
 //   3. One pickup per player replaced. The board lists every running back who
 //      beats the same fill-in; recommending five of them to make one swap is
 //      five $5 fees for one roster spot.
-// Each pickup is paired with the next drop candidate, which the board already
-// orders weakest first.
+// No drop is suggested. Chris's call, 2026-12-06: the board ranks drops by
+// this week's lineup value alone, so it named the backup quarterback, who is
+// the team's injury insurance and a starter a rival would claim immediately
+// before the playoffs. Who to cut is a roster-construction judgment the
+// numbers here cannot see, so the page leaves it to the owner.
 const pickupsThisWeek = (() => {
   if (!waivers?.board) return [];
   const band = waivers.closeBand ?? 2;
-  const drops = [...(waivers.dropCandidates ?? [])];
   const replaced = new Set();
   const out = [];
   for (const c of waivers.board) {
@@ -1086,7 +1088,6 @@ const pickupsThisWeek = (() => {
     const key = c.displaces?.name ?? c.wouldBeat?.name ?? `slot:${c.position}`;
     if (replaced.has(key)) continue;
     replaced.add(key);
-    const drop = drops.shift() ?? null;
     const alternatives = waivers.board
       .filter(o => o !== c && o.claim?.verdict === 'spend' && o.margin > band && !injuryOf(o.playerId)?.out && (o.displaces?.name ?? o.wouldBeat?.name) === key)
       .slice(0, 2).map(o => ({ name: o.name, team: o.team, projected: Number(o.projected.toFixed(2)) }));
@@ -1095,7 +1096,6 @@ const pickupsThisWeek = (() => {
       replaces: c.displaces ? { name: c.displaces.name, projected: Number(c.displaces.projected.toFixed(2)) } : null,
       gain: Number(c.margin.toFixed(2)),
       coversBye: (c.coversBye ?? []).map(b => b.week),
-      drop: drop ? { name: drop.name, position: drop.position, projected: Number(drop.projected.toFixed(2)), why: drop.reason ?? [] } : null,
       alternatives,
     });
   }

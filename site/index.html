@@ -171,6 +171,7 @@ function render(d) {
 
   // ---- Waivers ---------------------------------------------------------
   html += `<section><h2>Waiver wire <span class="right">$5 per pickup</span></h2>`;
+  if (L && (tw.pickups ?? []).length) html += `<div class="empty" style="padding-bottom:4px">Each pickup means dropping someone. Who goes is your call.</div>`;
   const picks = tw.pickups ?? [];
   if (!L) {
     html += `<div class="empty">Waiver advice appears once this week's projections are in.</div>`;
@@ -181,7 +182,6 @@ function render(d) {
       const bye = p.coversBye?.length ? ` and covers the week ${p.coversBye.join(', ')} bye` : '';
       html += `<div class="pick">
         <div class="line"><span class="verb add">ADD</span><span><b>${esc(p.add.name)}</b>${injTag(p.add.injury)} <span class="muted">${esc(p.add.position)}, ${esc(p.add.team)}</span></span></div>
-        ${p.drop ? `<div class="line" style="margin-top:4px"><span class="verb drop">DROP</span><span>${esc(p.drop.name)} <span class="muted">${esc(p.drop.position)}</span></span></div>` : ''}
         <div class="why">Projects ${pts(p.add.projected)}, about ${pts(p.gain)} more than ${esc(p.replaces?.name ?? 'your current starter')}${bye}.${
           p.alternatives?.length ? ` If he's gone: ${p.alternatives.map(a => esc(a.name)).join(' or ').replace(/\.$/, '')}.` : ''}</div>
       </div>`;
