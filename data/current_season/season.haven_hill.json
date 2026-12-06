@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T22:31:25.209Z",
+  "generated": "2026-12-06T22:46:03.225Z",
   "hasMoneyModel": false,
   "positions": [
     "QB",
@@ -3756,14 +3756,6 @@
         "coversBye": [
           13
         ],
-        "drop": {
-          "name": "Jordan Love",
-          "position": "QB",
-          "projected": 26.98,
-          "why": [
-            "first man past the starting slots"
-          ]
-        },
         "alternatives": [
           {
             "name": "Woody Marks",
@@ -3774,148 +3766,8 @@
       }
     ],
     "divisionMoves": {
-      "since": "2026-12-06 22:31:19",
-      "moves": [
-        {
-          "franchiseId": "0008",
-          "added": [
-            {
-              "playerId": "0518",
-              "name": "Philadelphia Eagles",
-              "position": "DEF",
-              "team": "PHI"
-            },
-            {
-              "playerId": "16585",
-              "name": "Joe Milton",
-              "position": "QB",
-              "team": "DAL"
-            }
-          ],
-          "dropped": [
-            {
-              "playerId": "17503",
-              "name": "Germie Bernard",
-              "position": "WR",
-              "team": "PIT"
-            }
-          ],
-          "franchiseName": "Pyr Pressure",
-          "moves": 3
-        },
-        {
-          "franchiseId": "0007",
-          "added": [
-            {
-              "playerId": "16174",
-              "name": "Chris Rodriguez",
-              "position": "RB",
-              "team": "JAC"
-            }
-          ],
-          "dropped": [
-            {
-              "playerId": "0527",
-              "name": "Carolina Panthers",
-              "position": "DEF",
-              "team": "CAR"
-            }
-          ],
-          "franchiseName": "Giannetta University",
-          "moves": 2
-        },
-        {
-          "franchiseId": "0002",
-          "added": [
-            {
-              "playerId": "17472",
-              "name": "Jeremiyah Love",
-              "position": "RB",
-              "team": "ARI"
-            }
-          ],
-          "dropped": [
-            {
-              "playerId": "15255",
-              "name": "Kenneth Gainwell",
-              "position": "RB",
-              "team": "TBB"
-            }
-          ],
-          "franchiseName": "Lone Wolf",
-          "moves": 2
-        },
-        {
-          "franchiseId": "0011",
-          "added": [
-            {
-              "playerId": "17511",
-              "name": "Malachi Fields",
-              "position": "WR",
-              "team": "NYG"
-            }
-          ],
-          "dropped": [
-            {
-              "playerId": "16684",
-              "name": "Malik Washington",
-              "position": "WR",
-              "team": "MIA"
-            }
-          ],
-          "franchiseName": "Montezuma's Revenge",
-          "moves": 2
-        },
-        {
-          "franchiseId": "0004",
-          "added": [
-            {
-              "playerId": "14086",
-              "name": "Justice Hill",
-              "position": "RB",
-              "team": "BAL"
-            }
-          ],
-          "dropped": [
-            {
-              "playerId": "14800",
-              "name": "J.K. Dobbins",
-              "position": "RB",
-              "team": "DEN"
-            }
-          ],
-          "franchiseName": "The Gonculators",
-          "moves": 2
-        },
-        {
-          "franchiseId": "0001",
-          "added": [
-            {
-              "playerId": "0501",
-              "name": "Buffalo Bills",
-              "position": "DEF",
-              "team": "BUF"
-            }
-          ],
-          "dropped": [],
-          "franchiseName": "Alone at Last",
-          "moves": 1
-        },
-        {
-          "franchiseId": "0006",
-          "added": [
-            {
-              "playerId": "16723",
-              "name": "AJ Barner",
-              "position": "TE",
-              "team": "SEA"
-            }
-          ],
-          "dropped": [],
-          "franchiseName": "Moldy Cheeseheads",
-          "moves": 1
-        }
-      ]
+      "since": "2026-12-06 22:45:59",
+      "moves": []
     },
     "rosterLimit": 16,
     "rosterUsed": 16,
