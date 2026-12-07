@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_first.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -63,5 +63,15 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      # GitHub occasionally fails to find the artifact it was handed seconds
+      # earlier (first seen 2026-12-07). A minute's wait and a second attempt
+      # clears it, so the page does not sit on yesterday's numbers.
+      - id: deploy_first
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before retrying the publish
+        if: steps.deploy_first.outcome == 'failure'
+        run: sleep 60
       - id: deploy
+        if: steps.deploy_first.outcome == 'failure'
         uses: actions/deploy-pages@v4
