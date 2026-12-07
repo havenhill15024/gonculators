@@ -1,6 +1,6 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-06T22:46:03.060Z",
+ "fetchedAt": "2026-12-07T11:21:53.645Z",
  "week": 13,
  "players": [
   {
@@ -10,6 +10,14 @@
    "team": "LAR",
    "status": "Questionable",
    "bodyPart": "Shoulder"
+  },
+  {
+   "sleeperId": "13429",
+   "name": "Seydou Traore",
+   "pos": "te",
+   "team": "MIA",
+   "status": "Questionable",
+   "bodyPart": "Calf"
   },
   {
    "sleeperId": "13533",
@@ -50,14 +58,6 @@
    "team": "ATL",
    "status": "Questionable",
    "bodyPart": "Concussion"
-  },
-  {
-   "sleeperId": "7600",
-   "name": "Pat Freiermuth",
-   "pos": "te",
-   "team": "PIT",
-   "status": "Questionable",
-   "bodyPart": "Illness"
   },
   {
    "sleeperId": "8112",
@@ -156,22 +156,6 @@
    "bodyPart": "Ankle"
   },
   {
-   "sleeperId": "6819",
-   "name": "Michael Pittman Jr.",
-   "pos": "wr",
-   "team": "PIT",
-   "status": "Questionable",
-   "bodyPart": "Foot"
-  },
-  {
-   "sleeperId": "11628",
-   "name": "Marvin Harrison Jr.",
-   "pos": "wr",
-   "team": "HOU",
-   "status": "Questionable",
-   "bodyPart": "Hamstring"
-  },
-  {
    "sleeperId": "12495",
    "name": "Ollie Gordon II",
    "pos": "rb",
@@ -185,6 +169,14 @@
    "pos": "te",
    "team": "ATL",
    "status": "Questionable",
+   "bodyPart": "Concussion"
+  },
+  {
+   "sleeperId": "7021",
+   "name": "Rico Dowdle",
+   "pos": "rb",
+   "team": "PIT",
+   "status": "Out",
    "bodyPart": "Concussion"
   },
   {
@@ -898,6 +890,14 @@
    "team": "CHI",
    "status": "IR",
    "bodyPart": "Knee"
+  },
+  {
+   "sleeperId": "13423",
+   "name": "Eli Heidenreich",
+   "pos": "rb",
+   "team": "PIT",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "13424",
@@ -2106,6 +2106,22 @@
    "team": null,
    "status": "NA",
    "bodyPart": "Undisclosed"
+  },
+  {
+   "sleeperId": "13491",
+   "name": "Kaden Wetjen",
+   "pos": "wr",
+   "team": "PIT",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
+   "sleeperId": "13289",
+   "name": "Drew Allar",
+   "pos": "qb",
+   "team": "PIT",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "6126",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T22:46:03.225Z",
+  "generated": "2026-12-07T11:21:53.976Z",
   "hasMoneyModel": false,
   "positions": [
     "QB",
@@ -3766,7 +3766,7 @@
       }
     ],
     "divisionMoves": {
-      "since": "2026-12-06 22:45:59",
+      "since": "2026-12-07 11:21:49",
       "moves": []
     },
     "rosterLimit": 16,
@@ -3834,11 +3834,11 @@
         "name": "Jaxon Smith-Njigba",
         "position": "WR",
         "team": "SEA",
-        "projected": 27.497,
+        "projected": 27.427,
         "outlook": {
-          "expected": 1.16,
-          "bust": 0.313,
-          "spike": 0.323
+          "expected": 1.15,
+          "bust": 0.317,
+          "spike": 0.319
         },
         "breakdown": [
           {
@@ -3847,11 +3847,11 @@
           },
           {
             "ruleId": "receiving_td",
-            "points": 5.699999999999999
+            "points": 5.6499999999999995
           },
           {
             "ruleId": "two_point_conversion",
-            "points": 0.12
+            "points": 0.1
           },
           {
             "ruleId": "receiving_yards",
@@ -4058,16 +4058,16 @@
         "name": "Sam Darnold",
         "position": "QB",
         "team": "SEA",
-        "projected": 25.356,
+        "projected": 25.264,
         "outlook": {
-          "expected": 2.12,
-          "bust": 0.12,
-          "spike": 0.626
+          "expected": 2.1,
+          "bust": 0.122,
+          "spike": 0.62
         },
         "breakdown": [
           {
             "ruleId": "passing_td",
-            "points": 9.85
+            "points": 9.75
           },
           {
             "ruleId": "rushing_td",
@@ -4092,7 +4092,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": 3.666682671307299,
+            "points": 3.6747818681999007,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -4646,16 +4646,16 @@
         "name": "Dak Prescott",
         "position": "QB",
         "team": "DAL",
-        "projected": 20.527,
+        "projected": 20.618,
         "outlook": {
-          "expected": 1.6,
-          "bust": 0.202,
-          "spike": 0.475
+          "expected": 1.62,
+          "bust": 0.198,
+          "spike": 0.482
         },
         "breakdown": [
           {
             "ruleId": "passing_td",
-            "points": 7.45
+            "points": 7.55
           },
           {
             "ruleId": "rushing_td",
@@ -4680,7 +4680,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": 2.0532388724771784,
+            "points": 2.043664430070166,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -5087,16 +5087,16 @@
         "name": "Mason Rudolph",
         "position": "QB",
         "team": "PIT",
-        "projected": 17.203,
+        "projected": 17.253,
         "outlook": {
-          "expected": 0.99,
-          "bust": 0.372,
-          "spike": 0.261
+          "expected": 1,
+          "bust": 0.368,
+          "spike": 0.264
         },
         "breakdown": [
           {
             "ruleId": "passing_td",
-            "points": 4.699999999999999
+            "points": 4.75
           },
           {
             "ruleId": "rushing_td",
@@ -5301,16 +5301,16 @@
         "name": "CeeDee Lamb",
         "position": "WR",
         "team": "DAL",
-        "projected": 16.384,
+        "projected": 16.431,
         "outlook": {
-          "expected": 0.49,
-          "bust": 0.613,
-          "spike": 0.087
+          "expected": 0.5,
+          "bust": 0.607,
+          "spike": 0.09
         },
         "breakdown": [
           {
             "ruleId": "receiving_td",
-            "points": 2.45
+            "points": 2.5
           },
           {
             "ruleId": "two_point_conversion",
@@ -5322,7 +5322,7 @@
           },
           {
             "ruleId": "receiving_yards_bonus",
-            "points": 0.854,
+            "points": 0.851,
             "note": "from tier_hits"
           },
           {
@@ -6496,7 +6496,7 @@
         "name": "George Pickens",
         "position": "WR",
         "team": "DAL",
-        "projected": 12.201,
+        "projected": 12.198,
         "outlook": {
           "expected": 0.33,
           "bust": 0.719,
@@ -6517,7 +6517,7 @@
           },
           {
             "ruleId": "receiving_yards_bonus",
-            "points": 0.491,
+            "points": 0.488,
             "note": "from tier_hits"
           },
           {
@@ -6621,16 +6621,16 @@
         "name": "Javonte Williams",
         "position": "RB",
         "team": "DAL",
-        "projected": 11.959,
+        "projected": 12.012,
         "outlook": {
-          "expected": 0.89,
-          "bust": 0.411,
-          "spike": 0.224
+          "expected": 0.9,
+          "bust": 0.407,
+          "spike": 0.228
         },
         "breakdown": [
           {
             "ruleId": "rushing_td",
-            "points": 3.9000000000000004
+            "points": 3.95
           },
           {
             "ruleId": "receiving_td",
@@ -6646,7 +6646,7 @@
           },
           {
             "ruleId": "rushing_yards_bonus",
-            "points": 0.366,
+            "points": 0.369,
             "note": "from tier_hits"
           },
           {
@@ -7116,7 +7116,7 @@
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 315.06"
+            "note": "naive per-game avg = 314.75"
           }
         ],
         "source": "Sleeper Projections"
@@ -7973,7 +7973,7 @@
         "name": "Brandon Aubrey",
         "position": "K",
         "team": "DAL",
-        "projected": 9.493,
+        "projected": 9.539,
         "outlook": {
           "expected": 0,
           "bust": 1,
@@ -7982,11 +7982,11 @@
         "breakdown": [
           {
             "ruleId": "extra_point",
-            "points": 2.47
+            "points": 2.48
           },
           {
             "ruleId": "field_goal_distance",
-            "points": 7.022800000000001,
+            "points": 7.059000000000001,
             "note": "expected over made-FG distance mix"
           }
         ],
@@ -8042,30 +8042,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "12437",
-        "name": "Jason Myers",
-        "position": "K",
-        "team": "SEA",
-        "projected": 9.448,
-        "outlook": {
-          "expected": 0,
-          "bust": 1,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "extra_point",
-            "points": 2.57
-          },
-          {
-            "ruleId": "field_goal_distance",
-            "points": 6.878000000000001,
-            "note": "expected over made-FG distance mix"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "17256",
         "name": "Jacory Croskey-Merritt",
         "position": "RB",
@@ -8106,6 +8082,30 @@
           {
             "ruleId": "reception",
             "points": 1
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "12437",
+        "name": "Jason Myers",
+        "position": "K",
+        "team": "SEA",
+        "projected": 9.402,
+        "outlook": {
+          "expected": 0,
+          "bust": 1,
+          "spike": 0
+        },
+        "breakdown": [
+          {
+            "ruleId": "extra_point",
+            "points": 2.56
+          },
+          {
+            "ruleId": "field_goal_distance",
+            "points": 6.841800000000001,
+            "note": "expected over made-FG distance mix"
           }
         ],
         "source": "Sleeper Projections"
@@ -8683,12 +8683,12 @@
           {
             "ruleId": "points_allowed",
             "points": 1,
-            "note": "naive per-game avg = 22.25"
+            "note": "naive per-game avg = 22.50"
           },
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 318.61"
+            "note": "naive per-game avg = 318.81"
           }
         ],
         "source": "Sleeper Projections"
@@ -9181,7 +9181,7 @@
         "name": "Rico Dowdle",
         "position": "RB",
         "team": "PIT",
-        "projected": 8.045,
+        "projected": 8.048,
         "outlook": {
           "expected": 0.37,
           "bust": 0.691,
@@ -9210,7 +9210,7 @@
           },
           {
             "ruleId": "rushing_yards_bonus",
-            "points": 0.17200000000000001,
+            "points": 0.17500000000000002,
             "note": "from tier_hits"
           },
           {
@@ -10269,16 +10269,16 @@
         "name": "Cooper Kupp",
         "position": "WR",
         "team": "SEA",
-        "projected": 6.771,
+        "projected": 6.721,
         "outlook": {
-          "expected": 0.33,
-          "bust": 0.719,
-          "spike": 0.044
+          "expected": 0.32,
+          "bust": 0.726,
+          "spike": 0.041
         },
         "breakdown": [
           {
             "ruleId": "receiving_td",
-            "points": 1.6500000000000001
+            "points": 1.6
           },
           {
             "ruleId": "two_point_conversion",
@@ -12823,7 +12823,7 @@
           {
             "ruleId": "points_allowed",
             "points": 1,
-            "note": "naive per-game avg = 29.25"
+            "note": "naive per-game avg = 29.00"
           }
         ],
         "source": "Sleeper Projections"
@@ -16747,26 +16747,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "17685",
-        "name": "Eli Heidenreich",
-        "position": "RB",
-        "team": "PIT",
-        "projected": 0.009,
-        "outlook": {
-          "expected": 0,
-          "bust": 1,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_yards_bonus",
-            "points": 0.009000000000000001,
-            "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "17648",
         "name": "Riley Nowakowski",
         "position": "RB",
@@ -16831,26 +16811,6 @@
         "name": "Jalen Reagor",
         "position": "WR",
         "team": "MIA",
-        "projected": 0.006,
-        "outlook": {
-          "expected": 0,
-          "bust": 1,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.006,
-            "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "17620",
-        "name": "Kaden Wetjen",
-        "position": "WR",
-        "team": "PIT",
         "projected": 0.006,
         "outlook": {
           "expected": 0,
@@ -17168,8 +17128,8 @@
       "unit": "LEAGUE",
       "currentTotal": 112.665,
       "unfilled": [],
-      "considered": 240,
-      "poolSize": 844,
+      "considered": 238,
+      "poolSize": 846,
       "closeBand": 2,
       "board": [
         {
@@ -18052,7 +18012,7 @@
             "playerId": "13595",
             "name": "Mason Rudolph",
             "team": "PIT",
-            "projected": 17.203,
+            "projected": 17.253,
             "gain": 0,
             "starts": false,
             "displaces": null
@@ -18832,22 +18792,12 @@
     "lines": [
       {
         "team": "DAL",
-        "spread": 7,
+        "spread": 6.5,
         "total": 51.5
       },
       {
-        "team": "HOU",
-        "spread": -2.5,
-        "total": 36.5
-      },
-      {
-        "team": "PIT",
-        "spread": 2.5,
-        "total": 36.5
-      },
-      {
         "team": "SEA",
-        "spread": -7,
+        "spread": -6.5,
         "total": 51.5
       }
     ],
@@ -19005,8 +18955,8 @@
         "position": "K",
         "team": "HOU",
         "onBye": false,
-        "spread": -2.5,
-        "gameTotal": 36.5,
+        "spread": null,
+        "gameTotal": null,
         "matchup": {
           "opponent": "PIT",
           "isHome": false,
@@ -19142,7 +19092,7 @@
     ]
   },
   "warnings": [
-    "Not yet priced: MIA at DEN; PHI at ARI; CAR at MIN; BUF at NE; DET at ATL; JAX at CHI; CIN at CLE; WAS at TEN; GB at NO; SF at NYG; LAC at TB; KC at LAR."
+    "Not yet priced: KC at LAR; DET at ATL; JAX at CHI; CIN at CLE; WAS at TEN; GB at NO; SF at NYG; LAC at TB; MIA at DEN; PHI at ARI; CAR at MIN; BUF at NE; HOU at PIT."
   ],
   "notes": []
 }
