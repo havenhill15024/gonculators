@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T11:21:53.976Z",
+  "generated": "2026-12-07T15:28:44.908Z",
   "hasMoneyModel": false,
   "positions": [
     "QB",
@@ -3766,7 +3766,7 @@
       }
     ],
     "divisionMoves": {
-      "since": "2026-12-07 11:21:49",
+      "since": "2026-12-07 15:28:40",
       "moves": []
     },
     "rosterLimit": 16,
@@ -3834,7 +3834,7 @@
         "name": "Jaxon Smith-Njigba",
         "position": "WR",
         "team": "SEA",
-        "projected": 27.427,
+        "projected": 27.435,
         "outlook": {
           "expected": 1.15,
           "bust": 0.317,
@@ -3859,7 +3859,7 @@
           },
           {
             "ruleId": "receiving_yards_bonus",
-            "points": 2.577,
+            "points": 2.585,
             "note": "from tier_hits"
           },
           {
@@ -4058,7 +4058,7 @@
         "name": "Sam Darnold",
         "position": "QB",
         "team": "SEA",
-        "projected": 25.264,
+        "projected": 25.262,
         "outlook": {
           "expected": 2.1,
           "bust": 0.122,
@@ -4083,7 +4083,7 @@
           },
           {
             "ruleId": "passing_yards_bonus",
-            "points": 0.689,
+            "points": 0.692,
             "note": "from tier_hits"
           },
           {
@@ -4092,7 +4092,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": 3.6747818681999007,
+            "points": 3.6703768864402275,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -4593,6 +4593,51 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "12620",
+        "name": "Dak Prescott",
+        "position": "QB",
+        "team": "DAL",
+        "projected": 20.627,
+        "outlook": {
+          "expected": 1.62,
+          "bust": 0.198,
+          "spike": 0.482
+        },
+        "breakdown": [
+          {
+            "ruleId": "passing_td",
+            "points": 7.55
+          },
+          {
+            "ruleId": "rushing_td",
+            "points": 0.55
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.26
+          },
+          {
+            "ruleId": "passing_yards",
+            "points": 11
+          },
+          {
+            "ruleId": "passing_yards_bonus",
+            "points": 0.6139999999999999,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "interception_thrown",
+            "points": -1.4
+          },
+          {
+            "ruleId": "completion_pct",
+            "points": 2.053238872477178,
+            "note": "variance-aware (sd=8)"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "16598",
         "name": "Bucky Irving",
         "position": "RB",
@@ -4637,51 +4682,6 @@
           {
             "ruleId": "reception",
             "points": 3
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "12620",
-        "name": "Dak Prescott",
-        "position": "QB",
-        "team": "DAL",
-        "projected": 20.618,
-        "outlook": {
-          "expected": 1.62,
-          "bust": 0.198,
-          "spike": 0.482
-        },
-        "breakdown": [
-          {
-            "ruleId": "passing_td",
-            "points": 7.55
-          },
-          {
-            "ruleId": "rushing_td",
-            "points": 0.55
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.26
-          },
-          {
-            "ruleId": "passing_yards",
-            "points": 11
-          },
-          {
-            "ruleId": "passing_yards_bonus",
-            "points": 0.6139999999999999,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "interception_thrown",
-            "points": -1.4
-          },
-          {
-            "ruleId": "completion_pct",
-            "points": 2.043664430070166,
-            "note": "variance-aware (sd=8)"
           }
         ],
         "source": "Sleeper Projections"
@@ -5301,7 +5301,7 @@
         "name": "CeeDee Lamb",
         "position": "WR",
         "team": "DAL",
-        "projected": 16.431,
+        "projected": 16.434,
         "outlook": {
           "expected": 0.5,
           "bust": 0.607,
@@ -5322,7 +5322,7 @@
           },
           {
             "ruleId": "receiving_yards_bonus",
-            "points": 0.851,
+            "points": 0.854,
             "note": "from tier_hits"
           },
           {
@@ -5409,7 +5409,7 @@
         "name": "Zach Charbonnet",
         "position": "RB",
         "team": "SEA",
-        "projected": 15.59,
+        "projected": 15.587,
         "outlook": {
           "expected": 0.62,
           "bust": 0.538,
@@ -5438,7 +5438,7 @@
           },
           {
             "ruleId": "rushing_yards_bonus",
-            "points": 1.427,
+            "points": 1.4240000000000002,
             "note": "from tier_hits"
           },
           {
@@ -6496,7 +6496,7 @@
         "name": "George Pickens",
         "position": "WR",
         "team": "DAL",
-        "projected": 12.198,
+        "projected": 12.201,
         "outlook": {
           "expected": 0.33,
           "bust": 0.719,
@@ -6517,7 +6517,7 @@
           },
           {
             "ruleId": "receiving_yards_bonus",
-            "points": 0.488,
+            "points": 0.491,
             "note": "from tier_hits"
           },
           {
@@ -6621,7 +6621,7 @@
         "name": "Javonte Williams",
         "position": "RB",
         "team": "DAL",
-        "projected": 12.012,
+        "projected": 12.009,
         "outlook": {
           "expected": 0.9,
           "bust": 0.407,
@@ -6646,7 +6646,7 @@
           },
           {
             "ruleId": "rushing_yards_bonus",
-            "points": 0.369,
+            "points": 0.366,
             "note": "from tier_hits"
           },
           {
@@ -8688,7 +8688,7 @@
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 318.81"
+            "note": "naive per-game avg = 318.88"
           }
         ],
         "source": "Sleeper Projections"
@@ -9510,6 +9510,46 @@
           {
             "ruleId": "reception",
             "points": 2
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "16723",
+        "name": "AJ Barner",
+        "position": "TE",
+        "team": "SEA",
+        "projected": 7.594,
+        "outlook": {
+          "expected": 0.31,
+          "bust": 0.733,
+          "spike": 0.039
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 0.3
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 1.25
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.02
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 3
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.024,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 3
           }
         ],
         "source": "Sleeper Projections"
@@ -10423,46 +10463,6 @@
           {
             "ruleId": "receiving_yards_bonus",
             "points": 0.03,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 3
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "16723",
-        "name": "AJ Barner",
-        "position": "TE",
-        "team": "SEA",
-        "projected": 6.594,
-        "outlook": {
-          "expected": 0.31,
-          "bust": 0.733,
-          "spike": 0.039
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 0.3
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 1.25
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.02
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 2
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.024,
             "note": "from tier_hits"
           },
           {
@@ -18792,12 +18792,12 @@
     "lines": [
       {
         "team": "DAL",
-        "spread": 6.5,
+        "spread": 6,
         "total": 51.5
       },
       {
         "team": "SEA",
-        "spread": -6.5,
+        "spread": -6,
         "total": 51.5
       }
     ],

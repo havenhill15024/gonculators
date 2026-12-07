@@ -1098,8 +1098,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $192",
-              "numberAvailable": 906,
+              "summary": "Tickets as low as $163",
+              "numberAvailable": 941,
               "links": [
                 {
                   "href": "https://www.vividseats.com/seattle-seahawks-tickets-seattle-lumen-field-3-4-2027/production/6492969?wsUser=717"
@@ -1170,9 +1170,9 @@
                 ],
                 "displayName": "DraftKings"
               },
-              "details": "SEA -6.5",
+              "details": "SEA -6",
               "overUnder": 51.5,
-              "spread": -6.5,
+              "spread": -6,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -1204,7 +1204,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-298",
+                    "odds": "-274",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1236,7 +1236,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+243",
+                    "odds": "+225",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1272,8 +1272,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-6.5",
-                    "odds": "-111",
+                    "line": "-6",
+                    "odds": "-113",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1281,7 +1281,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118020%3Foutcomes%3D0HC84695453N650_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118020%3Foutcomes%3D0HC84695453N600_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -1294,7 +1294,7 @@
                           "gameId": 401873108,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:SEA-6.5"
+                          "betDetails": "Spread:SEA-6"
                         }
                       }
                     }
@@ -1306,8 +1306,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+6.5",
-                    "odds": "-108",
+                    "line": "+6",
+                    "odds": "-106",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1315,7 +1315,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118020%3Foutcomes%3D0HC84695453P650_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118020%3Foutcomes%3D0HC84695453P600_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -1328,7 +1328,7 @@
                           "gameId": 401873108,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:DAL+6.5"
+                          "betDetails": "Spread:DAL+6"
                         }
                       }
                     }
@@ -3439,116 +3439,6 @@
               "region": "us"
             }
           ],
-          "headlines": [
-            {
-              "type": "Recap",
-              "description": "— Playing another division leader in the rain, Caleb Williams and Co. stuck to their usual winning formula.",
-              "shortLinkText": "Caleb Williams passes for 3 TDs in rainy conditions as the Bears beat the Jaguars 27-9",
-              "video": [
-                {
-                  "id": 50706727,
-                  "source": "espn",
-                  "headline": "Jacksonville Jaguars vs. Chicago Bears: Game Highlights",
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a.jpg",
-                  "duration": 72,
-                  "tracking": {
-                    "coverageType": "Final Game Highlight",
-                    "leagueName": "NFL",
-                    "program": "espnnfl",
-                    "sportName": "football",
-                    "trackingId": "dm_20261206_NFL_jacksonville_jaguars_vs_chicago_bears_game_highlights",
-                    "trackingName": "COM_NFL Highlight (Jacksonville Jaguars vs. Chicago Bears: Game Highlights) 2026/12/06 ESHEET"
-                  },
-                  "deviceRestrictions": {
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/82254f36-d530-4eb6-8433-c53bac99c1e8"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50706727"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/82254f36-d530-4eb6-8433-c53bac99c1e8/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50706727/game-highlights",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50706727"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/82254f36-d530-4eb6-8433-c53bac99c1e8/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50706727/game-highlights"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/82254f36-d530-4eb6-8433-c53bac99c1e8/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50706727/game-highlights"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a.mp4",
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/playlist.m3u8",
-                        "9x16": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/playlist.m3u8"
-                        },
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/playlist.m3u8"
-                        },
-                        "cmaf": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/playlist.m3u8",
-                          "9x16": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/playlist.m3u8"
-                          },
-                          "cmb": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/playlist.m3u8"
-                          }
-                        },
-                        "cmb": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/playlist.m3u8"
-                        },
-                        "shield": {
-                          "href": "https://watch.auth.api.espn.com/video/auth/media/82254f36-d530-4eb6-8433-c53bac99c1e8/asset"
-                        }
-                      },
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a.mp4"
-                      }
-                    },
-                    "sportscenter": {
-                      "href": "sportscenter://x-callback-url/showVideo?videoID=50706727&videoDSI=e204dc8a816dd"
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50706727/game-highlights",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50706727/game-highlights",
-                        "dsi": {
-                          "href": "https://www.espn.com/video/clip?id=e204dc8a816dd"
-                        }
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ],
           "highlights": [
             {
               "id": 50706727,
@@ -3662,6 +3552,116 @@
                 "trackingId": "dm_20261206_NFL_jacksonville_jaguars_vs_chicago_bears_game_highlights",
                 "trackingName": "COM_NFL Highlight (Jacksonville Jaguars vs. Chicago Bears: Game Highlights) 2026/12/06 ESHEET"
               }
+            }
+          ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— Playing another division leader in the rain, Caleb Williams and Co. stuck to their usual winning formula.",
+              "shortLinkText": "Caleb Williams passes for 3 TDs in rainy conditions as the Bears beat the Jaguars 27-9",
+              "video": [
+                {
+                  "id": 50706727,
+                  "source": "espn",
+                  "headline": "Jacksonville Jaguars vs. Chicago Bears: Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a.jpg",
+                  "duration": 72,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NFL",
+                    "program": "espnnfl",
+                    "sportName": "football",
+                    "trackingId": "dm_20261206_NFL_jacksonville_jaguars_vs_chicago_bears_game_highlights",
+                    "trackingName": "COM_NFL Highlight (Jacksonville Jaguars vs. Chicago Bears: Game Highlights) 2026/12/06 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/82254f36-d530-4eb6-8433-c53bac99c1e8"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50706727"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/82254f36-d530-4eb6-8433-c53bac99c1e8/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50706727/game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50706727"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/82254f36-d530-4eb6-8433-c53bac99c1e8/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50706727/game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/82254f36-d530-4eb6-8433-c53bac99c1e8/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50706727/game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/82254f36-d530-4eb6-8433-c53bac99c1e8/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a/682c1fc8-8709-4c57-a76b-aaaa8fad1a6a.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50706727&videoDSI=e204dc8a816dd"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50706727/game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50706727/game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=e204dc8a816dd"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
             }
           ]
         }
@@ -6748,14 +6748,14 @@
               "id": 50706778,
               "cerebroId": "6b15d0f97619c46f2ba48b37",
               "source": "espn",
-              "headline": "San Francisco Giants vs. New York Giants: Game Highlights",
-              "description": "San Francisco Giants vs. New York Giants: Game Highlights",
-              "lastModified": "2026-12-06T21:23:37Z",
+              "headline": "San Francisco 49ers vs. New York Giants: Game Highlights",
+              "description": "San Francisco 49ers vs. New York Giants: Game Highlights",
+              "lastModified": "2026-12-07T12:30:00Z",
               "originalPublishDate": "2026-12-06T21:17:46Z",
               "duration": 52,
               "timeRestrictions": {
                 "embargoDate": "2026-12-06T21:17:44Z",
-                "expirationDate": "2026-12-08T21:17:44Z"
+                "expirationDate": "2026-12-08T21:17:00Z"
               },
               "deviceRestrictions": {
                 "devices": [
@@ -6854,7 +6854,7 @@
                 "program": "espnnfl",
                 "sportName": "football",
                 "trackingId": "dm_20261206_NFL_san_francisco_giants_vs_new_york_giants_game_highlights",
-                "trackingName": "NFL_One-Play (San Francisco Giants vs. New York Giants: Game Highlights) 2026/12/06 ESHEET"
+                "trackingName": "NFL_One-Play (San Francisco 49ers vs. New York Giants: Game Highlights) 2026/12/06 ESHEET"
               }
             }
           ],
@@ -6867,7 +6867,7 @@
                 {
                   "id": 50706778,
                   "source": "espn",
-                  "headline": "San Francisco Giants vs. New York Giants: Game Highlights",
+                  "headline": "San Francisco 49ers vs. New York Giants: Game Highlights",
                   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/063af8f3-82e0-4bd0-a6ea-1f457f761804/063af8f3-82e0-4bd0-a6ea-1f457f761804.jpg",
                   "duration": 52,
                   "tracking": {
@@ -6876,7 +6876,7 @@
                     "program": "espnnfl",
                     "sportName": "football",
                     "trackingId": "dm_20261206_NFL_san_francisco_giants_vs_new_york_giants_game_highlights",
-                    "trackingName": "NFL_One-Play (San Francisco Giants vs. New York Giants: Game Highlights) 2026/12/06 ESHEET"
+                    "trackingName": "NFL_One-Play (San Francisco 49ers vs. New York Giants: Game Highlights) 2026/12/06 ESHEET"
                   },
                   "deviceRestrictions": {
                     "devices": [
@@ -10872,116 +10872,6 @@
               "region": "us"
             }
           ],
-          "headlines": [
-            {
-              "type": "Recap",
-              "description": "— With the Patriots clinging to a two-point lead and their defense staring at Bills quarterback Josh Allen as he lined up less than a yard from the goal line, linebacker Christian Elliss knew what was coming.",
-              "shortLinkText": "DeVito throws 2 TD passes, Patriots stuff Allen at goal line to preserve 26-24 win over Bills",
-              "video": [
-                {
-                  "id": 50709363,
-                  "source": "espn",
-                  "headline": "Tommy DeVito, Patriots stun Bills 26-24",
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.jpg",
-                  "duration": 61,
-                  "tracking": {
-                    "coverageType": "Final Game Highlight",
-                    "leagueName": "NFL",
-                    "program": "espnnfl",
-                    "sportName": "football",
-                    "trackingId": "dm_20261206_NFL_tommy_devito_patriots_stun_bills_2624",
-                    "trackingName": "NFL_One-Play (Tommy DeVito, Patriots stun Bills 26-24) 2026/12/06 ESHEET"
-                  },
-                  "deviceRestrictions": {
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/b7953c18-857d-42c0-bcb1-c4c2c3944acf"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50709363"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/b7953c18-857d-42c0-bcb1-c4c2c3944acf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50709363"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/b7953c18-857d-42c0-bcb1-c4c2c3944acf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/b7953c18-857d-42c0-bcb1-c4c2c3944acf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4",
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8",
-                        "9x16": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8"
-                        },
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8"
-                        },
-                        "cmaf": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8",
-                          "9x16": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8"
-                          },
-                          "cmb": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8"
-                          }
-                        },
-                        "cmb": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8"
-                        },
-                        "shield": {
-                          "href": "https://watch.auth.api.espn.com/video/auth/media/b7953c18-857d-42c0-bcb1-c4c2c3944acf/asset"
-                        }
-                      },
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4"
-                      }
-                    },
-                    "sportscenter": {
-                      "href": "sportscenter://x-callback-url/showVideo?videoID=50709363&videoDSI=486eff021b167"
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24",
-                        "dsi": {
-                          "href": "https://www.espn.com/video/clip?id=486eff021b167"
-                        }
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ],
           "highlights": [
             {
               "id": 50709363,
@@ -11095,6 +10985,116 @@
                 "trackingId": "dm_20261206_NFL_tommy_devito_patriots_stun_bills_2624",
                 "trackingName": "NFL_One-Play (Tommy DeVito, Patriots stun Bills 26-24) 2026/12/06 ESHEET"
               }
+            }
+          ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— With the Patriots clinging to a two-point lead and their defense staring at Bills quarterback Josh Allen as he lined up less than a yard from the goal line, linebacker Christian Elliss knew what was coming.",
+              "shortLinkText": "DeVito throws 2 TD passes, Patriots stuff Allen at goal line to preserve 26-24 win over Bills",
+              "video": [
+                {
+                  "id": 50709363,
+                  "source": "espn",
+                  "headline": "Tommy DeVito, Patriots stun Bills 26-24",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.jpg",
+                  "duration": 61,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NFL",
+                    "program": "espnnfl",
+                    "sportName": "football",
+                    "trackingId": "dm_20261206_NFL_tommy_devito_patriots_stun_bills_2624",
+                    "trackingName": "NFL_One-Play (Tommy DeVito, Patriots stun Bills 26-24) 2026/12/06 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/b7953c18-857d-42c0-bcb1-c4c2c3944acf"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50709363"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/b7953c18-857d-42c0-bcb1-c4c2c3944acf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50709363"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/b7953c18-857d-42c0-bcb1-c4c2c3944acf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/b7953c18-857d-42c0-bcb1-c4c2c3944acf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/b7953c18-857d-42c0-bcb1-c4c2c3944acf/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50709363&videoDSI=486eff021b167"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=486eff021b167"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
             }
           ]
         }
