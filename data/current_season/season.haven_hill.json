@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T15:28:44.908Z",
+  "generated": "2026-12-08T00:20:39.063Z",
   "hasMoneyModel": false,
   "positions": [
     "QB",
@@ -1335,6 +1335,16 @@
       ],
       "divisionMean": 118.083,
       "meanBenchGap": 25.667
+    },
+    {
+      "week": 13,
+      "scored": false,
+      "breakeven": null,
+      "hasSchedule": true,
+      "me": null,
+      "division": null,
+      "divisionMean": null,
+      "meanBenchGap": null
     }
   ],
   "strength": null,
@@ -1456,12 +1466,21 @@
           "started": true,
           "shouldStart": true,
           "par": 15.5
+        },
+        {
+          "week": 13,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
         "weeksPlayed": 12,
         "weeksMissed": 0,
-        "weeksOnBye": 0,
+        "weeksOnBye": 1,
         "total": 206.5,
         "perWeek": 17.208,
         "best": 33.9,
@@ -1595,26 +1614,35 @@
           "started": true,
           "shouldStart": true,
           "par": 14
+        },
+        {
+          "week": 13,
+          "status": "played",
+          "score": 21.8,
+          "owned": true,
+          "started": true,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
-        "weeksPlayed": 11,
+        "weeksPlayed": 12,
         "weeksMissed": 0,
         "weeksOnBye": 1,
-        "total": 168.3,
-        "perWeek": 15.3,
+        "total": 190.1,
+        "perWeek": 15.842,
         "best": 33.4,
         "worst": 1.8,
-        "floor": 8.9,
+        "floor": 9.48,
         "reliability": 0.636,
         "downsideDeviation": 4.048,
-        "value": 13.276,
-        "recentForm": 13.325,
+        "value": 13.818,
+        "recentForm": 18.325,
         "recentWeeks": 4,
         "availability": 1,
         "lambda": 0.5
       },
-      "positionRank": 3,
+      "positionRank": 2,
       "positionCount": 6
     },
     {
@@ -1734,26 +1762,35 @@
           "started": true,
           "shouldStart": true,
           "par": 14
+        },
+        {
+          "week": 13,
+          "status": "played",
+          "score": 4.7,
+          "owned": true,
+          "started": true,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
-        "weeksPlayed": 11,
+        "weeksPlayed": 12,
         "weeksMissed": 0,
         "weeksOnBye": 1,
-        "total": 180.4,
-        "perWeek": 16.4,
+        "total": 185.1,
+        "perWeek": 15.425,
         "best": 33.5,
         "worst": 1.1,
-        "floor": 9.3,
+        "floor": 7.94,
         "reliability": 0.545,
         "downsideDeviation": 3.265,
-        "value": 14.767,
-        "recentForm": 11.975,
+        "value": 13.792,
+        "recentForm": 10.825,
         "recentWeeks": 4,
         "availability": 1,
         "lambda": 0.5
       },
-      "positionRank": 2,
+      "positionRank": 3,
       "positionCount": 6
     },
     {
@@ -1873,6 +1910,15 @@
           "started": false,
           "shouldStart": false,
           "par": 14
+        },
+        {
+          "week": 13,
+          "status": "pending",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
@@ -2012,21 +2058,30 @@
           "started": true,
           "shouldStart": true,
           "par": 18.5
+        },
+        {
+          "week": 13,
+          "status": "played",
+          "score": 20,
+          "owned": true,
+          "started": true,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
-        "weeksPlayed": 11,
+        "weeksPlayed": 12,
         "weeksMissed": 0,
         "weeksOnBye": 1,
-        "total": 317,
-        "perWeek": 28.818,
+        "total": 337,
+        "perWeek": 28.083,
         "best": 45,
         "worst": 12,
-        "floor": 23,
+        "floor": 20.6,
         "reliability": 0.818,
         "downsideDeviation": 4.348,
-        "value": 26.644,
-        "recentForm": 25,
+        "value": 25.909,
+        "recentForm": 27,
         "recentWeeks": 4,
         "availability": 1,
         "lambda": 0.5
@@ -2151,6 +2206,15 @@
           "started": false,
           "shouldStart": false,
           "par": 15.5
+        },
+        {
+          "week": 13,
+          "status": "pending",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
@@ -2290,21 +2354,30 @@
           "started": true,
           "shouldStart": false,
           "par": 14
+        },
+        {
+          "week": 13,
+          "status": "played",
+          "score": 8.5,
+          "owned": true,
+          "started": true,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
-        "weeksPlayed": 11,
+        "weeksPlayed": 12,
         "weeksMissed": 0,
         "weeksOnBye": 1,
-        "total": 150.1,
-        "perWeek": 13.645,
+        "total": 158.6,
+        "perWeek": 13.217,
         "best": 25.7,
         "worst": 3.3,
-        "floor": 7.5,
+        "floor": 7.7,
         "reliability": 0.545,
         "downsideDeviation": 5.462,
-        "value": 10.914,
-        "recentForm": 12.525,
+        "value": 10.486,
+        "recentForm": 10.25,
         "recentWeeks": 4,
         "availability": 1,
         "lambda": 0.5
@@ -2429,21 +2502,30 @@
           "started": true,
           "shouldStart": true,
           "par": 12.5
+        },
+        {
+          "week": 13,
+          "status": "played",
+          "score": 11,
+          "owned": true,
+          "started": true,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
-        "weeksPlayed": 11,
+        "weeksPlayed": 12,
         "weeksMissed": 0,
         "weeksOnBye": 1,
-        "total": 154,
-        "perWeek": 14,
+        "total": 165,
+        "perWeek": 13.75,
         "best": 21,
         "worst": 5,
-        "floor": 7,
+        "floor": 7.6,
         "reliability": 0.636,
         "downsideDeviation": 3.026,
-        "value": 12.487,
-        "recentForm": 13,
+        "value": 12.237,
+        "recentForm": 14,
         "recentWeeks": 4,
         "availability": 1,
         "lambda": 0.5
@@ -2568,21 +2650,30 @@
           "started": true,
           "shouldStart": true,
           "par": 10
+        },
+        {
+          "week": 13,
+          "status": "played",
+          "score": 4,
+          "owned": true,
+          "started": true,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
-        "weeksPlayed": 11,
+        "weeksPlayed": 12,
         "weeksMissed": 0,
         "weeksOnBye": 1,
-        "total": 124,
-        "perWeek": 11.273,
+        "total": 128,
+        "perWeek": 10.667,
         "best": 18,
-        "worst": 5,
-        "floor": 7,
+        "worst": 4,
+        "floor": 6.2,
         "reliability": 0.818,
         "downsideDeviation": 1.96,
-        "value": 10.293,
-        "recentForm": 12,
+        "value": 9.687,
+        "recentForm": 8.75,
         "recentWeeks": 4,
         "availability": 1,
         "lambda": 0.5
@@ -2707,21 +2798,30 @@
           "started": false,
           "shouldStart": false,
           "par": 18.5
+        },
+        {
+          "week": 13,
+          "status": "played",
+          "score": 33,
+          "owned": true,
+          "started": false,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
-        "weeksPlayed": 11,
+        "weeksPlayed": 12,
         "weeksMissed": 0,
         "weeksOnBye": 1,
-        "total": 285,
-        "perWeek": 25.909,
+        "total": 318,
+        "perWeek": 26.5,
         "best": 52,
         "worst": 10,
-        "floor": 17,
+        "floor": 17.8,
         "reliability": 0.455,
         "downsideDeviation": 5.981,
-        "value": 22.919,
-        "recentForm": 28,
+        "value": 23.509,
+        "recentForm": 27.25,
         "recentWeeks": 4,
         "availability": 1,
         "lambda": 0.5
@@ -2846,6 +2946,15 @@
           "started": false,
           "shouldStart": true,
           "par": 14
+        },
+        {
+          "week": 13,
+          "status": "pending",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
@@ -2985,12 +3094,21 @@
           "started": false,
           "shouldStart": false,
           "par": 14
+        },
+        {
+          "week": 13,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
         "weeksPlayed": 12,
         "weeksMissed": 0,
-        "weeksOnBye": 0,
+        "weeksOnBye": 1,
         "total": 123.6,
         "perWeek": 10.3,
         "best": 24.9,
@@ -3124,23 +3242,32 @@
           "started": false,
           "shouldStart": false,
           "par": 7.4
+        },
+        {
+          "week": 13,
+          "status": "played",
+          "score": 3.2,
+          "owned": true,
+          "started": false,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
-        "weeksPlayed": 9,
+        "weeksPlayed": 10,
         "weeksMissed": 2,
         "weeksOnBye": 1,
-        "total": 70.7,
-        "perWeek": 7.856,
+        "total": 73.9,
+        "perWeek": 7.39,
         "best": 13.9,
         "worst": 2.5,
-        "floor": 4.56,
+        "floor": 3.52,
         "reliability": 0.444,
         "downsideDeviation": 3.864,
-        "value": 5.924,
-        "recentForm": 8.875,
+        "value": 5.458,
+        "recentForm": 6.75,
         "recentWeeks": 4,
-        "availability": 0.818,
+        "availability": 0.833,
         "lambda": 0.5
       },
       "positionRank": 2,
@@ -3263,21 +3390,30 @@
           "started": false,
           "shouldStart": false,
           "par": 15.5
+        },
+        {
+          "week": 13,
+          "status": "played",
+          "score": 4.1,
+          "owned": true,
+          "started": true,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
-        "weeksPlayed": 11,
+        "weeksPlayed": 12,
         "weeksMissed": 0,
         "weeksOnBye": 1,
-        "total": 55.4,
-        "perWeek": 5.036,
+        "total": 59.5,
+        "perWeek": 4.958,
         "best": 13.6,
         "worst": 0.6,
-        "floor": 1.6,
+        "floor": 1.62,
         "reliability": 0,
         "downsideDeviation": 10.293,
-        "value": -0.11,
-        "recentForm": 5.925,
+        "value": -0.188,
+        "recentForm": 5.2,
         "recentWeeks": 4,
         "availability": 1,
         "lambda": 0.5
@@ -3402,21 +3538,30 @@
           "started": true,
           "shouldStart": true,
           "par": 7.4
+        },
+        {
+          "week": 13,
+          "status": "played",
+          "score": 10.8,
+          "owned": true,
+          "started": true,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
-        "weeksPlayed": 10,
+        "weeksPlayed": 11,
         "weeksMissed": 0,
         "weeksOnBye": 1,
-        "total": 114.6,
-        "perWeek": 11.46,
+        "total": 125.4,
+        "perWeek": 11.4,
         "best": 27.9,
         "worst": 1.7,
-        "floor": 5.34,
+        "floor": 5.9,
         "reliability": 0.6,
         "downsideDeviation": 4.752,
-        "value": 9.084,
-        "recentForm": 12.725,
+        "value": 9.024,
+        "recentForm": 11.725,
         "recentWeeks": 4,
         "availability": 1,
         "lambda": 0.5
@@ -3541,12 +3686,21 @@
           "started": null,
           "shouldStart": null,
           "par": 15.5
+        },
+        {
+          "week": 13,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": null,
+          "par": null
         }
       ],
       "consistency": {
         "weeksPlayed": 12,
         "weeksMissed": 0,
-        "weeksOnBye": 0,
+        "weeksOnBye": 1,
         "total": 101,
         "perWeek": 8.417,
         "best": 18.6,
@@ -18676,11 +18830,11 @@
       }
     },
     "byes": {
-      "fullStrength": 133.429,
+      "fullStrength": 131.345,
       "weeks": [
         {
           "week": 13,
-          "total": 131.301,
+          "total": 129.217,
           "loss": 2.128,
           "unfilled": [],
           "onBye": [
@@ -18711,7 +18865,7 @@
         },
         {
           "week": 14,
-          "total": 133.429,
+          "total": 131.345,
           "loss": 0,
           "unfilled": [],
           "onBye": [],
@@ -18719,7 +18873,7 @@
         },
         {
           "week": 15,
-          "total": 133.429,
+          "total": 131.345,
           "loss": 0,
           "unfilled": [],
           "onBye": [],
@@ -18727,7 +18881,7 @@
         },
         {
           "week": 16,
-          "total": 133.429,
+          "total": 131.345,
           "loss": 0,
           "unfilled": [],
           "onBye": [],
@@ -18735,7 +18889,7 @@
         },
         {
           "week": 17,
-          "total": 133.429,
+          "total": 131.345,
           "loss": 0,
           "unfilled": [],
           "onBye": [],
@@ -18743,7 +18897,7 @@
         },
         {
           "week": 18,
-          "total": 133.429,
+          "total": 131.345,
           "loss": 0,
           "unfilled": [],
           "onBye": [],
@@ -18753,7 +18907,7 @@
       "trouble": [
         {
           "week": 13,
-          "total": 131.301,
+          "total": 129.217,
           "loss": 2.128,
           "unfilled": [],
           "onBye": [
@@ -18831,9 +18985,9 @@
           "against": "pass",
           "favourable": "good"
         },
-        "seasonPerWeek": 15.3,
-        "floor": 8.9,
-        "value": 13.276
+        "seasonPerWeek": 15.842,
+        "floor": 9.48,
+        "value": 13.818
       },
       {
         "playerId": "16615",
@@ -18850,9 +19004,9 @@
           "against": "pass",
           "favourable": "neutral"
         },
-        "seasonPerWeek": 16.4,
-        "floor": 9.3,
-        "value": 14.767
+        "seasonPerWeek": 15.425,
+        "floor": 7.94,
+        "value": 13.792
       },
       {
         "playerId": "14835",
@@ -18888,9 +19042,9 @@
           "against": "pass",
           "favourable": "good"
         },
-        "seasonPerWeek": 28.818,
-        "floor": 23,
-        "value": 26.644
+        "seasonPerWeek": 28.083,
+        "floor": 20.6,
+        "value": 25.909
       },
       {
         "playerId": "17052",
@@ -18926,9 +19080,9 @@
           "against": "pass",
           "favourable": "neutral"
         },
-        "seasonPerWeek": 13.645,
-        "floor": 7.5,
-        "value": 10.914
+        "seasonPerWeek": 13.217,
+        "floor": 7.7,
+        "value": 10.486
       },
       {
         "playerId": "0524",
@@ -18945,9 +19099,9 @@
           "against": null,
           "favourable": null
         },
-        "seasonPerWeek": 14,
-        "floor": 7,
-        "value": 12.487
+        "seasonPerWeek": 13.75,
+        "floor": 7.6,
+        "value": 12.237
       },
       {
         "playerId": "12860",
@@ -18964,9 +19118,9 @@
           "against": null,
           "favourable": null
         },
-        "seasonPerWeek": 11.273,
-        "floor": 7,
-        "value": 10.293
+        "seasonPerWeek": 10.667,
+        "floor": 6.2,
+        "value": 9.687
       },
       {
         "playerId": "14782",
@@ -18983,9 +19137,9 @@
           "against": "pass",
           "favourable": "bad"
         },
-        "seasonPerWeek": 25.909,
-        "floor": 17,
-        "value": 22.919
+        "seasonPerWeek": 26.5,
+        "floor": 17.8,
+        "value": 23.509
       },
       {
         "playerId": "14136",
@@ -19034,9 +19188,9 @@
           "against": "pass",
           "favourable": "good"
         },
-        "seasonPerWeek": 7.856,
-        "floor": 4.56,
-        "value": 5.924
+        "seasonPerWeek": 7.39,
+        "floor": 3.52,
+        "value": 5.458
       },
       {
         "playerId": "17485",
@@ -19053,9 +19207,9 @@
           "against": "rush",
           "favourable": "good"
         },
-        "seasonPerWeek": 5.036,
-        "floor": 1.6,
-        "value": -0.11
+        "seasonPerWeek": 4.958,
+        "floor": 1.62,
+        "value": -0.188
       },
       {
         "playerId": "14138",
@@ -19072,9 +19226,9 @@
           "against": "pass",
           "favourable": "neutral"
         },
-        "seasonPerWeek": 11.46,
-        "floor": 5.34,
-        "value": 9.084
+        "seasonPerWeek": 11.4,
+        "floor": 5.9,
+        "value": 9.024
       },
       {
         "playerId": "14086",
@@ -19092,6 +19246,7 @@
     ]
   },
   "warnings": [
+    "wk13: weeklyResults has no scores yet. Re-pull after the Monday night game.",
     "Not yet priced: KC at LAR; DET at ATL; JAX at CHI; CIN at CLE; WAS at TEN; GB at NO; SF at NYG; LAC at TB; MIA at DEN; PHI at ARI; CAR at MIN; BUF at NE; HOU at PIT."
   ],
   "notes": []
