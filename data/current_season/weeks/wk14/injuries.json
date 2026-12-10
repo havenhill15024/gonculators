@@ -1,24 +1,8 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-09T11:53:01.687Z",
+ "fetchedAt": "2026-12-10T11:56:37.661Z",
  "week": 14,
  "players": [
-  {
-   "sleeperId": "9501",
-   "name": "DeMario Douglas",
-   "pos": "wr",
-   "team": "NE",
-   "status": "Questionable",
-   "bodyPart": "Ankle"
-  },
-  {
-   "sleeperId": "13075",
-   "name": "Myles Price",
-   "pos": "wr",
-   "team": "MIN",
-   "status": "Questionable",
-   "bodyPart": "Groin"
-  },
   {
    "sleeperId": "11566",
    "name": "Jayden Daniels",
@@ -44,20 +28,52 @@
    "bodyPart": "Pectoral"
   },
   {
-   "sleeperId": "13276",
-   "name": "Omar Cooper Jr.",
+   "sleeperId": "13320",
+   "name": "Zachariah Branch",
    "pos": "wr",
-   "team": "NYJ",
+   "team": "ATL",
    "status": "Questionable",
-   "bodyPart": "Ankle"
+   "bodyPart": "Hamstring"
   },
   {
-   "sleeperId": "4995",
-   "name": "Ian Thomas",
+   "sleeperId": "2505",
+   "name": "Darren Waller",
    "pos": "te",
-   "team": "LV",
+   "team": "CAR",
    "status": "Questionable",
-   "bodyPart": "Ankle"
+   "bodyPart": "Knee"
+  },
+  {
+   "sleeperId": "6790",
+   "name": "D'Andre Swift",
+   "pos": "rb",
+   "team": "CHI",
+   "status": "Questionable",
+   "bodyPart": "Knee"
+  },
+  {
+   "sleeperId": "7562",
+   "name": "Tutu Atwell",
+   "pos": "wr",
+   "team": "LAR",
+   "status": "Questionable",
+   "bodyPart": "Illness"
+  },
+  {
+   "sleeperId": "7571",
+   "name": "Rashod Bateman",
+   "pos": "wr",
+   "team": "BAL",
+   "status": "Questionable",
+   "bodyPart": "Illness"
+  },
+  {
+   "sleeperId": "7596",
+   "name": "Elijah Moore",
+   "pos": "wr",
+   "team": "PHI",
+   "status": "Questionable",
+   "bodyPart": "Illness"
   },
   {
    "sleeperId": "8119",
@@ -66,6 +82,14 @@
    "team": "ATL",
    "status": "Questionable",
    "bodyPart": "Hamstring"
+  },
+  {
+   "sleeperId": "8161",
+   "name": "Malik Willis",
+   "pos": "qb",
+   "team": "MIA",
+   "status": "IR",
+   "bodyPart": "Groin"
   },
   {
    "sleeperId": "8205",
@@ -116,6 +140,22 @@
    "bodyPart": "Ankle"
   },
   {
+   "sleeperId": "12506",
+   "name": "Harold Fannin Jr.",
+   "pos": "te",
+   "team": "CLE",
+   "status": "Questionable",
+   "bodyPart": "Groin"
+  },
+  {
+   "sleeperId": "2216",
+   "name": "Mike Evans",
+   "pos": "wr",
+   "team": "SF",
+   "status": "Questionable",
+   "bodyPart": "Achilles"
+  },
+  {
    "sleeperId": "6801",
    "name": "Tee Higgins",
    "pos": "wr",
@@ -132,12 +172,12 @@
    "bodyPart": "Toe"
   },
   {
-   "sleeperId": "11560",
-   "name": "Caleb Williams",
-   "pos": "qb",
-   "team": "CHI",
+   "sleeperId": "8861",
+   "name": "Irvin Charles",
+   "pos": "wr",
+   "team": "SEA",
    "status": "Questionable",
-   "bodyPart": "Finger"
+   "bodyPart": "Knee"
   },
   {
    "sleeperId": "11604",
@@ -148,18 +188,58 @@
    "bodyPart": "Ankle"
   },
   {
-   "sleeperId": "3202",
-   "name": "Austin Hooper",
-   "pos": "te",
-   "team": "ATL",
+   "sleeperId": "12501",
+   "name": "Matthew Golden",
+   "pos": "wr",
+   "team": "GB",
+   "status": "Questionable",
+   "bodyPart": "Ankle"
+  },
+  {
+   "sleeperId": "12512",
+   "name": "Quinshon Judkins",
+   "pos": "rb",
+   "team": "CLE",
    "status": "Questionable",
    "bodyPart": "Concussion"
   },
   {
-   "sleeperId": "421",
-   "name": "Matthew Stafford",
+   "sleeperId": "13298",
+   "name": "KC Concepcion Jr.",
+   "pos": "wr",
+   "team": "CLE",
+   "status": "Questionable",
+   "bodyPart": "Hamstring"
+  },
+  {
+   "sleeperId": "4033",
+   "name": "David Njoku",
+   "pos": "te",
+   "team": "LAC",
+   "status": "Questionable",
+   "bodyPart": "Shoulder"
+  },
+  {
+   "sleeperId": "6770",
+   "name": "Joe Burrow",
    "pos": "qb",
-   "team": "LAR",
+   "team": "CIN",
+   "status": "Questionable",
+   "bodyPart": "Ankle"
+  },
+  {
+   "sleeperId": "6783",
+   "name": "Jerry Jeudy",
+   "pos": "wr",
+   "team": "CLE",
+   "status": "Questionable",
+   "bodyPart": "Hip"
+  },
+  {
+   "sleeperId": "11435",
+   "name": "Emanuel Wilson",
+   "pos": "rb",
+   "team": "SEA",
    "status": "Questionable",
    "bodyPart": "Shoulder"
   },
@@ -180,6 +260,14 @@
    "bodyPart": "Calf"
   },
   {
+   "sleeperId": "13346",
+   "name": "Denzel Boston",
+   "pos": "wr",
+   "team": "CLE",
+   "status": "Questionable",
+   "bodyPart": "Quadriceps"
+  },
+  {
    "sleeperId": "13533",
    "name": "Barion Brown",
    "pos": "wr",
@@ -188,12 +276,28 @@
    "bodyPart": "Knee"
   },
   {
+   "sleeperId": "5850",
+   "name": "Josh Jacobs",
+   "pos": "rb",
+   "team": "GB",
+   "status": "Questionable",
+   "bodyPart": "Finger"
+  },
+  {
    "sleeperId": "5872",
    "name": "Deebo Samuel Sr.",
    "pos": "wr",
    "team": "SF",
    "status": "Questionable",
    "bodyPart": "Shoulder"
+  },
+  {
+   "sleeperId": "7525",
+   "name": "DeVonta Smith",
+   "pos": "wr",
+   "team": "PHI",
+   "status": "Questionable",
+   "bodyPart": "Lower Back"
   },
   {
    "sleeperId": "9504",
@@ -210,6 +314,30 @@
    "team": "IND",
    "status": "Questionable",
    "bodyPart": "Hamstring"
+  },
+  {
+   "sleeperId": "11632",
+   "name": "Malik Nabers",
+   "pos": "wr",
+   "team": "NYG",
+   "status": "Questionable",
+   "bodyPart": "Heel"
+  },
+  {
+   "sleeperId": "11653",
+   "name": "Charlie Smyth",
+   "pos": "pk",
+   "team": "NO",
+   "status": "Questionable",
+   "bodyPart": "Hip"
+  },
+  {
+   "sleeperId": "12860",
+   "name": "Theo Wease Jr.",
+   "pos": "wr",
+   "team": "LAC",
+   "status": "Questionable",
+   "bodyPart": "Groin"
   },
   {
    "sleeperId": "12889",
@@ -236,6 +364,22 @@
    "bodyPart": "Hamstring"
   },
   {
+   "sleeperId": "7553",
+   "name": "Kyle Pitts Sr.",
+   "pos": "te",
+   "team": "ATL",
+   "status": "Questionable",
+   "bodyPart": "Foot"
+  },
+  {
+   "sleeperId": "8167",
+   "name": "Christian Watson",
+   "pos": "wr",
+   "team": "GB",
+   "status": "Questionable",
+   "bodyPart": "Ribs"
+  },
+  {
    "sleeperId": "11056",
    "name": "Jared Wayne",
    "pos": "wr",
@@ -252,12 +396,44 @@
    "bodyPart": "Neck"
   },
   {
+   "sleeperId": "12509",
+   "name": "Tre' Harris",
+   "pos": "wr",
+   "team": "LAC",
+   "status": "Questionable",
+   "bodyPart": "Back"
+  },
+  {
+   "sleeperId": "4037",
+   "name": "Chris Godwin Jr.",
+   "pos": "wr",
+   "team": "TB",
+   "status": "Questionable",
+   "bodyPart": "Shoulder"
+  },
+  {
+   "sleeperId": "8168",
+   "name": "Skyy Moore",
+   "pos": "wr",
+   "team": "GB",
+   "status": "Questionable",
+   "bodyPart": "Ribs"
+  },
+  {
    "sleeperId": "9225",
    "name": "Tank Bigsby",
    "pos": "rb",
    "team": "PHI",
    "status": "IR",
    "bodyPart": "Abdomen"
+  },
+  {
+   "sleeperId": "9502",
+   "name": "Tank Dell",
+   "pos": "wr",
+   "team": "HOU",
+   "status": "Questionable",
+   "bodyPart": "Shoulder"
   },
   {
    "sleeperId": "7021",
@@ -776,8 +952,8 @@
    "name": "Tyreek Hill",
    "pos": "wr",
    "team": null,
-   "status": "Questionable",
-   "bodyPart": "Knee - ACL"
+   "status": "Sus",
+   "bodyPart": "Suspension"
   },
   {
    "sleeperId": "8107",
@@ -872,7 +1048,7 @@
    "name": "Jadarian Price",
    "pos": "rb",
    "team": "SEA",
-   "status": "Out",
+   "status": "IR",
    "bodyPart": "Knee - ACL"
   },
   {
@@ -984,7 +1160,7 @@
    "name": "Michael Penix Jr.",
    "pos": "qb",
    "team": "ATL",
-   "status": "Out",
+   "status": "IR",
    "bodyPart": "Shoulder"
   },
   {
@@ -1105,14 +1281,6 @@
    "pos": "te",
    "team": "NO",
    "status": "IR",
-   "bodyPart": "Knee"
-  },
-  {
-   "sleeperId": "7204",
-   "name": "Reggie Gilliam",
-   "pos": "rb",
-   "team": "NE",
-   "status": "Questionable",
    "bodyPart": "Knee"
   },
   {
@@ -1308,6 +1476,14 @@
    "bodyPart": "Personal"
   },
   {
+   "sleeperId": "5892",
+   "name": "David Montgomery",
+   "pos": "rb",
+   "team": "HOU",
+   "status": "IR",
+   "bodyPart": "Foot"
+  },
+  {
    "sleeperId": "6755",
    "name": "Tavonn Salter",
    "pos": "wr",
@@ -1418,14 +1594,6 @@
    "team": "GB",
    "status": "IR",
    "bodyPart": "Concussion"
-  },
-  {
-   "sleeperId": "8161",
-   "name": "Malik Willis",
-   "pos": "qb",
-   "team": "MIA",
-   "status": "IR",
-   "bodyPart": "Groin"
   },
   {
    "sleeperId": "8230",
@@ -1724,6 +1892,14 @@
    "bodyPart": "Undisclosed"
   },
   {
+   "sleeperId": "13075",
+   "name": "Myles Price",
+   "pos": "wr",
+   "team": "MIN",
+   "status": "Out",
+   "bodyPart": "Groin"
+  },
+  {
    "sleeperId": "8214",
    "name": "Cole Turner",
    "pos": "te",
@@ -1738,14 +1914,6 @@
    "team": "CLE",
    "status": "IR",
    "bodyPart": "Knee - ACL"
-  },
-  {
-   "sleeperId": "11588",
-   "name": "Jawhar Jordan",
-   "pos": "rb",
-   "team": "HOU",
-   "status": "Out",
-   "bodyPart": "Undisclosed"
   },
   {
    "sleeperId": "11963",
@@ -1794,6 +1962,14 @@
    "team": null,
    "status": "NA",
    "bodyPart": "Undisclosed"
+  },
+  {
+   "sleeperId": "7527",
+   "name": "Mac Jones",
+   "pos": "qb",
+   "team": "SF",
+   "status": "Questionable",
+   "bodyPart": "Ankle"
   },
   {
    "sleeperId": "6126",
