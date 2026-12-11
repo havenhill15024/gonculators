@@ -1,16 +1,8 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-10T11:56:37.661Z",
+ "fetchedAt": "2026-12-11T00:36:29.930Z",
  "week": 14,
  "players": [
-  {
-   "sleeperId": "11566",
-   "name": "Jayden Daniels",
-   "pos": "qb",
-   "team": "WAS",
-   "status": "Questionable",
-   "bodyPart": "Ankle"
-  },
   {
    "sleeperId": "11617",
    "name": "Malachi Corley",
@@ -52,14 +44,6 @@
    "bodyPart": "Knee"
   },
   {
-   "sleeperId": "7562",
-   "name": "Tutu Atwell",
-   "pos": "wr",
-   "team": "LAR",
-   "status": "Questionable",
-   "bodyPart": "Illness"
-  },
-  {
    "sleeperId": "7571",
    "name": "Rashod Bateman",
    "pos": "wr",
@@ -68,12 +52,12 @@
    "bodyPart": "Illness"
   },
   {
-   "sleeperId": "7596",
-   "name": "Elijah Moore",
-   "pos": "wr",
-   "team": "PHI",
+   "sleeperId": "7694",
+   "name": "Tommy Tremble",
+   "pos": "te",
+   "team": "CAR",
    "status": "Questionable",
-   "bodyPart": "Illness"
+   "bodyPart": "Knee"
   },
   {
    "sleeperId": "8119",
@@ -156,14 +140,6 @@
    "bodyPart": "Achilles"
   },
   {
-   "sleeperId": "6801",
-   "name": "Tee Higgins",
-   "pos": "wr",
-   "team": "CIN",
-   "status": "Questionable",
-   "bodyPart": "Hamstring"
-  },
-  {
    "sleeperId": "8150",
    "name": "Kyren Williams",
    "pos": "rb",
@@ -220,20 +196,20 @@
    "bodyPart": "Shoulder"
   },
   {
-   "sleeperId": "6770",
-   "name": "Joe Burrow",
-   "pos": "qb",
-   "team": "CIN",
-   "status": "Questionable",
-   "bodyPart": "Ankle"
-  },
-  {
    "sleeperId": "6783",
    "name": "Jerry Jeudy",
    "pos": "wr",
    "team": "CLE",
    "status": "Questionable",
    "bodyPart": "Hip"
+  },
+  {
+   "sleeperId": "7531",
+   "name": "Feleipe Franks",
+   "pos": "te",
+   "team": "CAR",
+   "status": "Questionable",
+   "bodyPart": "Wrist"
   },
   {
    "sleeperId": "11435",
@@ -268,14 +244,6 @@
    "bodyPart": "Quadriceps"
   },
   {
-   "sleeperId": "13533",
-   "name": "Barion Brown",
-   "pos": "wr",
-   "team": "NO",
-   "status": "Doubtful",
-   "bodyPart": "Knee"
-  },
-  {
    "sleeperId": "5850",
    "name": "Josh Jacobs",
    "pos": "rb",
@@ -298,6 +266,14 @@
    "team": "PHI",
    "status": "Questionable",
    "bodyPart": "Lower Back"
+  },
+  {
+   "sleeperId": "8489",
+   "name": "Drew Ogletree",
+   "pos": "te",
+   "team": "IND",
+   "status": "Questionable",
+   "bodyPart": "Knee"
   },
   {
    "sleeperId": "9504",
@@ -436,18 +412,26 @@
    "bodyPart": "Shoulder"
   },
   {
+   "sleeperId": "5947",
+   "name": "Jakobi Meyers",
+   "pos": "wr",
+   "team": "JAX",
+   "status": "Questionable",
+   "bodyPart": "Ankle"
+  },
+  {
+   "sleeperId": "4602",
+   "name": "Robert Tonyan",
+   "pos": "te",
+   "team": "PIT",
+   "status": "Questionable",
+   "bodyPart": "Illness"
+  },
+  {
    "sleeperId": "7021",
    "name": "Rico Dowdle",
    "pos": "rb",
    "team": "PIT",
-   "status": "Questionable",
-   "bodyPart": "Concussion"
-  },
-  {
-   "sleeperId": "9480",
-   "name": "Brenton Strange",
-   "pos": "te",
-   "team": "JAX",
    "status": "Questionable",
    "bodyPart": "Concussion"
   },
@@ -460,12 +444,28 @@
    "bodyPart": "Ankle"
   },
   {
+   "sleeperId": "9479",
+   "name": "Darnell Washington",
+   "pos": "te",
+   "team": "PIT",
+   "status": "Questionable",
+   "bodyPart": "Knee"
+  },
+  {
    "sleeperId": "9487",
    "name": "Parker Washington",
    "pos": "wr",
    "team": "JAX",
    "status": "Questionable",
    "bodyPart": "Shoulder"
+  },
+  {
+   "sleeperId": "7536",
+   "name": "Quintin Morris",
+   "pos": "te",
+   "team": "JAX",
+   "status": "Questionable",
+   "bodyPart": "Ankle"
   },
   {
    "sleeperId": "6786",
@@ -1148,6 +1148,14 @@
    "bodyPart": "Toe"
   },
   {
+   "sleeperId": "12775",
+   "name": "Max Brosmer",
+   "pos": "qb",
+   "team": "MIN",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "9226",
    "name": "De'Von Achane",
    "pos": "rb",
@@ -1476,6 +1484,14 @@
    "bodyPart": "Personal"
   },
   {
+   "sleeperId": "13533",
+   "name": "Barion Brown",
+   "pos": "wr",
+   "team": "NO",
+   "status": "Out",
+   "bodyPart": "Knee"
+  },
+  {
    "sleeperId": "5892",
    "name": "David Montgomery",
    "pos": "rb",
@@ -1578,6 +1594,22 @@
    "team": null,
    "status": "Questionable",
    "bodyPart": "Undisclosed"
+  },
+  {
+   "sleeperId": "12547",
+   "name": "Kyle Williams",
+   "pos": "wr",
+   "team": "NE",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
+   "sleeperId": "3161",
+   "name": "Carson Wentz",
+   "pos": "qb",
+   "team": "MIN",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "12705",
