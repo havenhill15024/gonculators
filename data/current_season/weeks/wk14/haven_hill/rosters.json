@@ -1,25 +1,23 @@
 {
-  "encoding": "utf-8",
   "rosters": {
     "franchise": [
       {
-        "week": "14",
         "player": [
           {
             "id": "16161",
             "status": "ROSTER"
           },
           {
-            "status": "ROSTER",
-            "id": "16190"
+            "id": "16190",
+            "status": "ROSTER"
           },
           {
             "status": "ROSTER",
             "id": "17497"
           },
           {
-            "id": "15798",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "15798"
           },
           {
             "id": "16150",
@@ -30,43 +28,43 @@
             "status": "ROSTER"
           },
           {
-            "id": "11222",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "11222"
           },
           {
             "status": "ROSTER",
             "id": "16169"
           },
           {
-            "status": "ROSTER",
-            "id": "16846"
+            "id": "17474",
+            "status": "ROSTER"
           },
           {
-            "status": "ROSTER",
-            "id": "17474"
+            "id": "16187",
+            "status": "ROSTER"
           },
           {
-            "status": "ROSTER",
-            "id": "16187"
-          },
-          {
-            "status": "ROSTER",
-            "id": "11671"
+            "id": "11671",
+            "status": "ROSTER"
           },
           {
             "status": "ROSTER",
             "id": "0507"
           },
           {
-            "id": "17254",
-            "status": "ROSTER"
-          },
-          {
-            "id": "0501",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "17254"
           },
           {
             "id": "16641",
+            "status": "ROSTER"
+          },
+          {
+            "status": "ROSTER",
+            "id": "14244"
+          },
+          {
+            "id": "13595",
             "status": "ROSTER"
           },
           {
@@ -74,19 +72,19 @@
             "status": "INJURED_RESERVE"
           }
         ],
+        "week": "14",
         "id": "0001"
       },
       {
         "id": "0002",
-        "week": "14",
         "player": [
           {
-            "status": "ROSTER",
-            "id": "15754"
+            "id": "15754",
+            "status": "ROSTER"
           },
           {
-            "status": "ROSTER",
-            "id": "16214"
+            "id": "16214",
+            "status": "ROSTER"
           },
           {
             "status": "ROSTER",
@@ -105,40 +103,40 @@
             "status": "ROSTER"
           },
           {
-            "status": "ROSTER",
-            "id": "16596"
+            "id": "16596",
+            "status": "ROSTER"
           },
           {
-            "id": "16204",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "16204"
           },
           {
             "id": "15368",
             "status": "ROSTER"
           },
           {
-            "id": "15972",
-            "status": "ROSTER"
-          },
-          {
-            "id": "17599",
-            "status": "ROSTER"
-          },
-          {
-            "id": "17044",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "15972"
           },
           {
             "status": "ROSTER",
-            "id": "10700"
+            "id": "17599"
           },
           {
             "status": "ROSTER",
-            "id": "16152"
+            "id": "17044"
           },
           {
-            "status": "ROSTER",
-            "id": "17256"
+            "id": "10700",
+            "status": "ROSTER"
+          },
+          {
+            "id": "16152",
+            "status": "ROSTER"
+          },
+          {
+            "id": "17256",
+            "status": "ROSTER"
           },
           {
             "id": "17472",
@@ -148,15 +146,16 @@
             "status": "INJURED_RESERVE",
             "id": "17499"
           }
-        ]
+        ],
+        "week": "14"
       },
       {
         "id": "0003",
         "week": "14",
         "player": [
           {
-            "status": "ROSTER",
-            "id": "13589"
+            "id": "13589",
+            "status": "ROSTER"
           },
           {
             "id": "15762",
@@ -175,20 +174,20 @@
             "id": "15742"
           },
           {
-            "status": "ROSTER",
-            "id": "16414"
-          },
-          {
-            "id": "14073",
-            "status": "ROSTER"
-          },
-          {
-            "id": "0528",
+            "id": "16414",
             "status": "ROSTER"
           },
           {
             "status": "ROSTER",
-            "id": "13116"
+            "id": "14073"
+          },
+          {
+            "status": "ROSTER",
+            "id": "0528"
+          },
+          {
+            "id": "13116",
+            "status": "ROSTER"
           },
           {
             "id": "16620",
@@ -199,12 +198,8 @@
             "status": "ROSTER"
           },
           {
-            "id": "13354",
-            "status": "ROSTER"
-          },
-          {
-            "id": "15761",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "15761"
           },
           {
             "id": "0517",
@@ -215,82 +210,88 @@
             "status": "ROSTER"
           },
           {
-            "id": "17477",
+            "status": "ROSTER",
+            "id": "17477"
+          },
+          {
+            "id": "13719",
             "status": "ROSTER"
           }
         ]
       },
       {
-        "week": "14",
         "player": [
           {
             "status": "ROSTER",
             "id": "14802"
           },
           {
-            "id": "15751",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "15751"
           },
           {
-            "id": "16615",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "16615"
           },
           {
             "status": "ROSTER",
             "id": "14835"
           },
           {
-            "id": "12611",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "12611"
           },
           {
             "status": "ROSTER",
             "id": "17052"
           },
           {
-            "id": "17070",
+            "status": "ROSTER",
+            "id": "17070"
+          },
+          {
+            "id": "0524",
             "status": "ROSTER"
           },
           {
             "status": "ROSTER",
-            "id": "0524"
-          },
-          {
-            "id": "12860",
-            "status": "ROSTER"
+            "id": "12860"
           },
           {
             "id": "14782",
             "status": "ROSTER"
           },
           {
-            "id": "14136",
-            "status": "ROSTER"
-          },
-          {
             "status": "ROSTER",
-            "id": "16287"
+            "id": "14136"
           },
           {
             "id": "15889",
             "status": "ROSTER"
           },
           {
-            "status": "ROSTER",
-            "id": "17485"
-          },
-          {
-            "id": "14138",
+            "id": "17485",
             "status": "ROSTER"
           },
           {
             "status": "ROSTER",
+            "id": "14138"
+          },
+          {
+            "status": "ROSTER",
             "id": "14086"
+          },
+          {
+            "id": "16186",
+            "status": "ROSTER"
           }
         ],
+        "week": "14",
         "id": "0004"
       },
       {
+        "id": "0005",
+        "week": "14",
         "player": [
           {
             "id": "16185",
@@ -301,16 +302,16 @@
             "status": "ROSTER"
           },
           {
-            "status": "ROSTER",
-            "id": "17081"
-          },
-          {
-            "status": "ROSTER",
-            "id": "17071"
-          },
-          {
-            "id": "16582",
+            "id": "17081",
             "status": "ROSTER"
+          },
+          {
+            "id": "17071",
+            "status": "ROSTER"
+          },
+          {
+            "status": "ROSTER",
+            "id": "16582"
           },
           {
             "status": "ROSTER",
@@ -337,67 +338,54 @@
             "id": "13319"
           },
           {
-            "id": "0521",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "0521"
           },
           {
-            "status": "ROSTER",
-            "id": "11945"
+            "id": "11945",
+            "status": "ROSTER"
           },
           {
             "status": "ROSTER",
             "id": "15779"
           },
           {
-            "status": "ROSTER",
-            "id": "14059"
-          },
-          {
-            "id": "16222",
+            "id": "14059",
             "status": "ROSTER"
           },
           {
-            "id": "13592",
-            "status": "INJURED_RESERVE"
+            "status": "ROSTER",
+            "id": "16222"
+          },
+          {
+            "status": "INJURED_RESERVE",
+            "id": "13592"
           }
-        ],
-        "week": "14",
-        "id": "0005"
+        ]
       },
       {
         "id": "0006",
+        "week": "14",
         "player": [
           {
             "status": "ROSTER",
             "id": "14832"
           },
           {
-            "status": "ROSTER",
-            "id": "15753"
-          },
-          {
-            "status": "ROSTER",
-            "id": "15237"
-          },
-          {
-            "status": "ROSTER",
-            "id": "14797"
-          },
-          {
-            "status": "ROSTER",
-            "id": "14823"
-          },
-          {
-            "id": "17075",
+            "id": "15753",
             "status": "ROSTER"
           },
           {
-            "id": "14861",
+            "id": "15237",
             "status": "ROSTER"
           },
           {
-            "id": "0512",
+            "id": "14797",
             "status": "ROSTER"
+          },
+          {
+            "status": "ROSTER",
+            "id": "17075"
           },
           {
             "status": "ROSTER",
@@ -408,90 +396,98 @@
             "status": "ROSTER"
           },
           {
-            "id": "14983",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "14983"
           },
           {
             "id": "13132",
             "status": "ROSTER"
           },
           {
-            "id": "15282",
+            "status": "ROSTER",
+            "id": "15282"
+          },
+          {
+            "id": "16723",
             "status": "ROSTER"
           },
           {
             "status": "ROSTER",
-            "id": "0520"
+            "id": "16269"
+          },
+          {
+            "id": "0519",
+            "status": "ROSTER"
+          },
+          {
+            "id": "16441",
+            "status": "ROSTER"
           },
           {
             "status": "ROSTER",
-            "id": "16723"
+            "id": "0513"
           },
           {
-            "id": "16269",
+            "id": "17031",
             "status": "ROSTER"
           },
           {
             "id": "17039",
             "status": "INJURED_RESERVE"
           }
-        ],
-        "week": "14"
+        ]
       },
       {
+        "id": "0007",
         "week": "14",
         "player": [
           {
-            "status": "ROSTER",
-            "id": "14104"
+            "id": "14104",
+            "status": "ROSTER"
           },
           {
-            "status": "ROSTER",
-            "id": "16627"
+            "id": "16627",
+            "status": "ROSTER"
           },
           {
             "id": "15253",
             "status": "ROSTER"
           },
           {
-            "id": "12620",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "12620"
           },
           {
             "status": "ROSTER",
             "id": "16616"
           },
           {
-            "id": "17103",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "17103"
           },
           {
             "status": "ROSTER",
             "id": "0509"
           },
           {
-            "id": "16896",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "16896"
           },
           {
             "id": "0523",
             "status": "ROSTER"
           },
           {
-            "id": "13130",
+            "status": "ROSTER",
+            "id": "13130"
+          },
+          {
+            "id": "12437",
             "status": "ROSTER"
           },
           {
-            "status": "ROSTER",
-            "id": "12437"
-          },
-          {
-            "status": "ROSTER",
-            "id": "16181"
-          },
-          {
-            "status": "ROSTER",
-            "id": "16614"
+            "id": "16181",
+            "status": "ROSTER"
           },
           {
             "id": "16188",
@@ -504,45 +500,48 @@
           {
             "status": "ROSTER",
             "id": "16174"
+          },
+          {
+            "id": "0529",
+            "status": "ROSTER"
           }
-        ],
-        "id": "0007"
+        ]
       },
       {
         "id": "0008",
         "week": "14",
         "player": [
           {
-            "status": "ROSTER",
-            "id": "15287"
+            "id": "15287",
+            "status": "ROSTER"
           },
           {
             "status": "ROSTER",
             "id": "12626"
           },
           {
-            "status": "ROSTER",
-            "id": "15256"
-          },
-          {
-            "id": "15794",
+            "id": "15256",
             "status": "ROSTER"
           },
           {
             "status": "ROSTER",
-            "id": "16192"
+            "id": "15794"
+          },
+          {
+            "id": "16192",
+            "status": "ROSTER"
           },
           {
             "status": "ROSTER",
             "id": "15698"
           },
           {
-            "status": "ROSTER",
-            "id": "12616"
+            "id": "12616",
+            "status": "ROSTER"
           },
           {
-            "id": "16680",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "16680"
           },
           {
             "status": "ROSTER",
@@ -565,15 +564,15 @@
             "id": "17527"
           },
           {
-            "id": "15241",
+            "id": "0518",
             "status": "ROSTER"
           },
           {
             "status": "ROSTER",
-            "id": "0518"
+            "id": "16585"
           },
           {
-            "id": "16585",
+            "id": "15802",
             "status": "ROSTER"
           },
           {
@@ -583,22 +582,23 @@
         ]
       },
       {
+        "id": "0009",
         "player": [
           {
-            "status": "ROSTER",
-            "id": "15281"
+            "id": "15281",
+            "status": "ROSTER"
           },
           {
             "id": "15711",
             "status": "ROSTER"
           },
           {
-            "status": "ROSTER",
-            "id": "15708"
+            "id": "15708",
+            "status": "ROSTER"
           },
           {
-            "id": "17104",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "17104"
           },
           {
             "status": "ROSTER",
@@ -621,12 +621,12 @@
             "status": "ROSTER"
           },
           {
-            "id": "0530",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "0530"
           },
           {
-            "status": "ROSTER",
-            "id": "16788"
+            "id": "16788",
+            "status": "ROSTER"
           },
           {
             "id": "14717",
@@ -637,31 +637,30 @@
             "status": "ROSTER"
           },
           {
-            "status": "ROSTER",
-            "id": "16584"
-          },
-          {
-            "id": "16778",
+            "id": "16584",
             "status": "ROSTER"
           },
           {
             "status": "ROSTER",
-            "id": "15712"
+            "id": "16778"
+          },
+          {
+            "id": "15712",
+            "status": "ROSTER"
           }
         ],
-        "week": "14",
-        "id": "0009"
+        "week": "14"
       },
       {
-        "week": "14",
+        "id": "0010",
         "player": [
           {
             "id": "13604",
             "status": "ROSTER"
           },
           {
-            "id": "14836",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "14836"
           },
           {
             "status": "ROSTER",
@@ -672,40 +671,40 @@
             "status": "ROSTER"
           },
           {
-            "id": "15756",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "15756"
           },
           {
-            "status": "ROSTER",
-            "id": "15789"
+            "id": "15789",
+            "status": "ROSTER"
           },
           {
             "status": "ROSTER",
             "id": "11244"
           },
           {
-            "status": "ROSTER",
-            "id": "14071"
+            "id": "14071",
+            "status": "ROSTER"
           },
           {
-            "id": "0504",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "0504"
           },
           {
             "id": "12186",
             "status": "ROSTER"
           },
           {
-            "id": "12676",
-            "status": "ROSTER"
-          },
-          {
-            "id": "0516",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "12676"
           },
           {
             "status": "ROSTER",
-            "id": "14833"
+            "id": "0516"
+          },
+          {
+            "id": "14833",
+            "status": "ROSTER"
           },
           {
             "status": "ROSTER",
@@ -716,11 +715,11 @@
             "status": "ROSTER"
           },
           {
-            "id": "17030",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "17030"
           }
         ],
-        "id": "0010"
+        "week": "14"
       },
       {
         "id": "0011",
@@ -743,8 +742,8 @@
             "id": "0511"
           },
           {
-            "id": "17500",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "17500"
           },
           {
             "status": "ROSTER",
@@ -763,20 +762,20 @@
             "id": "17277"
           },
           {
-            "id": "11150",
+            "status": "ROSTER",
+            "id": "11150"
+          },
+          {
+            "id": "16579",
+            "status": "ROSTER"
+          },
+          {
+            "id": "17498",
             "status": "ROSTER"
           },
           {
             "status": "ROSTER",
-            "id": "16579"
-          },
-          {
-            "status": "ROSTER",
-            "id": "17498"
-          },
-          {
-            "id": "13133",
-            "status": "ROSTER"
+            "id": "13133"
           },
           {
             "id": "17475",
@@ -787,12 +786,13 @@
             "id": "17512"
           },
           {
-            "status": "ROSTER",
-            "id": "17511"
+            "id": "17511",
+            "status": "ROSTER"
           }
         ]
       },
       {
+        "id": "0012",
         "week": "14",
         "player": [
           {
@@ -804,16 +804,16 @@
             "status": "ROSTER"
           },
           {
-            "id": "15290",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "15290"
           },
           {
             "id": "13299",
             "status": "ROSTER"
           },
           {
-            "status": "ROSTER",
-            "id": "16598"
+            "id": "16598",
+            "status": "ROSTER"
           },
           {
             "id": "0510",
@@ -832,16 +832,16 @@
             "id": "7836"
           },
           {
-            "status": "ROSTER",
-            "id": "16618"
-          },
-          {
-            "id": "16681",
+            "id": "16618",
             "status": "ROSTER"
           },
           {
             "status": "ROSTER",
-            "id": "15721"
+            "id": "16681"
+          },
+          {
+            "id": "15721",
+            "status": "ROSTER"
           },
           {
             "id": "13303",
@@ -852,17 +852,17 @@
             "id": "0522"
           },
           {
-            "id": "14127",
-            "status": "ROSTER"
+            "status": "ROSTER",
+            "id": "14127"
           },
           {
-            "id": "11675",
-            "status": "INJURED_RESERVE"
+            "status": "INJURED_RESERVE",
+            "id": "11675"
           }
-        ],
-        "id": "0012"
+        ]
       }
     ]
   },
-  "version": "1.0"
+  "version": "1.0",
+  "encoding": "utf-8"
 }
