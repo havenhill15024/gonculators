@@ -185,8 +185,9 @@ function render(d) {
     const sg = IR.suggestion;
     let tip = '';
     if (sg?.action === 'place') tip = `Move <b>${esc(sg.place.name)}</b> to IR. He is ${esc((sg.place.injury?.status ?? 'out').toLowerCase())}, and it frees a roster spot without cutting anyone.`;
-    else if (sg?.action === 'swap') tip = `<b>${esc(sg.activate.name)}</b> looks healthy again. Swap him off IR and put <b>${esc(sg.place.name)}</b> (${esc((sg.place.injury?.status ?? 'out').toLowerCase())}) there instead.`;
-    else if (sg?.action === 'activate') tip = `<b>${esc(sg.activate.name)}</b> looks healthy again. Bringing him back needs an open roster spot, so someone has to go.`;
+    else if (sg?.action === 'stash') tip = `Nobody is hurt, but the slot can hold anyone. Park <b>${esc(sg.place.name)}</b> there${sg.bumpedFromLineup ? `: ${esc(sg.forPickup)} takes his spot in the lineup, so he would sit anyway, and you keep him` : ', since he is not starting this week'}. Then add ${esc(sg.forPickup)} without dropping anyone. If someone gets hurt later, swap them.`;
+    else if (sg?.action === 'swap') tip = `<b>${esc(sg.place.name)}</b> is ${esc((sg.place.injury?.status ?? 'out').toLowerCase())}. Swap him onto IR and bring <b>${esc(sg.activate.name)}</b> back.`;
+    else if (sg?.action === 'activate') tip = `<b>${esc(sg.activate.name)}</b> would start this week. Bringing him back needs an open roster spot, so someone has to go.`;
     else if (sg?.action === 'open') tip = `The slot is open. Any player can go there, hurt or not, so you can add someone without dropping anyone.`;
     if (tip) html += `<div class="pick" style="border-top:1px solid var(--line)"><div class="why" style="margin:0;color:var(--ink)">${tip}</div></div>`;
     html += `</section>`;
@@ -211,7 +212,7 @@ function render(d) {
       const bye = p.coversBye?.length ? ` and covers the week ${p.coversBye.join(', ')} bye` : '';
       html += `<div class="pick">
         <div class="line"><span class="verb add">ADD</span><span><b>${esc(p.add.name)}</b>${injTag(p.add.injury)} <span class="muted">${esc(p.add.position)}, ${esc(p.add.team)}</span></span></div>
-        ${p.roomVia ? `<div class="line" style="margin-top:4px"><span class="verb" style="color:#9a3b2f">ROOM</span><span>${p.roomVia.player ? `Move ${esc(p.roomVia.player.name)} to IR` : 'Park any player in the open IR slot'}</span></div>` : ''}
+        ${p.roomVia ? `<div class="line" style="margin-top:4px"><span class="verb" style="color:#9a3b2f">ROOM</span><span>${p.roomVia.player ? `${p.roomVia.healthy ? 'Park' : 'Move'} ${esc(p.roomVia.player.name)} on IR` : 'Park any player in the open IR slot'}</span></div>` : ''}
         <div class="why">Projects ${pts(p.add.projected)}, about ${pts(p.gain)} more than ${esc(p.replaces?.name ?? 'your current starter')}${bye}.${
           p.alternatives?.length ? ` If he's gone: ${p.alternatives.map(a => esc(a.name)).join(' or ').replace(/\.$/, '')}.` : ''}</div>
       </div>`;

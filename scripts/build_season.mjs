@@ -1071,13 +1071,20 @@ const lineupThisWeek = (() => {
 // One suggestion at most, in this order:
 //   swap      the man on IR is healthy and someone on the active roster is
 //             ruled out: trade places, no roster change otherwise.
-//   activate  the man on IR is healthy and nobody needs the slot: bring him
-//             back, which needs a roster spot.
+//   activate  the man on IR is healthy, nobody needs the slot, AND he would
+//             start this week over someone in the lineup. A healthy player
+//             parked there on purpose (see stash) is otherwise left alone, so
+//             the page does not nag every week about a deliberate choice.
 //   place     the slot is empty and an active player is ruled out: move him
 //             there. Long-term designations (IR, PUP) first, then Out, the
 //             more valuable player first, since he is the one worth keeping.
 //   open      the slot is empty and nobody is hurt: say so, because the
 //             owner can still park a player there to add without a drop.
+//   stash     set by the pickup list below, not here: the slot is open, a
+//             pickup is worth $5, and a healthy player who will not start
+//             this week is named to park on IR instead of being cut.
+//             Chris's rule, 2026-12-12: the slot is strategic, not only for
+//             injuries.
 // "Healthy" means no injury designation and a projection this week.
 const irPlan = (() => {
   if (!irLimit) return null;
@@ -1107,10 +1114,17 @@ const irPlan = (() => {
     .sort((a, b) => (longTerm.has(b.injury.status) - longTerm.has(a.injury.status))
       || ((b.seasonPerWeek ?? 0) - (a.seasonPerWeek ?? 0)));
 
+  // Would this healthy IR player start over someone in this week's lineup?
+  const wouldStart = o => {
+    const starters = lineupThisWeek?.starters ?? [];
+    const names = new Set((config.roster?.starters ?? [])
+      .filter(sl => (sl.eligible ?? []).includes(o.position)).map(sl => sl.slot_name));
+    return starters.some(st => names.has(st.slot) && (st.projected ?? 0) < (o.projected ?? 0));
+  };
   let suggestion = null;
   const back = occupants.find(healthy);
   if (back && ruledOut.length) suggestion = { action: 'swap', activate: back, place: ruledOut[0] };
-  else if (back) suggestion = { action: 'activate', activate: back };
+  else if (back && wouldStart(back)) suggestion = { action: 'activate', activate: back };
   else if (open && ruledOut.length) suggestion = { action: 'place', place: ruledOut[0] };
   else if (open) suggestion = { action: 'open' };
   return { slots: irLimit, open, occupants, suggestion };
@@ -1153,8 +1167,27 @@ const pickupsThisWeek = (() => {
     // The first pickup can use an open IR slot instead of a cut, when the plan
     // above is putting someone there (or the slot is simply open).
     const viaIr = out.length === 0 && ['place', 'open'].includes(irPlan?.suggestion?.action);
+    // Strategic stash. With the slot open and nobody hurt, park a healthy
+    // player who will not start this week rather than cut anyone. First
+    // choice is the starter this pickup bumps: he would sit anyway, and he
+    // may be worth keeping (a handcuff, a player coming off a slump). Failing
+    // that, the lowest-projected bench player. QB2 is not excluded: parking
+    // him keeps him, which is the point.
+    if (viaIr && irPlan.suggestion.action === 'open') {
+      const bench = lineupThisWeek?.bench ?? [];
+      const bumped = c.displaces?.name ? (lineupThisWeek?.starters ?? []).find(st => st.name === c.displaces.name) : null;
+      const pick = bumped?.playerId ? bumped : [...bench].sort((a, b) => a.projected - b.projected)[0];
+      if (pick) {
+        irPlan.suggestion = {
+          action: 'stash',
+          place: { playerId: pick.playerId, name: pick.name, position: pick.position, team: pick.team, projected: pick.projected, injury: pick.injury ?? null },
+          bumpedFromLineup: Boolean(bumped?.playerId),
+          forPickup: c.name,
+        };
+      }
+    }
     out.push({
-      roomVia: viaIr ? { action: irPlan.suggestion.action, player: irPlan.suggestion.place ?? null } : null,
+      roomVia: viaIr ? { action: irPlan.suggestion.action, player: irPlan.suggestion.place ?? null, healthy: irPlan.suggestion.action === 'stash' } : null,
       add: { playerId: c.playerId, name: c.name, position: c.position, team: c.team, projected: Number(c.projected.toFixed(2)), injury: injuryOf(c.playerId) },
       replaces: c.displaces ? { name: c.displaces.name, projected: Number(c.displaces.projected.toFixed(2)) } : null,
       gain: Number(c.margin.toFixed(2)),
