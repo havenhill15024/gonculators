@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T14:25:29.747Z",
+  "generated": "2026-12-12T14:42:16.316Z",
   "hasMoneyModel": false,
   "positions": [
     "QB",
@@ -3998,7 +3998,7 @@
       }
     },
     "divisionMoves": {
-      "since": "2026-12-12 14:25:22",
+      "since": "2026-12-12 14:42:12",
       "moves": []
     },
     "rosterLimit": 16,
@@ -4385,7 +4385,7 @@
         "name": "Trevor Lawrence",
         "position": "QB",
         "team": "JAX",
-        "projected": 23.745,
+        "projected": 23.736,
         "outlook": {
           "expected": 1.69,
           "bust": 0.185,
@@ -4419,7 +4419,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": 3.753818570640392,
+            "points": 3.7450744871501627,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -5013,7 +5013,7 @@
         "name": "Bijan Robinson",
         "position": "RB",
         "team": "ATL",
-        "projected": 19.528,
+        "projected": 19.533,
         "outlook": {
           "expected": 0.65,
           "bust": 0.522,
@@ -5042,7 +5042,7 @@
           },
           {
             "ruleId": "rushing_yards_bonus",
-            "points": 2.1719999999999997,
+            "points": 2.177,
             "note": "from tier_hits"
           },
           {
@@ -5062,7 +5062,7 @@
         "name": "Mason Rudolph",
         "position": "QB",
         "team": "PIT",
-        "projected": 18.369,
+        "projected": 18.362,
         "outlook": {
           "expected": 1.19,
           "bust": 0.304,
@@ -5096,7 +5096,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": 4.725743648859581,
+            "points": 4.719087625662373,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -5757,7 +5757,7 @@
         "name": "Shedeur Sanders",
         "position": "QB",
         "team": "CLE",
-        "projected": 14.772,
+        "projected": 14.782,
         "outlook": {
           "expected": 1.08,
           "bust": 0.34,
@@ -5791,7 +5791,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": 1.4151022302685539,
+            "points": 1.4245331756521429,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -7742,7 +7742,7 @@
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 318.96"
+            "note": "naive per-game avg = 318.94"
           }
         ],
         "source": "Sleeper Projections"
@@ -8170,7 +8170,7 @@
         "name": "Andy Dalton",
         "position": "QB",
         "team": "ATL",
-        "projected": 10.227,
+        "projected": 10.238,
         "outlook": {
           "expected": 0.94,
           "bust": 0.391,
@@ -8204,7 +8204,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": -0.6083918202369939,
+            "points": -0.5974513412289207,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -10585,7 +10585,7 @@
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 358.17"
+            "note": "naive per-game avg = 358.14"
           }
         ],
         "source": "Sleeper Projections"
@@ -19416,7 +19416,7 @@
             "playerId": "10313",
             "name": "Andy Dalton",
             "team": "ATL",
-            "projected": 10.227,
+            "projected": 10.238,
             "gain": 0,
             "starts": false,
             "displaces": null
