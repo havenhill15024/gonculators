@@ -1015,7 +1015,11 @@ const lineupThisWeek = (() => {
   const projById = new Map(projection.players.map(p => [String(p.playerId), p]));
   const pool = [];
   const unprojected = [];
+  const onIr = new Set(reserved.map(r => String(r.playerId)));
   for (const p of playerRows) {
+    // MFL will not start a player on injured reserve, so he is never in the
+    // matching. He is shown in the page's own IR section instead.
+    if (onIr.has(String(p.playerId))) continue;
     const pr = projById.get(String(p.playerId));
     const onBye = byeWeeks[p.standardTeam] === nextWeek;
     const injury = injuryOf(p.playerId);
@@ -1057,6 +1061,61 @@ const lineupThisWeek = (() => {
   };
 })();
 
+// Injured reserve plan.
+//
+// Haven Hill has one IR slot outside the 16-man limit. Any player can go
+// there, injured or not, and a player on IR cannot start. That makes the slot
+// a free roster spot whenever it is empty: park someone who is not playing
+// this week and a pickup costs $5 and no cut.
+//
+// One suggestion at most, in this order:
+//   swap      the man on IR is healthy and someone on the active roster is
+//             ruled out: trade places, no roster change otherwise.
+//   activate  the man on IR is healthy and nobody needs the slot: bring him
+//             back, which needs a roster spot.
+//   place     the slot is empty and an active player is ruled out: move him
+//             there. Long-term designations (IR, PUP) first, then Out, the
+//             more valuable player first, since he is the one worth keeping.
+//   open      the slot is empty and nobody is hurt: say so, because the
+//             owner can still park a player there to add without a drop.
+// "Healthy" means no injury designation and a projection this week.
+const irPlan = (() => {
+  if (!irLimit) return null;
+  const projById = new Map((projection?.players ?? []).map(p => [String(p.playerId), p]));
+  const rowById = new Map(playerRows.map(p => [String(p.playerId), p]));
+  const describe = id => {
+    const row = rowById.get(String(id));
+    const pr = projById.get(String(id));
+    return {
+      playerId: id,
+      name: row?.name ?? players.get(String(id))?.name ?? String(id),
+      position: row?.position ?? null,
+      team: row?.standardTeam ?? row?.team ?? null,
+      injury: injuryOf(id),
+      projected: pr ? Number(pr.projected.toFixed(2)) : null,
+      seasonPerWeek: row?.consistency?.perWeek ?? null,
+    };
+  };
+  const occupants = myRoster.injuredReserve.map(e => describe(e.playerId));
+  const open = Math.max(0, irLimit - occupants.length);
+  const healthy = o => !o.injury && (o.projected ?? 0) > 0;
+  const onIr = new Set(occupants.map(o => String(o.playerId)));
+  const longTerm = new Set(['IR', 'PUP']);
+  const ruledOut = myRoster.active
+    .map(e => describe(e.playerId))
+    .filter(p => !onIr.has(String(p.playerId)) && p.injury?.out)
+    .sort((a, b) => (longTerm.has(b.injury.status) - longTerm.has(a.injury.status))
+      || ((b.seasonPerWeek ?? 0) - (a.seasonPerWeek ?? 0)));
+
+  let suggestion = null;
+  const back = occupants.find(healthy);
+  if (back && ruledOut.length) suggestion = { action: 'swap', activate: back, place: ruledOut[0] };
+  else if (back) suggestion = { action: 'activate', activate: back };
+  else if (open && ruledOut.length) suggestion = { action: 'place', place: ruledOut[0] };
+  else if (open) suggestion = { action: 'open' };
+  return { slots: irLimit, open, occupants, suggestion };
+})();
+
 // A short, plain pickup list for the phone page.
 //
 // The full board ranks every free agent; a reader who is not going to study it
@@ -1091,7 +1150,11 @@ const pickupsThisWeek = (() => {
     const alternatives = waivers.board
       .filter(o => o !== c && o.claim?.verdict === 'spend' && o.margin > band && !injuryOf(o.playerId)?.out && (o.displaces?.name ?? o.wouldBeat?.name) === key)
       .slice(0, 2).map(o => ({ name: o.name, team: o.team, projected: Number(o.projected.toFixed(2)) }));
+    // The first pickup can use an open IR slot instead of a cut, when the plan
+    // above is putting someone there (or the slot is simply open).
+    const viaIr = out.length === 0 && ['place', 'open'].includes(irPlan?.suggestion?.action);
     out.push({
+      roomVia: viaIr ? { action: irPlan.suggestion.action, player: irPlan.suggestion.place ?? null } : null,
       add: { playerId: c.playerId, name: c.name, position: c.position, team: c.team, projected: Number(c.projected.toFixed(2)), injury: injuryOf(c.playerId) },
       replaces: c.displaces ? { name: c.displaces.name, projected: Number(c.displaces.projected.toFixed(2)) } : null,
       gain: Number(c.margin.toFixed(2)),
@@ -1106,6 +1169,7 @@ const thisWeek = {
   week: nextWeek,
   lineup: lineupThisWeek,
   pickups: pickupsThisWeek,
+  ir: irPlan,
   divisionMoves,
   rosterLimit,
   rosterUsed: myRoster.active.length,

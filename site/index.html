@@ -169,9 +169,38 @@ function render(d) {
     }
   }
 
+  // ---- Injured reserve -------------------------------------------------
+  const IR = tw.ir;
+  if (IR) {
+    html += `<section><h2>Injured reserve <span class="right">${IR.occupants.length} of ${IR.slots} slot${IR.slots === 1 ? '' : 's'} used</span></h2>`;
+    for (const o of IR.occupants) {
+      const r = roster.get(String(o.playerId));
+      html += `<div class="row">
+        <div class="slot" style="background:#fbe3df;color:#9a3b2f">IR</div>
+        <div class="who"><div class="name">${esc(o.name)}${injTag(o.injury)}</div><div class="meta">${esc(o.position ?? '')}${o.team ? `, ${esc(o.team)}` : ''}${o.injury?.bodyPart ? ` · ${esc(o.injury.bodyPart)}` : ''}</div></div>
+        <div class="pts">${o.projected == null ? '' : `${pts(o.projected)}<small>pts</small>`}</div>
+      </div>`;
+    }
+    if (!IR.occupants.length) html += `<div class="row"><div class="slot" style="background:#f2f0ea;color:#555">IR</div><div class="who"><div class="name muted">Empty</div></div><div></div></div>`;
+    const sg = IR.suggestion;
+    let tip = '';
+    if (sg?.action === 'place') tip = `Move <b>${esc(sg.place.name)}</b> to IR. He is ${esc((sg.place.injury?.status ?? 'out').toLowerCase())}, and it frees a roster spot without cutting anyone.`;
+    else if (sg?.action === 'swap') tip = `<b>${esc(sg.activate.name)}</b> looks healthy again. Swap him off IR and put <b>${esc(sg.place.name)}</b> (${esc((sg.place.injury?.status ?? 'out').toLowerCase())}) there instead.`;
+    else if (sg?.action === 'activate') tip = `<b>${esc(sg.activate.name)}</b> looks healthy again. Bringing him back needs an open roster spot, so someone has to go.`;
+    else if (sg?.action === 'open') tip = `The slot is open. Any player can go there, hurt or not, so you can add someone without dropping anyone.`;
+    if (tip) html += `<div class="pick" style="border-top:1px solid var(--line)"><div class="why" style="margin:0;color:var(--ink)">${tip}</div></div>`;
+    html += `</section>`;
+  }
+
   // ---- Waivers ---------------------------------------------------------
   html += `<section><h2>Waiver wire <span class="right">$5 per pickup</span></h2>`;
-  if (L && (tw.pickups ?? []).length) html += `<div class="empty" style="padding-bottom:4px">Each pickup means dropping someone. Who goes is your call.</div>`;
+  if (L && (tw.pickups ?? []).length) {
+    const viaIr = tw.pickups[0]?.roomVia;
+    const note = viaIr
+      ? (tw.pickups.length > 1 ? 'Use the IR slot to make room for the first pickup. Any after that mean dropping someone, and who goes is your call.' : 'Use the IR slot to make room, so no one has to be dropped.')
+      : 'Each pickup means dropping someone. Who goes is your call.';
+    html += `<div class="empty" style="padding-bottom:4px">${note}</div>`;
+  }
   const picks = tw.pickups ?? [];
   if (!L) {
     html += `<div class="empty">Waiver advice appears once this week's projections are in.</div>`;
@@ -182,6 +211,7 @@ function render(d) {
       const bye = p.coversBye?.length ? ` and covers the week ${p.coversBye.join(', ')} bye` : '';
       html += `<div class="pick">
         <div class="line"><span class="verb add">ADD</span><span><b>${esc(p.add.name)}</b>${injTag(p.add.injury)} <span class="muted">${esc(p.add.position)}, ${esc(p.add.team)}</span></span></div>
+        ${p.roomVia ? `<div class="line" style="margin-top:4px"><span class="verb" style="color:#9a3b2f">ROOM</span><span>${p.roomVia.player ? `Move ${esc(p.roomVia.player.name)} to IR` : 'Park any player in the open IR slot'}</span></div>` : ''}
         <div class="why">Projects ${pts(p.add.projected)}, about ${pts(p.gain)} more than ${esc(p.replaces?.name ?? 'your current starter')}${bye}.${
           p.alternatives?.length ? ` If he's gone: ${p.alternatives.map(a => esc(a.name)).join(' or ').replace(/\.$/, '')}.` : ''}</div>
       </div>`;

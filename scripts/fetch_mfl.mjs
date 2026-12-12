@@ -68,6 +68,27 @@ const has = name => process.argv.includes(`--${name}`);
  * is not hard, but it is one more thing to get wrong on a Sunday morning, and
  * the answer is already sitting in the folder.
  */
+/**
+ * True when a saved weeklyResults file carries real scores.
+ *
+ * MFL serves the same URL before and after the commissioner scores a week;
+ * before, every franchise comes back with no score and result "T". A copy
+ * saved in that window looks like a healthy file on disk, and because files
+ * that exist are skipped, it was never replaced: on 2026-12-07 the Monday
+ * evening run started late, during the Monday night game, saved week 13's
+ * unscored results, and the page sat on week 13 for the whole of week 14.
+ */
+export function isScoredResults(path) {
+  if (!existsSync(path)) return false;
+  try {
+    const doc = JSON.parse(readFileSync(path, 'utf8'));
+    const ms = doc?.weeklyResults?.matchup;
+    const list = Array.isArray(ms) ? ms : ms ? [ms] : [];
+    return list.some(m => (Array.isArray(m.franchise) ? m.franchise : [m.franchise])
+      .some(f => f && f.score != null && String(f.score).trim() !== ''));
+  } catch { return false; }
+}
+
 function playedWeekFromDisk() {
   const root2 = join(root, 'data', 'current_season', 'weeks');
   if (!existsSync(root2)) return null;
@@ -78,7 +99,9 @@ function playedWeekFromDisk() {
   for (const w of weeks) {
     const dir = join(root2, `wk${String(w).padStart(2, '0')}`);
     const leagues = readdirSync(dir, { withFileTypes: true }).filter(d => d.isDirectory());
-    if (leagues.some(d => existsSync(join(dir, d.name, 'weeklyResults.json')))) return w;
+    // Only a SCORED results file counts as a finished week. An unscored one is
+    // a placeholder that the next run must replace, not a week to skip past.
+    if (leagues.some(d => isScoredResults(join(dir, d.name, 'weeklyResults.json')))) return w;
   }
   return null;
 }
@@ -337,8 +360,13 @@ for (const { id, cfg } of leagueConfigs()) {
   // weeklyResults is nearly empty until the commissioner scores the week, so
   // --force is what you use on Tuesday to replace Sunday's placeholder.
   if (!refresh) {
-    await grab(`weeklyResults W${week}`, buildUrl({ host, year, type: 'weeklyResults', leagueId: L, week }), join(playedDir, 'weeklyResults.json'));
-    await grab(`playerScores W${week}`, buildUrl({ host, year, type: 'playerScores', leagueId: L, week }), join(playedDir, 'playerScores.json'));
+    // A placeholder saved before scoring is replaced, along with the
+    // playerScores captured beside it, which will be missing the late games.
+    const resultsPath = join(playedDir, 'weeklyResults.json');
+    const stale = existsSync(resultsPath) && !isScoredResults(resultsPath);
+    if (stale) console.log(`  week ${week} results on disk are unscored; fetching them again`);
+    await grab(`weeklyResults W${week}`, buildUrl({ host, year, type: 'weeklyResults', leagueId: L, week }), resultsPath, { replace: stale });
+    await grab(`playerScores W${week}`, buildUrl({ host, year, type: 'playerScores', leagueId: L, week }), join(playedDir, 'playerScores.json'), { replace: stale });
   }
   await grab(`rosters W${week + 1}`, buildUrl({ host, year, type: 'rosters', leagueId: L, week: week + 1 }), join(aheadDir, 'rosters.json'), { keepPrevious: true, replace: refresh });
   await grab(`freeAgents W${week + 1}`, buildUrl({ host, year, type: 'freeAgents', leagueId: L }), join(aheadDir, 'freeAgents.json'), { replace: refresh });
