@@ -1,6 +1,6 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-13T11:35:44.892Z",
+ "fetchedAt": "2026-12-13T15:44:39.030Z",
  "week": 14,
  "players": [
   {
@@ -28,36 +28,12 @@
    "bodyPart": "Knee"
   },
   {
-   "sleeperId": "6790",
-   "name": "D'Andre Swift",
-   "pos": "rb",
-   "team": "CHI",
-   "status": "Questionable",
-   "bodyPart": "Knee"
-  },
-  {
-   "sleeperId": "7571",
-   "name": "Rashod Bateman",
-   "pos": "wr",
-   "team": "BAL",
-   "status": "Doubtful",
-   "bodyPart": "Illness"
-  },
-  {
    "sleeperId": "8205",
    "name": "Isiah Pacheco",
    "pos": "rb",
    "team": "DET",
    "status": "Questionable",
    "bodyPart": "Back"
-  },
-  {
-   "sleeperId": "9221",
-   "name": "Jahmyr Gibbs",
-   "pos": "rb",
-   "team": "DET",
-   "status": "Questionable",
-   "bodyPart": "Ankle"
   },
   {
    "sleeperId": "2216",
@@ -378,6 +354,14 @@
    "team": "NE",
    "status": "IR",
    "bodyPart": "Illness"
+  },
+  {
+   "sleeperId": "6790",
+   "name": "D'Andre Swift",
+   "pos": "rb",
+   "team": "CHI",
+   "status": "Questionable",
+   "bodyPart": "Knee"
   },
   {
    "sleeperId": "13826",
@@ -1044,6 +1028,14 @@
    "bodyPart": "Wrist"
   },
   {
+   "sleeperId": "9221",
+   "name": "Jahmyr Gibbs",
+   "pos": "rb",
+   "team": "DET",
+   "status": "Questionable",
+   "bodyPart": "Ankle"
+  },
+  {
    "sleeperId": "7610",
    "name": "Trey Lance",
    "pos": "qb",
@@ -1322,6 +1314,14 @@
    "team": null,
    "status": "Questionable",
    "bodyPart": "Neck"
+  },
+  {
+   "sleeperId": "7571",
+   "name": "Rashod Bateman",
+   "pos": "wr",
+   "team": "BAL",
+   "status": "Doubtful",
+   "bodyPart": "Illness"
   },
   {
    "sleeperId": "12210",

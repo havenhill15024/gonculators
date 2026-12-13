@@ -1,68 +1,70 @@
 {
+  "version": "1.0",
+  "encoding": "utf-8",
   "transactions": {
     "transaction": [
       {
-        "timestamp": "1796965891",
-        "type": "FREE_AGENT",
-        "transaction": "13719,|13354,",
+        "by_commish": "1",
         "franchise": "0003",
+        "transaction": "13719,|13354,",
+        "type": "FREE_AGENT",
+        "timestamp": "1796965891"
+      },
+      {
+        "timestamp": "1796965868",
+        "by_commish": "1",
+        "franchise": "0007",
+        "transaction": "0529,|16614,",
+        "type": "FREE_AGENT"
+      },
+      {
+        "timestamp": "1796965832",
+        "transaction": "17031,|14861,",
+        "type": "FREE_AGENT",
+        "franchise": "0006",
         "by_commish": "1"
       },
       {
-        "transaction": "0529,|16614,",
-        "type": "FREE_AGENT",
-        "by_commish": "1",
-        "franchise": "0007",
-        "timestamp": "1796965868"
-      },
-      {
-        "by_commish": "1",
-        "franchise": "0006",
-        "transaction": "17031,|14861,",
-        "type": "FREE_AGENT",
-        "timestamp": "1796965832"
-      },
-      {
-        "type": "FREE_AGENT",
-        "transaction": "13595,|0501,",
+        "timestamp": "1796965799",
         "by_commish": "1",
         "franchise": "0001",
-        "timestamp": "1796965799"
+        "transaction": "13595,|0501,",
+        "type": "FREE_AGENT"
       },
       {
-        "franchise": "0004",
-        "by_commish": "1",
-        "type": "FREE_AGENT",
+        "timestamp": "1796965772",
         "transaction": "16186,|16287,",
-        "timestamp": "1796965772"
+        "type": "FREE_AGENT",
+        "franchise": "0004",
+        "by_commish": "1"
       },
       {
         "timestamp": "1796965753",
-        "type": "FREE_AGENT",
-        "transaction": "15802,|15241,",
         "by_commish": "1",
-        "franchise": "0008"
+        "franchise": "0008",
+        "transaction": "15802,|15241,",
+        "type": "FREE_AGENT"
       },
       {
         "timestamp": "1796965725",
         "transaction": "0513,|0520,",
         "type": "FREE_AGENT",
-        "franchise": "0006",
-        "by_commish": "1"
+        "by_commish": "1",
+        "franchise": "0006"
       },
       {
         "timestamp": "1796965692",
-        "franchise": "0001",
-        "by_commish": "1",
+        "type": "FREE_AGENT",
         "transaction": "14244,|16846,",
-        "type": "FREE_AGENT"
+        "franchise": "0001",
+        "by_commish": "1"
       },
       {
         "timestamp": "1796965660",
-        "by_commish": "1",
-        "franchise": "0006",
         "transaction": "16441,|14823,",
-        "type": "FREE_AGENT"
+        "type": "FREE_AGENT",
+        "franchise": "0006",
+        "by_commish": "1"
       },
       {
         "franchise": "0006",
@@ -75,21 +77,21 @@
         "type": "IR",
         "deactivated": "17039,",
         "franchise": "0006",
-        "timestamp": "1796874973",
-        "activated": "16269,"
+        "activated": "16269,",
+        "timestamp": "1796874973"
       },
       {
-        "timestamp": "1796740755",
         "activated": "16641,",
-        "franchise": "0001",
+        "timestamp": "1796740755",
+        "type": "IR",
         "deactivated": "17051,",
-        "type": "IR"
+        "franchise": "0001"
       },
       {
+        "timestamp": "1796576400",
         "transaction": "",
         "type": "LOCK_ALL_PLAYERS",
-        "franchise": "",
-        "timestamp": "1796576400"
+        "franchise": ""
       },
       {
         "timestamp": "1796504819",
@@ -100,52 +102,52 @@
       },
       {
         "timestamp": "1796504795",
-        "by_commish": "1",
-        "franchise": "0004",
         "transaction": "14086,|14800,",
-        "type": "FREE_AGENT"
+        "type": "FREE_AGENT",
+        "by_commish": "1",
+        "franchise": "0004"
       },
       {
+        "timestamp": "1796504754",
         "franchise": "0008",
         "by_commish": "1",
         "transaction": "16585,|17503,",
-        "type": "FREE_AGENT",
-        "timestamp": "1796504754"
+        "type": "FREE_AGENT"
       },
       {
-        "timestamp": "1796422150",
-        "activated": "",
-        "deactivated": "16269,",
+        "type": "IR",
         "franchise": "0006",
-        "type": "IR"
+        "deactivated": "16269,",
+        "activated": "",
+        "timestamp": "1796422150"
       },
       {
-        "by_commish": "1",
-        "franchise": "0011",
         "transaction": "17511,|16684,",
         "type": "FREE_AGENT",
+        "franchise": "0011",
+        "by_commish": "1",
         "timestamp": "1796271602"
       },
       {
         "timestamp": "1796271574",
-        "transaction": "17472,|15255,",
-        "type": "FREE_AGENT",
         "by_commish": "1",
-        "franchise": "0002"
+        "franchise": "0002",
+        "transaction": "17472,|15255,",
+        "type": "FREE_AGENT"
       },
       {
-        "type": "FREE_AGENT",
         "transaction": "16174,|0527,",
+        "type": "FREE_AGENT",
         "franchise": "0007",
         "by_commish": "1",
         "timestamp": "1796271549"
       },
       {
         "timestamp": "1796271507",
-        "type": "FREE_AGENT",
-        "transaction": "0501,|",
         "by_commish": "1",
-        "franchise": "0001"
+        "franchise": "0001",
+        "transaction": "0501,|",
+        "type": "FREE_AGENT"
       },
       {
         "timestamp": "1796271484",
@@ -155,11 +157,11 @@
         "franchise": "0008"
       },
       {
-        "timestamp": "1796145043",
-        "activated": "",
-        "franchise": "0001",
+        "type": "IR",
         "deactivated": "16641,",
-        "type": "IR"
+        "franchise": "0001",
+        "timestamp": "1796145043",
+        "activated": ""
       },
       {
         "timestamp": "1796145043",
@@ -169,55 +171,55 @@
       },
       {
         "timestamp": "1795971600",
+        "franchise": "",
         "type": "LOCK_ALL_PLAYERS",
-        "transaction": "",
-        "franchise": ""
+        "transaction": ""
       },
       {
-        "type": "FREE_AGENT",
-        "transaction": "15241,|0531,",
+        "timestamp": "1795966915",
         "by_commish": "1",
         "franchise": "0008",
-        "timestamp": "1795966915"
+        "transaction": "15241,|0531,",
+        "type": "FREE_AGENT"
       },
       {
         "timestamp": "1795966868",
         "transaction": "17527,|17053,",
         "type": "FREE_AGENT",
-        "by_commish": "1",
-        "franchise": "0008"
+        "franchise": "0008",
+        "by_commish": "1"
       },
       {
         "timestamp": "1795646456",
-        "type": "FREE_AGENT",
         "transaction": "17256,|16211,",
+        "type": "FREE_AGENT",
         "by_commish": "1",
         "franchise": "0002"
       },
       {
-        "timestamp": "1795646430",
-        "by_commish": "1",
         "franchise": "0007",
+        "by_commish": "1",
+        "type": "FREE_AGENT",
         "transaction": "17462,|13671,",
-        "type": "FREE_AGENT"
+        "timestamp": "1795646430"
       },
       {
-        "timestamp": "1795646378",
         "type": "FREE_AGENT",
         "transaction": "0520,|",
+        "by_commish": "1",
         "franchise": "0006",
-        "by_commish": "1"
+        "timestamp": "1795646378"
       },
       {
-        "type": "FREE_AGENT",
-        "transaction": "17254,|0501,",
         "franchise": "0001",
         "by_commish": "1",
+        "transaction": "17254,|0501,",
+        "type": "FREE_AGENT",
         "timestamp": "1795646355"
       },
       {
-        "timestamp": "1795550147",
         "activated": "",
+        "timestamp": "1795550147",
         "type": "IR",
         "franchise": "0008",
         "deactivated": "16195,"
@@ -226,95 +228,95 @@
         "type": "IR",
         "franchise": "0002",
         "deactivated": "17499,",
-        "timestamp": "1795539860",
-        "activated": "16211,"
+        "activated": "16211,",
+        "timestamp": "1795539860"
       },
       {
-        "type": "IR",
         "deactivated": "13113,",
         "franchise": "0001",
-        "timestamp": "1795530737",
-        "activated": "0507,"
+        "type": "IR",
+        "activated": "0507,",
+        "timestamp": "1795530737"
       },
       {
         "timestamp": "1795366800",
         "franchise": "",
-        "type": "LOCK_ALL_PLAYERS",
-        "transaction": ""
+        "transaction": "",
+        "type": "LOCK_ALL_PLAYERS"
       },
       {
-        "by_commish": "1",
+        "timestamp": "1795285710",
         "franchise": "0002",
+        "by_commish": "1",
         "type": "FREE_AGENT",
-        "transaction": "16152,|",
-        "timestamp": "1795285710"
+        "transaction": "16152,|"
       },
       {
-        "by_commish": "1",
-        "franchise": "0002",
+        "timestamp": "1795061790",
+        "type": "FREE_AGENT",
         "transaction": "17499,|15694,",
-        "type": "FREE_AGENT",
-        "timestamp": "1795061790"
+        "by_commish": "1",
+        "franchise": "0002"
       },
       {
         "timestamp": "1795061767",
-        "franchise": "0007",
         "by_commish": "1",
+        "franchise": "0007",
         "transaction": "16188,|0514,",
         "type": "FREE_AGENT"
       },
       {
-        "timestamp": "1795061745",
-        "franchise": "0010",
-        "by_commish": "1",
+        "transaction": "17030,|14056,",
         "type": "FREE_AGENT",
-        "transaction": "17030,|14056,"
+        "by_commish": "1",
+        "franchise": "0010",
+        "timestamp": "1795061745"
       },
       {
         "timestamp": "1795061715",
         "franchise": "0001",
         "by_commish": "1",
-        "transaction": "13113,|16580,",
-        "type": "FREE_AGENT"
+        "type": "FREE_AGENT",
+        "transaction": "13113,|16580,"
       },
       {
-        "type": "FREE_AGENT",
-        "transaction": "0505,|0529,",
-        "franchise": "0008",
         "by_commish": "1",
+        "franchise": "0008",
+        "transaction": "0505,|0529,",
+        "type": "FREE_AGENT",
         "timestamp": "1795061687"
       },
       {
-        "transaction": "14127,|16206,",
-        "type": "FREE_AGENT",
+        "timestamp": "1795061665",
         "by_commish": "1",
         "franchise": "0012",
-        "timestamp": "1795061665"
+        "transaction": "14127,|16206,",
+        "type": "FREE_AGENT"
       },
       {
+        "timestamp": "1795054446",
         "type": "FREE_AGENT",
         "transaction": "|15757,",
-        "franchise": "0006",
-        "timestamp": "1795054446"
+        "franchise": "0006"
       },
       {
-        "timestamp": "1795020506",
-        "activated": "16580,",
         "type": "IR",
         "franchise": "0001",
-        "deactivated": "0507,"
+        "deactivated": "0507,",
+        "timestamp": "1795020506",
+        "activated": "16580,"
       },
       {
+        "activated": "11671,",
+        "timestamp": "1795011689",
         "franchise": "0001",
         "deactivated": "16580,",
-        "type": "IR",
-        "timestamp": "1795011689",
-        "activated": "11671,"
+        "type": "IR"
       },
       {
-        "franchise": "0001",
         "franchise2_gave_up": "17474,16187,",
         "type": "TRADE",
+        "franchise": "0001",
         "franchise2": "0002",
         "franchise1_gave_up": "10700,",
         "expires": "1795615200",
@@ -322,26 +324,26 @@
         "timestamp": "1795011482"
       },
       {
-        "type": "FREE_AGENT",
-        "transaction": "|17274,",
         "franchise": "0001",
+        "transaction": "|17274,",
+        "type": "FREE_AGENT",
         "timestamp": "1795011460"
       },
       {
         "timestamp": "1794970154",
         "expires": "1795564800",
         "franchise1_gave_up": "16222,",
-        "franchise2": "0005",
         "franchise": "0004",
         "franchise2_gave_up": "14138,",
-        "type": "TRADE"
+        "type": "TRADE",
+        "franchise2": "0005"
       },
       {
         "type": "IR",
-        "deactivated": "11675,",
         "franchise": "0012",
-        "timestamp": "1794951204",
-        "activated": ""
+        "deactivated": "11675,",
+        "activated": "",
+        "timestamp": "1794951204"
       },
       {
         "timestamp": "1794762000",
@@ -350,18 +352,18 @@
         "type": "LOCK_ALL_PLAYERS"
       },
       {
-        "type": "FREE_AGENT",
-        "transaction": "17474,|17472,",
         "by_commish": "1",
         "franchise": "0002",
+        "transaction": "17474,|17472,",
+        "type": "FREE_AGENT",
         "timestamp": "1794691617"
       },
       {
-        "activated": "0507,",
-        "timestamp": "1794691336",
-        "type": "IR",
         "deactivated": "11671,",
-        "franchise": "0001"
+        "franchise": "0001",
+        "type": "IR",
+        "activated": "0507,",
+        "timestamp": "1794691336"
       },
       {
         "timestamp": "1794691239",
@@ -371,39 +373,39 @@
         "franchise": "0010"
       },
       {
-        "activated": "17472,",
-        "timestamp": "1794603718",
         "deactivated": "16211,",
         "franchise": "0002",
-        "type": "IR"
+        "type": "IR",
+        "timestamp": "1794603718",
+        "activated": "17472,"
       },
       {
-        "franchise": "0005",
-        "by_commish": "1",
+        "timestamp": "1794456580",
         "transaction": "14059,|15768,",
         "type": "FREE_AGENT",
-        "timestamp": "1794456580"
+        "franchise": "0005",
+        "by_commish": "1"
       },
       {
-        "type": "FREE_AGENT",
+        "timestamp": "1794456554",
         "transaction": "17274,|15284,",
+        "type": "FREE_AGENT",
         "franchise": "0001",
-        "by_commish": "1",
-        "timestamp": "1794456554"
+        "by_commish": "1"
       },
       {
-        "timestamp": "1794337079",
-        "activated": "11671,",
+        "type": "IR",
         "franchise": "0001",
         "deactivated": "0507,",
-        "type": "IR"
+        "activated": "11671,",
+        "timestamp": "1794337079"
       },
       {
-        "franchise": "0005",
-        "deactivated": "13592,",
         "type": "IR",
-        "timestamp": "1794334850",
-        "activated": "15779,"
+        "deactivated": "13592,",
+        "franchise": "0005",
+        "activated": "15779,",
+        "timestamp": "1794334850"
       },
       {
         "timestamp": "1794157200",
@@ -412,130 +414,130 @@
         "franchise": ""
       },
       {
-        "deactivated": "11671,",
-        "franchise": "0001",
-        "type": "IR",
         "timestamp": "1794061473",
-        "activated": "15284,"
+        "activated": "15284,",
+        "franchise": "0001",
+        "deactivated": "11671,",
+        "type": "IR"
       },
       {
-        "deactivated": "",
-        "franchise": "0006",
-        "type": "IR",
+        "timestamp": "1793852440",
         "activated": "15282,",
-        "timestamp": "1793852440"
+        "type": "IR",
+        "franchise": "0006",
+        "deactivated": ""
       },
       {
         "timestamp": "1793852423",
-        "by_commish": "1",
         "franchise": "0009",
+        "by_commish": "1",
         "type": "FREE_AGENT",
         "transaction": "15712,|12140,"
       },
       {
-        "franchise": "0002",
         "by_commish": "1",
-        "transaction": "15255,|13593,",
+        "franchise": "0002",
         "type": "FREE_AGENT",
+        "transaction": "15255,|13593,",
         "timestamp": "1793852399"
       },
       {
+        "timestamp": "1793852374",
         "transaction": "16846,|17222,",
-        "type": "FREE_AGENT",
-        "by_commish": "1",
-        "franchise": "0001",
-        "timestamp": "1793852374"
-      },
-      {
-        "timestamp": "1793852348",
-        "type": "FREE_AGENT",
-        "transaction": "13132,|16432,",
-        "franchise": "0006",
-        "by_commish": "1"
-      },
-      {
-        "timestamp": "1793852303",
-        "franchise": "0005",
-        "by_commish": "1",
-        "transaction": "11945,|",
-        "type": "FREE_AGENT"
-      },
-      {
-        "timestamp": "1793852271",
-        "by_commish": "1",
-        "franchise": "0008",
-        "transaction": "0529,|0513,",
-        "type": "FREE_AGENT"
-      },
-      {
-        "by_commish": "1",
-        "franchise": "0012",
-        "type": "FREE_AGENT",
-        "transaction": "0522,|16629,",
-        "timestamp": "1793852241"
-      },
-      {
-        "transaction": "17485,|14244,",
-        "type": "FREE_AGENT",
-        "franchise": "0004",
-        "by_commish": "1",
-        "timestamp": "1793852206"
-      },
-      {
-        "timestamp": "1793852182",
-        "franchise": "0009",
-        "by_commish": "1",
-        "transaction": "16778,|17502,",
-        "type": "FREE_AGENT"
-      },
-      {
-        "by_commish": "1",
-        "franchise": "0002",
-        "type": "FREE_AGENT",
-        "transaction": "15694,|12678,",
-        "timestamp": "1793852156"
-      },
-      {
-        "timestamp": "1793852128",
-        "transaction": "0501,|0520,",
         "type": "FREE_AGENT",
         "by_commish": "1",
         "franchise": "0001"
       },
       {
+        "timestamp": "1793852348",
+        "transaction": "13132,|16432,",
         "type": "FREE_AGENT",
-        "transaction": "16584,|",
+        "by_commish": "1",
+        "franchise": "0006"
+      },
+      {
+        "timestamp": "1793852303",
+        "by_commish": "1",
+        "franchise": "0005",
+        "transaction": "11945,|",
+        "type": "FREE_AGENT"
+      },
+      {
+        "timestamp": "1793852271",
+        "transaction": "0529,|0513,",
+        "type": "FREE_AGENT",
+        "franchise": "0008",
+        "by_commish": "1"
+      },
+      {
+        "transaction": "0522,|16629,",
+        "type": "FREE_AGENT",
+        "by_commish": "1",
+        "franchise": "0012",
+        "timestamp": "1793852241"
+      },
+      {
+        "timestamp": "1793852206",
+        "type": "FREE_AGENT",
+        "transaction": "17485,|14244,",
+        "franchise": "0004",
+        "by_commish": "1"
+      },
+      {
+        "transaction": "16778,|17502,",
+        "type": "FREE_AGENT",
+        "by_commish": "1",
+        "franchise": "0009",
+        "timestamp": "1793852182"
+      },
+      {
+        "timestamp": "1793852156",
+        "type": "FREE_AGENT",
+        "transaction": "15694,|12678,",
+        "franchise": "0002",
+        "by_commish": "1"
+      },
+      {
+        "franchise": "0001",
+        "by_commish": "1",
+        "type": "FREE_AGENT",
+        "transaction": "0501,|0520,",
+        "timestamp": "1793852128"
+      },
+      {
         "franchise": "0009",
         "by_commish": "1",
+        "transaction": "16584,|",
+        "type": "FREE_AGENT",
         "timestamp": "1793852105"
       },
       {
-        "activated": "",
-        "timestamp": "1793852091",
-        "type": "IR",
+        "deactivated": "15282,",
         "franchise": "0006",
-        "deactivated": "15282,"
-      },
-      {
-        "franchise": "0002",
-        "deactivated": "17472,",
         "type": "IR",
-        "timestamp": "1793821322",
-        "activated": "17044,"
+        "timestamp": "1793852091",
+        "activated": ""
       },
       {
-        "timestamp": "1793807720",
-        "activated": "16169,",
-        "franchise": "0001",
-        "deactivated": "15284,",
+        "timestamp": "1793821322",
+        "activated": "17044,",
+        "deactivated": "17472,",
+        "franchise": "0002",
         "type": "IR"
+      },
+      {
+        "deactivated": "15284,",
+        "franchise": "0001",
+        "type": "IR",
+        "timestamp": "1793807720",
+        "activated": "16169,"
       },
       {
         "timestamp": "1793750174",
         "activated": "",
-        "type": "IR",
+        "franchise": "0005",
         "deactivated": "15779,",
-        "franchise": "0005"
+        "type": "IR"
       },
       {
         "timestamp": "1793552400",
@@ -544,46 +546,46 @@
         "franchise": ""
       },
       {
-        "transaction": "17512,|14109,",
         "type": "FREE_AGENT",
-        "franchise": "0011",
+        "transaction": "17512,|14109,",
         "by_commish": "1",
+        "franchise": "0011",
         "timestamp": "1793242755"
       },
       {
-        "timestamp": "1793242730",
-        "franchise": "0002",
-        "by_commish": "1",
         "type": "FREE_AGENT",
-        "transaction": "17599,|17043,"
+        "transaction": "17599,|17043,",
+        "by_commish": "1",
+        "franchise": "0002",
+        "timestamp": "1793242730"
       },
       {
-        "transaction": "0520,|0502,",
-        "type": "FREE_AGENT",
+        "timestamp": "1793242705",
         "by_commish": "1",
         "franchise": "0001",
-        "timestamp": "1793242705"
-      },
-      {
-        "timestamp": "1793242685",
-        "franchise": "0006",
-        "by_commish": "1",
         "type": "FREE_AGENT",
-        "transaction": "14983,|17736,"
+        "transaction": "0520,|0502,"
       },
       {
         "by_commish": "1",
-        "franchise": "0008",
+        "franchise": "0006",
+        "type": "FREE_AGENT",
+        "transaction": "14983,|17736,",
+        "timestamp": "1793242685"
+      },
+      {
         "type": "FREE_AGENT",
         "transaction": "0513,|13719,",
+        "franchise": "0008",
+        "by_commish": "1",
         "timestamp": "1793242659"
       },
       {
         "timestamp": "1793242630",
-        "type": "FREE_AGENT",
-        "transaction": "15889,|15799,",
         "by_commish": "1",
-        "franchise": "0004"
+        "franchise": "0004",
+        "type": "FREE_AGENT",
+        "transaction": "15889,|15799,"
       },
       {
         "timestamp": "1793242595",
@@ -593,267 +595,267 @@
         "transaction": "17475,|14783,"
       },
       {
-        "timestamp": "1793242565",
-        "transaction": "14244,|16212,",
-        "type": "FREE_AGENT",
+        "by_commish": "1",
         "franchise": "0004",
-        "by_commish": "1"
+        "type": "FREE_AGENT",
+        "transaction": "14244,|16212,",
+        "timestamp": "1793242565"
       },
       {
-        "type": "IR",
-        "franchise": "0002",
-        "deactivated": "17044,",
         "activated": "17043,",
-        "timestamp": "1793218874"
+        "timestamp": "1793218874",
+        "deactivated": "17044,",
+        "franchise": "0002",
+        "type": "IR"
       },
       {
-        "type": "IR",
-        "deactivated": "",
-        "franchise": "0006",
         "timestamp": "1793157753",
-        "activated": "13590,"
+        "activated": "13590,",
+        "franchise": "0006",
+        "deactivated": "",
+        "type": "IR"
       },
       {
-        "franchise": "0006",
+        "timestamp": "1793157741",
         "type": "FREE_AGENT",
         "transaction": "|0505,",
-        "timestamp": "1793157741"
+        "franchise": "0006"
       },
       {
-        "timestamp": "1793102335",
         "activated": "15972,",
-        "type": "IR",
+        "timestamp": "1793102335",
+        "franchise": "0002",
         "deactivated": "17043,",
-        "franchise": "0002"
+        "type": "IR"
       },
       {
-        "timestamp": "1792944000",
-        "franchise": "",
+        "type": "LOCK_ALL_PLAYERS",
         "transaction": "",
-        "type": "LOCK_ALL_PLAYERS"
+        "franchise": "",
+        "timestamp": "1792944000"
       },
       {
-        "timestamp": "1792628288",
         "franchise": "0002",
         "by_commish": "1",
+        "transaction": "15368,|17668,",
         "type": "FREE_AGENT",
-        "transaction": "15368,|17668,"
+        "timestamp": "1792628288"
       },
       {
+        "timestamp": "1792628265",
         "transaction": "0527,|17256,",
         "type": "FREE_AGENT",
-        "franchise": "0007",
         "by_commish": "1",
-        "timestamp": "1792628265"
+        "franchise": "0007"
       },
       {
-        "transaction": "17502,|16186,",
-        "type": "FREE_AGENT",
-        "by_commish": "1",
+        "timestamp": "1792628239",
         "franchise": "0009",
-        "timestamp": "1792628239"
+        "by_commish": "1",
+        "transaction": "17502,|16186,",
+        "type": "FREE_AGENT"
       },
       {
-        "transaction": "16204,|14779,",
         "type": "FREE_AGENT",
-        "franchise": "0002",
+        "transaction": "16204,|14779,",
         "by_commish": "1",
+        "franchise": "0002",
         "timestamp": "1792628202"
       },
       {
         "timestamp": "1792628184",
-        "by_commish": "1",
         "franchise": "0011",
+        "by_commish": "1",
         "transaction": "13133,|16604,",
         "type": "FREE_AGENT"
       },
       {
-        "timestamp": "1792628154",
-        "type": "FREE_AGENT",
         "transaction": "11222,|13066,",
+        "type": "FREE_AGENT",
         "by_commish": "1",
-        "franchise": "0001"
+        "franchise": "0001",
+        "timestamp": "1792628154"
       },
       {
-        "timestamp": "1792628126",
-        "transaction": "16342,|13630,",
-        "type": "FREE_AGENT",
         "by_commish": "1",
-        "franchise": "0008"
+        "franchise": "0008",
+        "type": "FREE_AGENT",
+        "transaction": "16342,|13630,",
+        "timestamp": "1792628126"
       },
       {
         "by_commish": "1",
         "franchise": "0004",
-        "type": "FREE_AGENT",
         "transaction": "15799,|0518,",
+        "type": "FREE_AGENT",
         "timestamp": "1792628106"
       },
       {
         "by_commish": "1",
         "timestamp": "1792601557",
         "franchise2": "0011",
-        "type": "TRADE",
-        "franchise2_gave_up": "16181,16614,",
         "franchise": "0007",
-        "franchise1_gave_up": "16579,17498,",
-        "expires": "1793203200"
+        "franchise2_gave_up": "16181,16614,",
+        "type": "TRADE",
+        "expires": "1793203200",
+        "franchise1_gave_up": "16579,17498,"
       },
       {
-        "activated": "13066,",
-        "timestamp": "1792521389",
-        "franchise": "0001",
+        "type": "IR",
         "deactivated": "16169,",
+        "franchise": "0001",
+        "activated": "13066,",
+        "timestamp": "1792521389"
+      },
+      {
+        "timestamp": "1792509959",
+        "activated": "16169,",
+        "franchise": "0001",
+        "deactivated": "13066,",
         "type": "IR"
       },
       {
-        "franchise": "0001",
-        "deactivated": "13066,",
-        "type": "IR",
-        "activated": "16169,",
-        "timestamp": "1792509959"
-      },
-      {
-        "timestamp": "1792339200",
-        "franchise": "",
         "type": "LOCK_ALL_PLAYERS",
-        "transaction": ""
+        "transaction": "",
+        "franchise": "",
+        "timestamp": "1792339200"
       },
       {
+        "timestamp": "1792258863",
         "type": "FREE_AGENT",
         "transaction": "13303,|13163,",
         "by_commish": "1",
-        "franchise": "0012",
-        "timestamp": "1792258863"
+        "franchise": "0012"
       },
       {
-        "timestamp": "1792258844",
         "by_commish": "1",
         "franchise": "0006",
         "type": "FREE_AGENT",
-        "transaction": "16269,|15799,"
+        "transaction": "16269,|15799,",
+        "timestamp": "1792258844"
       },
       {
-        "timestamp": "1792034655",
-        "by_commish": "1",
         "franchise": "0009",
+        "by_commish": "1",
         "transaction": "12140,|13113,",
-        "type": "FREE_AGENT"
+        "type": "FREE_AGENT",
+        "timestamp": "1792034655"
       },
       {
-        "transaction": "17277,|16846,",
-        "type": "FREE_AGENT",
         "franchise": "0011",
         "by_commish": "1",
+        "type": "FREE_AGENT",
+        "transaction": "17277,|16846,",
         "timestamp": "1792034608"
       },
       {
         "timestamp": "1792034581",
-        "by_commish": "1",
         "franchise": "0002",
+        "by_commish": "1",
         "type": "FREE_AGENT",
         "transaction": "12678,|12801,"
       },
       {
-        "timestamp": "1792034552",
         "transaction": "17736,|15368,",
         "type": "FREE_AGENT",
+        "franchise": "0006",
         "by_commish": "1",
-        "franchise": "0006"
+        "timestamp": "1792034552"
       },
       {
         "timestamp": "1792034525",
-        "type": "FREE_AGENT",
-        "transaction": "0502,|16617,",
         "by_commish": "1",
-        "franchise": "0001"
+        "franchise": "0001",
+        "type": "FREE_AGENT",
+        "transaction": "0502,|16617,"
       },
       {
         "by_commish": "1",
         "franchise": "0004",
-        "transaction": "0518,|16601,",
         "type": "FREE_AGENT",
+        "transaction": "0518,|16601,",
         "timestamp": "1792034501"
       },
       {
-        "transaction": "16604,|17473,",
-        "type": "FREE_AGENT",
         "by_commish": "1",
         "franchise": "0011",
+        "transaction": "16604,|17473,",
+        "type": "FREE_AGENT",
         "timestamp": "1792034479"
       },
       {
-        "franchise": "0011",
         "by_commish": "1",
+        "franchise": "0011",
         "transaction": "0526,|15694,",
         "type": "FREE_AGENT",
         "timestamp": "1792034457"
       },
       {
+        "timestamp": "1791904674",
         "by_commish": "1",
         "franchise": "0002",
-        "transaction": "16596,|17543,",
         "type": "FREE_AGENT",
-        "timestamp": "1791904674"
+        "transaction": "16596,|17543,"
       },
       {
         "timestamp": "1791734400",
-        "franchise": "",
+        "transaction": "",
         "type": "LOCK_ALL_PLAYERS",
-        "transaction": ""
+        "franchise": ""
       },
       {
         "timestamp": "1791723829",
-        "transaction": "17503,|14842,",
         "type": "FREE_AGENT",
-        "franchise": "0008",
-        "by_commish": "1"
+        "transaction": "17503,|14842,",
+        "by_commish": "1",
+        "franchise": "0008"
       },
       {
-        "type": "FREE_AGENT",
         "transaction": "16601,|17099,",
+        "type": "FREE_AGENT",
         "by_commish": "1",
         "franchise": "0004",
         "timestamp": "1791431188"
       },
       {
-        "timestamp": "1791430438",
         "type": "FREE_AGENT",
         "transaction": "13113,|14127,",
         "by_commish": "1",
-        "franchise": "0009"
+        "franchise": "0009",
+        "timestamp": "1791430438"
       },
       {
         "timestamp": "1791430405",
-        "transaction": "12801,|17599,",
         "type": "FREE_AGENT",
+        "transaction": "12801,|17599,",
         "franchise": "0002",
         "by_commish": "1"
       },
       {
-        "type": "FREE_AGENT",
+        "timestamp": "1791430305",
         "transaction": "16432,|11222,",
-        "by_commish": "1",
+        "type": "FREE_AGENT",
         "franchise": "0006",
-        "timestamp": "1791430305"
+        "by_commish": "1"
       },
       {
-        "timestamp": "1791430044",
-        "franchise": "0001",
         "by_commish": "1",
+        "franchise": "0001",
         "type": "FREE_AGENT",
-        "transaction": "16617,|0501,"
+        "transaction": "16617,|0501,",
+        "timestamp": "1791430044"
       },
       {
         "franchise": "0008",
         "by_commish": "1",
-        "transaction": "13672,|15797,",
         "type": "FREE_AGENT",
+        "transaction": "13672,|15797,",
         "timestamp": "1791430016"
       },
       {
         "timestamp": "1791429953",
-        "transaction": "16583,|15293,",
         "type": "FREE_AGENT",
+        "transaction": "16583,|15293,",
         "by_commish": "1",
         "franchise": "0002"
       },
@@ -861,8 +863,8 @@
         "timestamp": "1791429926",
         "type": "FREE_AGENT",
         "transaction": "0505,|",
-        "franchise": "0006",
-        "by_commish": "1"
+        "by_commish": "1",
+        "franchise": "0006"
       },
       {
         "transaction": "0507,|0518,",
@@ -872,45 +874,45 @@
         "timestamp": "1791429894"
       },
       {
+        "timestamp": "1791129600",
         "type": "LOCK_ALL_PLAYERS",
         "transaction": "",
-        "franchise": "",
-        "timestamp": "1791129600"
+        "franchise": ""
       },
       {
-        "timestamp": "1790823763",
         "franchise": "0011",
         "by_commish": "1",
         "type": "FREE_AGENT",
-        "transaction": "11150,|16597,"
+        "transaction": "11150,|16597,",
+        "timestamp": "1790823763"
       },
       {
-        "franchise": "0002",
         "by_commish": "1",
+        "franchise": "0002",
         "transaction": "17543,|16604,",
         "type": "FREE_AGENT",
         "timestamp": "1790823735"
       },
       {
-        "by_commish": "1",
-        "franchise": "0006",
-        "type": "FREE_AGENT",
         "transaction": "17059,|16167,",
+        "type": "FREE_AGENT",
+        "franchise": "0006",
+        "by_commish": "1",
         "timestamp": "1790823672"
       },
       {
-        "by_commish": "1",
-        "franchise": "0001",
         "type": "FREE_AGENT",
         "transaction": "10700,|17485,",
+        "franchise": "0001",
+        "by_commish": "1",
         "timestamp": "1790823633"
       },
       {
         "timestamp": "1790693198",
         "activated": "",
+        "type": "IR",
         "deactivated": "13590,",
-        "franchise": "0006",
-        "type": "IR"
+        "franchise": "0006"
       },
       {
         "timestamp": "1790524800",
@@ -919,59 +921,59 @@
         "type": "LOCK_ALL_PLAYERS"
       },
       {
-        "transaction": "13772,|15889,",
-        "type": "FREE_AGENT",
+        "timestamp": "1790210856",
         "by_commish": "1",
         "franchise": "0011",
-        "timestamp": "1790210856"
+        "transaction": "13772,|15889,",
+        "type": "FREE_AGENT"
       },
       {
         "timestamp": "1790210823",
-        "franchise": "0009",
-        "by_commish": "1",
         "type": "FREE_AGENT",
-        "transaction": "16148,|16188,"
+        "transaction": "16148,|16188,",
+        "franchise": "0009",
+        "by_commish": "1"
       },
       {
-        "franchise": "0002",
-        "by_commish": "1",
         "transaction": "16626,|0522,",
         "type": "FREE_AGENT",
+        "franchise": "0002",
+        "by_commish": "1",
         "timestamp": "1790210790"
       },
       {
         "timestamp": "1790210719",
-        "transaction": "15368,|16843,",
-        "type": "FREE_AGENT",
         "by_commish": "1",
-        "franchise": "0006"
+        "franchise": "0006",
+        "type": "FREE_AGENT",
+        "transaction": "15368,|16843,"
       },
       {
         "timestamp": "1790210672",
         "franchise": "0004",
         "by_commish": "1",
-        "type": "FREE_AGENT",
-        "transaction": "17099,|17499,"
+        "transaction": "17099,|17499,",
+        "type": "FREE_AGENT"
       },
       {
-        "transaction": "17477,|15255,",
-        "type": "FREE_AGENT",
-        "franchise": "0003",
         "by_commish": "1",
+        "franchise": "0003",
+        "type": "FREE_AGENT",
+        "transaction": "17477,|15255,",
         "timestamp": "1790210626"
       },
       {
-        "franchise": "0009",
+        "timestamp": "1790210591",
         "by_commish": "1",
-        "type": "FREE_AGENT",
+        "franchise": "0009",
         "transaction": "14717,|15979,",
-        "timestamp": "1790210591"
+        "type": "FREE_AGENT"
       },
       {
-        "transaction": "15293,|13418,",
         "type": "FREE_AGENT",
-        "by_commish": "1",
+        "transaction": "15293,|13418,",
         "franchise": "0002",
+        "by_commish": "1",
         "timestamp": "1790210532"
       },
       {
@@ -981,124 +983,122 @@
         "type": "FREE_AGENT"
       },
       {
-        "timestamp": "1789920000",
+        "franchise": "",
         "type": "LOCK_ALL_PLAYERS",
         "transaction": "",
-        "franchise": ""
+        "timestamp": "1789920000"
       },
       {
-        "type": "FREE_AGENT",
-        "transaction": "0506,|17514,",
         "by_commish": "1",
         "franchise": "0002",
+        "transaction": "0506,|17514,",
+        "type": "FREE_AGENT",
         "timestamp": "1789846123"
       },
       {
         "type": "IR",
         "deactivated": "15972,",
         "franchise": "0002",
-        "timestamp": "1789657529",
-        "activated": "17514,"
-      },
-      {
-        "timestamp": "1789649159",
-        "type": "FREE_AGENT",
-        "transaction": "0525,|16036,",
-        "franchise": "0011",
-        "by_commish": "1"
+        "activated": "17514,",
+        "timestamp": "1789657529"
       },
       {
         "by_commish": "1",
-        "franchise": "0010",
+        "franchise": "0011",
         "type": "FREE_AGENT",
+        "transaction": "0525,|16036,",
+        "timestamp": "1789649159"
+      },
+      {
         "transaction": "16809,|16444,",
+        "type": "FREE_AGENT",
+        "franchise": "0010",
+        "by_commish": "1",
         "timestamp": "1789649133"
       },
       {
+        "timestamp": "1789649108",
         "type": "FREE_AGENT",
         "transaction": "17599,|",
-        "franchise": "0002",
         "by_commish": "1",
-        "timestamp": "1789649108"
+        "franchise": "0002"
       },
       {
-        "timestamp": "1789649083",
+        "type": "FREE_AGENT",
+        "transaction": "13066,|",
         "franchise": "0001",
         "by_commish": "1",
-        "transaction": "13066,|",
-        "type": "FREE_AGENT"
+        "timestamp": "1789649083"
       },
       {
-        "timestamp": "1789649047",
+        "type": "FREE_AGENT",
+        "transaction": "16788,|16269,",
         "by_commish": "1",
         "franchise": "0009",
-        "type": "FREE_AGENT",
-        "transaction": "16788,|16269,"
+        "timestamp": "1789649047"
       },
       {
-        "by_commish": "1",
-        "franchise": "0004",
+        "timestamp": "1789649023",
         "type": "FREE_AGENT",
         "transaction": "16212,|17518,",
-        "timestamp": "1789649023"
+        "by_commish": "1",
+        "franchise": "0004"
       },
       {
-        "transaction": "16195,|0527,",
-        "type": "FREE_AGENT",
+        "timestamp": "1789648999",
+        "by_commish": "1",
         "franchise": "0008",
-        "by_commish": "1",
-        "timestamp": "1789648999"
-      },
-      {
-        "timestamp": "1789648973",
-        "by_commish": "1",
-        "franchise": "0002",
-        "transaction": "13418,|12678,",
+        "transaction": "16195,|0527,",
         "type": "FREE_AGENT"
       },
       {
-        "franchise": "0009",
-        "by_commish": "1",
-        "transaction": "0530,|0507,",
         "type": "FREE_AGENT",
-        "timestamp": "1789648946"
+        "transaction": "13418,|12678,",
+        "franchise": "0002",
+        "by_commish": "1",
+        "timestamp": "1789648973"
       },
       {
-        "franchise": "0001",
+        "timestamp": "1789648946",
+        "franchise": "0009",
         "by_commish": "1",
+        "type": "FREE_AGENT",
+        "transaction": "0530,|0507,"
+      },
+      {
         "transaction": "17485,|15716,",
         "type": "FREE_AGENT",
+        "franchise": "0001",
+        "by_commish": "1",
         "timestamp": "1789648919"
       },
       {
+        "activated": "",
+        "timestamp": "1789443489",
         "franchise": "0002",
         "deactivated": "17514,",
-        "type": "IR",
-        "timestamp": "1789443489",
-        "activated": ""
-      },
-      {
-        "franchise": "",
-        "transaction": "",
-        "type": "LOCK_ALL_PLAYERS",
-        "timestamp": "1789315200"
-      },
-      {
-        "by_commish": "1",
-        "activated": "",
-        "timestamp": "1789052056",
-        "deactivated": "16169,",
-        "franchise": "0001",
         "type": "IR"
       },
       {
-        "timestamp": "1788998163",
-        "franchise": "",
         "type": "LOCK_ALL_PLAYERS",
-        "transaction": ""
+        "transaction": "",
+        "franchise": "",
+        "timestamp": "1789315200"
+      },
+      {
+        "activated": "",
+        "timestamp": "1789052056",
+        "by_commish": "1",
+        "franchise": "0001",
+        "deactivated": "16169,",
+        "type": "IR"
+      },
+      {
+        "type": "LOCK_ALL_PLAYERS",
+        "transaction": "",
+        "franchise": "",
+        "timestamp": "1788998163"
       }
     ]
-  },
-  "encoding": "utf-8",
-  "version": "1.0"
+  }
 }
