@@ -1,6 +1,6 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-13T17:39:33.770Z",
+ "fetchedAt": "2026-12-13T20:35:17.398Z",
  "week": 14,
  "players": [
   {
@@ -28,28 +28,28 @@
    "bodyPart": "Pectoral"
   },
   {
-   "sleeperId": "2216",
-   "name": "Mike Evans",
-   "pos": "wr",
-   "team": "SF",
-   "status": "Questionable",
-   "bodyPart": "Achilles"
-  },
-  {
-   "sleeperId": "11604",
-   "name": "Brock Bowers",
+   "sleeperId": "6451",
+   "name": "Stephen Carlson",
    "pos": "te",
-   "team": "LV",
-   "status": "Questionable",
-   "bodyPart": "Ankle"
+   "team": "CHI",
+   "status": "Doubtful",
+   "bodyPart": "Knee"
   },
   {
-   "sleeperId": "11655",
-   "name": "Tyrone Tracy Jr.",
-   "pos": "rb",
-   "team": "NYG",
-   "status": "Questionable",
-   "bodyPart": "Hamstring"
+   "sleeperId": "11506",
+   "name": "Jalen Cropper",
+   "pos": "wr",
+   "team": "NO",
+   "status": "Out",
+   "bodyPart": "Concussion"
+  },
+  {
+   "sleeperId": "13346",
+   "name": "Denzel Boston",
+   "pos": "wr",
+   "team": "CLE",
+   "status": "Out",
+   "bodyPart": "Concussion"
   },
   {
    "sleeperId": "5850",
@@ -60,20 +60,28 @@
    "bodyPart": "Finger"
   },
   {
-   "sleeperId": "5872",
-   "name": "Deebo Samuel Sr.",
-   "pos": "wr",
-   "team": "SF",
+   "sleeperId": "11729",
+   "name": "Sione Vaki",
+   "pos": "rb",
+   "team": "DET",
    "status": "Questionable",
-   "bodyPart": "Shoulder"
+   "bodyPart": "Undisclosed"
   },
   {
-   "sleeperId": "12509",
-   "name": "Tre' Harris",
-   "pos": "wr",
-   "team": "LAC",
+   "sleeperId": "13307",
+   "name": "Marlin Klein",
+   "pos": "te",
+   "team": "HOU",
    "status": "Questionable",
-   "bodyPart": "Back"
+   "bodyPart": "Concussion"
+  },
+  {
+   "sleeperId": "7587",
+   "name": "Dyami Brown",
+   "pos": "wr",
+   "team": "WAS",
+   "status": "Out",
+   "bodyPart": "Knee"
   },
   {
    "sleeperId": "7021",
@@ -108,6 +116,14 @@
    "bodyPart": "Ankle"
   },
   {
+   "sleeperId": "11616",
+   "name": "Jacob Cowing",
+   "pos": "wr",
+   "team": "SF",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "4992",
    "name": "Dante Pettis",
    "pos": "wr",
@@ -122,6 +138,14 @@
    "team": "HOU",
    "status": "Out",
    "bodyPart": "Hip"
+  },
+  {
+   "sleeperId": "11439",
+   "name": "Jaleel McLaughlin",
+   "pos": "rb",
+   "team": "LAC",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "13302",
@@ -308,6 +332,14 @@
    "bodyPart": "Hamstring"
   },
   {
+   "sleeperId": "2197",
+   "name": "Brandin Cooks",
+   "pos": "wr",
+   "team": "SF",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "12529",
    "name": "TreVeyon Henderson",
    "pos": "rb",
@@ -362,6 +394,14 @@
    "team": null,
    "status": "Questionable",
    "bodyPart": "Undisclosed"
+  },
+  {
+   "sleeperId": "6111",
+   "name": "Jake Browning",
+   "pos": "qb",
+   "team": "LAC",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "11273",
@@ -604,6 +644,14 @@
    "bodyPart": null
   },
   {
+   "sleeperId": "12509",
+   "name": "Tre' Harris",
+   "pos": "wr",
+   "team": "LAC",
+   "status": "Out",
+   "bodyPart": "Back"
+  },
+  {
    "sleeperId": "13272",
    "name": "Carson Beck",
    "pos": "qb",
@@ -666,6 +714,14 @@
    "team": "DEN",
    "status": "IR",
    "bodyPart": "Lower Body"
+  },
+  {
+   "sleeperId": "11597",
+   "name": "Theo Johnson",
+   "pos": "te",
+   "team": "NYG",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "6040",
@@ -1116,6 +1172,14 @@
    "bodyPart": "Knee"
   },
   {
+   "sleeperId": "12477",
+   "name": "Kurtis Rourke",
+   "pos": "qb",
+   "team": "SF",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "11595",
    "name": "Jared Wiley",
    "pos": "te",
@@ -1148,12 +1212,28 @@
    "bodyPart": "Undisclosed"
   },
   {
+   "sleeperId": "13275",
+   "name": "Ty Simpson",
+   "pos": "qb",
+   "team": "LAR",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "8423",
    "name": "Brittain Brown",
    "pos": "rb",
    "team": "CHI",
    "status": "IR",
    "bodyPart": "Undisclosed"
+  },
+  {
+   "sleeperId": "12541",
+   "name": "Dont'e Thornton Jr.",
+   "pos": "wr",
+   "team": "LV",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "13420",
@@ -1668,6 +1748,14 @@
    "bodyPart": "Foot"
   },
   {
+   "sleeperId": "13122",
+   "name": "Carter Runyon",
+   "pos": "te",
+   "team": "LV",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "8168",
    "name": "Skyy Moore",
    "pos": "wr",
@@ -1858,6 +1946,30 @@
    "team": "CLE",
    "status": "IR",
    "bodyPart": "Knee - ACL"
+  },
+  {
+   "sleeperId": "4464",
+   "name": "Nick Mullens",
+   "pos": "qb",
+   "team": "SEA",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
+   "sleeperId": "13011",
+   "name": "Brennan Presley",
+   "pos": "wr",
+   "team": "LAR",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
+   "sleeperId": "13329",
+   "name": "Malik Benson",
+   "pos": "wr",
+   "team": "LV",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "2505",
