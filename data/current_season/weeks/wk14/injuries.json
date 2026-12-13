@@ -1,6 +1,6 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-12T14:42:16.044Z",
+ "fetchedAt": "2026-12-13T11:35:44.892Z",
  "week": 14,
  "players": [
   {
@@ -44,19 +44,11 @@
    "bodyPart": "Illness"
   },
   {
-   "sleeperId": "8161",
-   "name": "Malik Willis",
-   "pos": "qb",
-   "team": "MIA",
-   "status": "IR",
-   "bodyPart": "Groin"
-  },
-  {
    "sleeperId": "8205",
    "name": "Isiah Pacheco",
    "pos": "rb",
    "team": "DET",
-   "status": "IR",
+   "status": "Questionable",
    "bodyPart": "Back"
   },
   {
@@ -65,14 +57,6 @@
    "pos": "rb",
    "team": "DET",
    "status": "Questionable",
-   "bodyPart": "Ankle"
-  },
-  {
-   "sleeperId": "12495",
-   "name": "Ollie Gordon II",
-   "pos": "rb",
-   "team": "MIA",
-   "status": "Doubtful",
    "bodyPart": "Ankle"
   },
   {
@@ -104,7 +88,7 @@
    "name": "Tyrone Tracy Jr.",
    "pos": "rb",
    "team": "NYG",
-   "status": "IR",
+   "status": "Questionable",
    "bodyPart": "Hamstring"
   },
   {
@@ -140,22 +124,6 @@
    "bodyPart": "Hip"
   },
   {
-   "sleeperId": "12860",
-   "name": "Theo Wease Jr.",
-   "pos": "wr",
-   "team": "LAC",
-   "status": "Questionable",
-   "bodyPart": "Groin"
-  },
-  {
-   "sleeperId": "13424",
-   "name": "Seth McGowan",
-   "pos": "rb",
-   "team": "IND",
-   "status": "Questionable",
-   "bodyPart": "Hamstring"
-  },
-  {
    "sleeperId": "7553",
    "name": "Kyle Pitts Sr.",
    "pos": "te",
@@ -172,6 +140,14 @@
    "bodyPart": "Back"
   },
   {
+   "sleeperId": "2750",
+   "name": "DeAndre Carter",
+   "pos": "wr",
+   "team": "DET",
+   "status": "Questionable",
+   "bodyPart": "Abdomen"
+  },
+  {
    "sleeperId": "4037",
    "name": "Chris Godwin Jr.",
    "pos": "wr",
@@ -184,7 +160,7 @@
    "name": "Tank Bigsby",
    "pos": "rb",
    "team": "PHI",
-   "status": "IR",
+   "status": "Questionable",
    "bodyPart": "Abdomen"
   },
   {
@@ -194,22 +170,6 @@
    "team": "HOU",
    "status": "Questionable",
    "bodyPart": "Shoulder"
-  },
-  {
-   "sleeperId": "5947",
-   "name": "Jakobi Meyers",
-   "pos": "wr",
-   "team": "JAX",
-   "status": "Questionable",
-   "bodyPart": "Ankle"
-  },
-  {
-   "sleeperId": "4602",
-   "name": "Robert Tonyan",
-   "pos": "te",
-   "team": "PIT",
-   "status": "Questionable",
-   "bodyPart": "Illness"
   },
   {
    "sleeperId": "7021",
@@ -232,16 +192,8 @@
    "name": "Parker Washington",
    "pos": "wr",
    "team": "JAX",
-   "status": "Questionable",
-   "bodyPart": "Shoulder"
-  },
-  {
-   "sleeperId": "7536",
-   "name": "Quintin Morris",
-   "pos": "te",
-   "team": "JAX",
-   "status": "Questionable",
-   "bodyPart": "Ankle"
+   "status": "Out",
+   "bodyPart": "Shoulder - AC Joint"
   },
   {
    "sleeperId": "6786",
@@ -712,7 +664,7 @@
    "name": "Luke McCaffrey",
    "pos": "wr",
    "team": "WAS",
-   "status": "Out",
+   "status": "IR",
    "bodyPart": "Neck"
   },
   {
@@ -778,6 +730,14 @@
    "team": "CHI",
    "status": "IR",
    "bodyPart": "Knee"
+  },
+  {
+   "sleeperId": "13424",
+   "name": "Seth McGowan",
+   "pos": "rb",
+   "team": "IND",
+   "status": "Out",
+   "bodyPart": "Hamstring"
   },
   {
    "sleeperId": "12656",
@@ -954,6 +914,14 @@
    "team": null,
    "status": "NA",
    "bodyPart": "Undisclosed"
+  },
+  {
+   "sleeperId": "12495",
+   "name": "Ollie Gordon II",
+   "pos": "rb",
+   "team": "MIA",
+   "status": "Doubtful",
+   "bodyPart": "Ankle"
   },
   {
    "sleeperId": "13354",
@@ -1452,12 +1420,28 @@
    "bodyPart": "Knee - ACL"
   },
   {
+   "sleeperId": "12860",
+   "name": "Theo Wease Jr.",
+   "pos": "wr",
+   "team": "LAC",
+   "status": "Questionable",
+   "bodyPart": "Groin"
+  },
+  {
    "sleeperId": "10212",
    "name": "Josh Whyle",
    "pos": "te",
    "team": "GB",
    "status": "IR",
    "bodyPart": "Concussion"
+  },
+  {
+   "sleeperId": "8161",
+   "name": "Malik Willis",
+   "pos": "qb",
+   "team": "MIA",
+   "status": "IR",
+   "bodyPart": "Groin"
   },
   {
    "sleeperId": "8230",
