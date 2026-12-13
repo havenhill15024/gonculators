@@ -1130,78 +1130,140 @@ const irPlan = (() => {
   return { slots: irLimit, open, occupants, suggestion };
 })();
 
-// A short, plain pickup list for the phone page.
+// Pickup lists for the phone page, one per spending setting.
 //
-// The full board ranks every free agent; a reader who is not going to study it
-// needs at most three moves, each with whom to drop. Rules, in order:
-//   1. The board must say the claim is worth spending on.
-//   2. He must beat the player he would replace by more than the close band
-//      (2 points). This is the fix for the bye-coverage flaw found in
-//      Chris's own board on 2026-11-24, where any free agent at a position
-//      losing bye points was flagged even if he would not outplay the man
-//      already filling in.
-//   3. One pickup per player replaced. The board lists every running back who
-//      beats the same fill-in; recommending five of them to make one swap is
-//      five $5 fees for one roster spot.
-// No drop is suggested. Chris's call, 2026-12-06: the board ranks drops by
-// this week's lineup value alone, so it named the backup quarterback, who is
-// the team's injury insurance and a starter a rival would claim immediately
-// before the playoffs. Who to cut is a roster-construction judgment the
-// numbers here cannot see, so the page leaves it to the owner.
-const pickupsThisWeek = (() => {
-  if (!waivers?.board) return [];
-  const band = waivers.closeBand ?? 2;
-  const replaced = new Set();
+// Haven Hill charges $5 a pickup. How much that should hold the owner back is
+// a matter of taste, not arithmetic, so the page carries a 1-to-5 dial and the
+// owner sets it himself (Chris's call, 2026-12-13: neither he nor Will minds
+// the fee much). Each setting is a pair of point bars plus a cap on how many
+// pickups to show:
+//   startBar  how much a free agent must out-project the starter he would
+//             replace this week
+//   depthBar  how much he must out-project the weakest player already
+//             rostered at his position, for a bench upgrade that does not
+//             start this week
+// Setting 3 reproduces the board's own bars (the 2-point noise band, and
+// twice that for depth). Below 3 the bars drop under the noise band, which
+// means acting on near coin flips; that is the owner's choice to make.
+//
+// All five lists are worked out here so the page only picks one: it computes
+// nothing (the rule for this tool: if a figure needs calculating, the builder
+// calculates it).
+//
+// Rules within every list:
+//   - A ruled-out free agent is never listed.
+//   - One pickup per lineup spot replaced, and one bench pickup per position.
+//     The board lists every running back who beats the same fill-in;
+//     recommending five of them for one swap is five fees for one spot.
+//   - No drop is suggested (Chris, 2026-12-06): the numbers cannot see injury
+//     insurance or the cost of handing a rival a starter before the playoffs.
+//     The first pickup can use the IR slot instead, see the stash below.
+const SPEND_LEVELS = [
+  { level: 1, label: 'Spend freely', startBar: 0.5, depthBar: 1.5, max: 5 },
+  { level: 2, label: 'Loose',        startBar: 1,   depthBar: 2.5, max: 4 },
+  { level: 3, label: 'Balanced',     startBar: 2,   depthBar: 4,   max: 3 },
+  { level: 4, label: 'Careful',      startBar: 3,   depthBar: 6,   max: 2 },
+  { level: 5, label: 'Conservative', startBar: 4,   depthBar: 8,   max: 1 },
+];
+const SPEND_DEFAULT = config.in_season?.waivers?.spend_level_default ?? 2;
+
+// The weakest player rostered at each position, by this week's projection.
+// That is the man a bench pickup would move ahead of.
+const weakestAt = (() => {
+  const m = new Map();
+  for (const p of [...(lineupThisWeek?.starters ?? []).filter(s => s.playerId), ...(lineupThisWeek?.bench ?? [])]) {
+    const cur = m.get(p.position);
+    if (!cur || p.projected < cur.projected) m.set(p.position, { name: p.name, projected: p.projected });
+  }
+  return m;
+})();
+
+const pickupsAt = ({ startBar, depthBar, max }) => {
+  if (!waivers?.board) return { pickups: [], stash: null };
+  const qualifies = c => {
+    if (injuryOf(c.playerId)?.out) return null;
+    // Only a truly empty starting slot skips the bar: there the comparison is
+    // against zero. Covering a bye is NOT that case when someone is already
+    // filling in; the pickup must beat the fill-in like any other upgrade.
+    // (The Nov. 24 bye-coverage flaw, which the board's 'gap' route would
+    // otherwise reintroduce here.)
+    if (c.fillsEmptySlot) return 'gap';
+    if (c.margin > startBar && c.displaces) return 'start';
+    const floor = weakestAt.get(c.position);
+    if (floor && c.projected - floor.projected > depthBar) return 'bench';
+    return null;
+  };
+  const keyOf = (c, how) => how === 'bench' ? `bench:${c.position}` : (c.displaces?.name ?? c.wouldBeat?.name ?? `slot:${c.position}`);
+  const scored = waivers.board
+    .map(c => ({ c, how: qualifies(c) }))
+    .filter(x => x.how)
+    .sort((a, b) =>
+      (a.how === 'gap' ? 0 : 1) - (b.how === 'gap' ? 0 : 1)
+      || (a.how === 'bench' ? 1 : 0) - (b.how === 'bench' ? 1 : 0)
+      || b.c.margin - a.c.margin
+      || b.c.projected - a.c.projected);
+  const used = new Set();
   const out = [];
-  for (const c of waivers.board) {
-    if (out.length >= 3) break;
-    if (c.claim?.verdict !== 'spend') continue;
-    if (!(c.margin > band)) continue;
-    if (injuryOf(c.playerId)?.out) continue;
-    const key = c.displaces?.name ?? c.wouldBeat?.name ?? `slot:${c.position}`;
-    if (replaced.has(key)) continue;
-    replaced.add(key);
-    const alternatives = waivers.board
-      .filter(o => o !== c && o.claim?.verdict === 'spend' && o.margin > band && !injuryOf(o.playerId)?.out && (o.displaces?.name ?? o.wouldBeat?.name) === key)
-      .slice(0, 2).map(o => ({ name: o.name, team: o.team, projected: Number(o.projected.toFixed(2)) }));
-    // The first pickup can use an open IR slot instead of a cut, when the plan
-    // above is putting someone there (or the slot is simply open).
+  let stash = null;
+  for (const { c, how } of scored) {
+    if (out.length >= max) break;
+    const key = keyOf(c, how);
+    if (used.has(key)) continue;
+    used.add(key);
+    const alternatives = scored
+      .filter(o => o.c !== c && keyOf(o.c, o.how) === key)
+      .slice(0, 2).map(o => ({ name: o.c.name, team: o.c.team, projected: Number(o.c.projected.toFixed(2)) }));
+
+    // The first pickup can use an open IR slot instead of a cut.
     const viaIr = out.length === 0 && ['place', 'open'].includes(irPlan?.suggestion?.action);
-    // Strategic stash. With the slot open and nobody hurt, park a healthy
-    // player who will not start this week rather than cut anyone. First
-    // choice is the starter this pickup bumps: he would sit anyway, and he
-    // may be worth keeping (a handcuff, a player coming off a slump). Failing
-    // that, the lowest-projected bench player. QB2 is not excluded: parking
-    // him keeps him, which is the point.
-    if (viaIr && irPlan.suggestion.action === 'open') {
+    // Strategic stash (Chris, 2026-12-12): with the slot open and nobody
+    // hurt, park a healthy player who will not start this week instead of
+    // cutting anyone. First choice is the starter this pickup bumps, who
+    // would sit anyway; failing that, the lowest-projected bench player.
+    let room = null;
+    if (viaIr && irPlan.suggestion.action === 'place') {
+      room = { action: 'place', player: irPlan.suggestion.place, healthy: false };
+    } else if (viaIr) {
       const bench = lineupThisWeek?.bench ?? [];
-      const bumped = c.displaces?.name ? (lineupThisWeek?.starters ?? []).find(st => st.name === c.displaces.name) : null;
+      const bumped = how === 'start' && c.displaces?.name
+        ? (lineupThisWeek?.starters ?? []).find(st => st.name === c.displaces.name) : null;
       const pick = bumped?.playerId ? bumped : [...bench].sort((a, b) => a.projected - b.projected)[0];
       if (pick) {
-        irPlan.suggestion = {
+        stash = {
           action: 'stash',
           place: { playerId: pick.playerId, name: pick.name, position: pick.position, team: pick.team, projected: pick.projected, injury: pick.injury ?? null },
           bumpedFromLineup: Boolean(bumped?.playerId),
           forPickup: c.name,
         };
+        room = { action: 'stash', player: stash.place, healthy: true };
+      } else {
+        room = { action: 'open', player: null, healthy: true };
       }
     }
+    const floor = weakestAt.get(c.position);
     out.push({
-      roomVia: viaIr ? { action: irPlan.suggestion.action, player: irPlan.suggestion.place ?? null, healthy: irPlan.suggestion.action === 'stash' } : null,
+      how,
+      roomVia: room,
       add: { playerId: c.playerId, name: c.name, position: c.position, team: c.team, projected: Number(c.projected.toFixed(2)), injury: injuryOf(c.playerId) },
-      replaces: c.displaces ? { name: c.displaces.name, projected: Number(c.displaces.projected.toFixed(2)) } : null,
-      gain: Number(c.margin.toFixed(2)),
+      replaces: how === 'bench'
+        ? (floor ? { name: floor.name, projected: Number(floor.projected.toFixed(2)) } : null)
+        : (c.displaces ? { name: c.displaces.name, projected: Number(c.displaces.projected.toFixed(2)) } : null),
+      gain: Number((how === 'bench' && floor ? c.projected - floor.projected : c.margin).toFixed(2)),
       coversBye: (c.coversBye ?? []).map(b => b.week),
       alternatives,
     });
   }
-  return out;
-})();
+  return { pickups: out, stash };
+};
+
+const spendLevels = SPEND_LEVELS.map(l => ({ ...l, ...pickupsAt(l) }));
+const pickupsThisWeek = spendLevels.find(l => l.level === SPEND_DEFAULT)?.pickups ?? [];
 
 const thisWeek = {
   week: nextWeek,
   lineup: lineupThisWeek,
   pickups: pickupsThisWeek,
+  spend: { defaultLevel: SPEND_DEFAULT, levels: spendLevels },
   ir: irPlan,
   divisionMoves,
   rosterLimit,

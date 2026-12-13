@@ -525,7 +525,8 @@
         "24 hours before the first game of the week",
         "Saturday 1:00 pm"
       ],
-      "notes": "COMPLETELY DIFFERENT CONSTRAINT FROM DUTCH, and the recommendation logic must reflect it. Dutch rations claims (7 for the season, 1 per week, free), so the question there is whether a target is worth one of a scarce few. Haven Hill has no claim limit but charges $5 a pickup and fixes the roster at exactly 16, so every add forces a drop. The question here is whether the add beats the worst player you would drop by more than the fee is worth, and whether the reverse-standings waiver order will even let you land him. Rules source: 'Haven Hill Fantasy Football League Rules 2025.docx'. Chris is the commissioner and receives the waiver emails."
+      "notes": "COMPLETELY DIFFERENT CONSTRAINT FROM DUTCH, and the recommendation logic must reflect it. Dutch rations claims (7 for the season, 1 per week, free), so the question there is whether a target is worth one of a scarce few. Haven Hill has no claim limit but charges $5 a pickup and fixes the roster at exactly 16, so every add forces a drop. The question here is whether the add beats the worst player you would drop by more than the fee is worth, and whether the reverse-standings waiver order will even let you land him. Rules source: 'Haven Hill Fantasy Football League Rules 2025.docx'. Chris is the commissioner and receives the waiver emails.",
+      "spend_level_default": 2
     },
     "roster": {
       "ir_slots": 1,

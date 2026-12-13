@@ -70,6 +70,13 @@
   .last .big { font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; }
   .last .lbl { font-size: 12px; color: var(--muted); }
   footer { text-align: center; font-size: 12px; color: var(--muted); padding: 4px 18px 10px; }
+  .dial { padding: 2px 16px 14px; }
+  .dial .q { font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+  .dial .seg { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .dial button { font: inherit; font-weight: 700; font-size: 16px; padding: 9px 0; border-radius: 10px; border: 1px solid var(--line); background: #f7f5ef; color: var(--ink); cursor: pointer; }
+  .dial button.on { background: var(--field); border-color: var(--field); color: #fff; }
+  .dial .ends { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-top: 6px; }
+  .dial .now { font-size: 13px; color: var(--ink); margin-top: 8px; }
   .err { margin: 20px; padding: 16px; background: #fff3f0; border-radius: var(--radius); color: #7a2a1f; }
 </style>
 </head>
@@ -116,7 +123,20 @@ function gameLine(r) {
   return parts.join(' ');
 }
 
+// The spending dial. Each phone remembers its own setting, so Will and his
+// grandfather can set it differently. Browser storage can be missing or
+// refuse a write (private browsing, some home-screen modes), so every access
+// is guarded and the page falls back to the builder's default.
+const SPEND_KEY = 'gonculators.spendLevel';
+function readLevel(fallback) {
+  try { const v = Number(localStorage.getItem(SPEND_KEY)); if (v >= 1 && v <= 5) return v; } catch {}
+  return fallback;
+}
+function saveLevel(v) { try { localStorage.setItem(SPEND_KEY, String(v)); } catch {} }
+let DATA = null;
+
 function render(d) {
+  DATA = d;
   const tw = d.thisWeek;
   const rec = d.season?.record;
   const last = d.weeks?.filter(w => w.scored).at(-1);
@@ -182,7 +202,10 @@ function render(d) {
       </div>`;
     }
     if (!IR.occupants.length) html += `<div class="row"><div class="slot" style="background:#f2f0ea;color:#555">IR</div><div class="who"><div class="name muted">Empty</div></div><div></div></div>`;
-    const sg = IR.suggestion;
+    // The stash is worked out per spending setting, because whether there is
+    // a pickup worth parking someone for depends on the dial.
+    const lvl = tw.spend?.levels?.find(l => l.level === readLevel(tw.spend.defaultLevel));
+    const sg = IR.suggestion?.action === 'open' && lvl?.stash ? lvl.stash : IR.suggestion;
     let tip = '';
     if (sg?.action === 'place') tip = `Move <b>${esc(sg.place.name)}</b> to IR. He is ${esc((sg.place.injury?.status ?? 'out').toLowerCase())}, and it frees a roster spot without cutting anyone.`;
     else if (sg?.action === 'stash') tip = `Nobody is hurt, but the slot can hold anyone. Park <b>${esc(sg.place.name)}</b> there${sg.bumpedFromLineup ? `: ${esc(sg.forPickup)} takes his spot in the lineup, so he would sit anyway, and you keep him` : ', since he is not starting this week'}. Then add ${esc(sg.forPickup)} without dropping anyone. If someone gets hurt later, swap them.`;
@@ -195,25 +218,36 @@ function render(d) {
 
   // ---- Waivers ---------------------------------------------------------
   html += `<section><h2>Waiver wire <span class="right">$5 per pickup</span></h2>`;
-  if (L && (tw.pickups ?? []).length) {
-    const viaIr = tw.pickups[0]?.roomVia;
-    const note = viaIr
-      ? (tw.pickups.length > 1 ? 'Use the IR slot to make room for the first pickup. Any after that mean dropping someone, and who goes is your call.' : 'Use the IR slot to make room, so no one has to be dropped.')
-      : 'Each pickup means dropping someone. Who goes is your call.';
-    html += `<div class="empty" style="padding-bottom:4px">${note}</div>`;
+  const levels = tw.spend?.levels ?? [];
+  const level = readLevel(tw.spend?.defaultLevel ?? 3);
+  const chosen = levels.find(l => l.level === level);
+  if (levels.length) {
+    html += `<div class="dial">
+      <div class="q">How freely should we spend $5 on a pickup?</div>
+      <div class="seg">${levels.map(l => `<button type="button" data-level="${l.level}" class="${l.level === level ? 'on' : ''}" aria-pressed="${l.level === level}">${l.level}</button>`).join('')}</div>
+      <div class="ends"><span>Spend freely</span><span>Conservative</span></div>
+      ${chosen ? `<div class="now"><b>${esc(chosen.label)}:</b> a pickup has to beat the starter he replaces by ${pts(chosen.startBar)} pts, or your weakest player at his position by ${pts(chosen.depthBar)}. Up to ${chosen.max} shown.</div>` : ''}
+    </div>`;
   }
-  const picks = tw.pickups ?? [];
+  const picks = chosen?.pickups ?? tw.pickups ?? [];
+  if (L && picks.length) {
+    const viaIr = picks[0]?.roomVia;
+    const note = viaIr
+      ? (picks.length > 1 ? 'Use the IR slot to make room for the first pickup. Any after that mean dropping someone, and who goes is your call.' : 'Use the IR slot to make room, so no one has to be dropped.')
+      : 'Each pickup means dropping someone. Who goes is your call.';
+    html += `<div class="empty" style="padding-bottom:4px;border-top:1px solid var(--line);padding-top:12px">${note}</div>`;
+  }
   if (!L) {
     html += `<div class="empty">Waiver advice appears once this week's projections are in.</div>`;
   } else if (!picks.length) {
-    html += `<div class="empty">Nobody out there is worth $5 this week. Keep the roster as it is.</div>`;
+    html += `<div class="empty" style="border-top:1px solid var(--line);padding-top:12px">Nobody out there clears this setting${level > 1 ? '. Try a lower number to see closer calls' : ' this week. Keep the roster as it is'}.</div>`;
   } else {
     for (const p of picks) {
       const bye = p.coversBye?.length ? ` and covers the week ${p.coversBye.join(', ')} bye` : '';
       html += `<div class="pick">
         <div class="line"><span class="verb add">ADD</span><span><b>${esc(p.add.name)}</b>${injTag(p.add.injury)} <span class="muted">${esc(p.add.position)}, ${esc(p.add.team)}</span></span></div>
         ${p.roomVia ? `<div class="line" style="margin-top:4px"><span class="verb" style="color:#9a3b2f">ROOM</span><span>${p.roomVia.player ? `${p.roomVia.healthy ? 'Park' : 'Move'} ${esc(p.roomVia.player.name)} on IR` : 'Park any player in the open IR slot'}</span></div>` : ''}
-        <div class="why">Projects ${pts(p.add.projected)}, about ${pts(p.gain)} more than ${esc(p.replaces?.name ?? 'your current starter')}${bye}.${
+        <div class="why">Projects ${pts(p.add.projected)}, about ${pts(p.gain)} more than ${esc(p.replaces?.name ?? 'your current starter')}${p.how === 'bench' ? `, your weakest ${esc(p.add.position)}` : ''}${bye}.${
           p.alternatives?.length ? ` If he's gone: ${p.alternatives.map(a => esc(a.name)).join(' or ').replace(/\.$/, '')}.` : ''}</div>
       </div>`;
     }
@@ -235,6 +269,15 @@ function render(d) {
   $('#app').innerHTML = html;
   $('#foot').innerHTML = `Updated ${esc(ago(d.generated))}. Projections and injury tags from Sleeper, scored with Haven Hill's rules.<br>Q questionable · D doubtful · Out, IR will not play.`;
 }
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('.dial button');
+  if (!b || !DATA) return;
+  saveLevel(Number(b.dataset.level));
+  const y = window.scrollY;
+  render(DATA);
+  window.scrollTo(0, y);
+});
 
 fetch('season.json', { cache: 'no-store' })
   .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
