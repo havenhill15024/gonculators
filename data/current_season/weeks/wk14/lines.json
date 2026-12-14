@@ -1047,8 +1047,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $129",
-              "numberAvailable": 1122,
+              "summary": "Tickets as low as $125",
+              "numberAvailable": 977,
               "links": [
                 {
                   "href": "https://www.vividseats.com/jacksonville-jaguars-tickets-jacksonville-everbank-stadium-3-5-2026/production/6490156?wsUser=717"
@@ -1084,7 +1084,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -1100,7 +1100,7 @@
                     ]
                   }
                 ],
-                "displayName": "Draft Kings"
+                "displayName": "DraftKings"
               },
               "details": "JAX -5.5",
               "overUnder": 37.5,
@@ -1136,14 +1136,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-269",
+                    "odds": "-266",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118251%3Foutcomes%3D0ML84695694_1",
                       "text": "Home Bet",
@@ -1168,14 +1168,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+221",
+                    "odds": "+219",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118251%3Foutcomes%3D0ML84695694_3",
                       "text": "Away Bet",
@@ -1277,7 +1277,7 @@
                 "over": {
                   "close": {
                     "line": "o37.5",
-                    "odds": "-114",
+                    "odds": "-111",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1311,7 +1311,7 @@
                 "under": {
                   "close": {
                     "line": "u37.5",
-                    "odds": "-106",
+                    "odds": "-108",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1401,8 +1401,8 @@
       ],
       "weather": {
         "displayValue": "Cloudy",
-        "temperature": 70,
-        "highTemperature": 70,
+        "temperature": 68,
+        "highTemperature": 68,
         "conditionId": "7",
         "link": {
           "language": "en-US",
@@ -7519,116 +7519,6 @@
               "region": "us"
             }
           ],
-          "headlines": [
-            {
-              "type": "Recap",
-              "description": "— Jayden Daniels and the Washington Commanders have been trying to generate explosive plays for weeks. On Sunday against the Texans, those plays took an unexpected form.",
-              "shortLinkText": "Jayden Daniels and the Commanders lean on rushing attack to beat the Texans 22-19 in overtime",
-              "video": [
-                {
-                  "id": 50773590,
-                  "source": "espn",
-                  "headline": "Houston Texans vs. Washington Commanders: Game Highlight",
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9.jpg",
-                  "duration": 60,
-                  "tracking": {
-                    "coverageType": "Final Game Highlight",
-                    "leagueName": "NFL",
-                    "program": "espnnfl",
-                    "sportName": "football",
-                    "trackingId": "dm_20261213_NFL_houston_texans_vs_washington_commanders_game_highlight",
-                    "trackingName": "COM_NFL Highlight (Houston Texans vs. Washington Commanders: Game Highlight) 2026/12/13 ESHEET"
-                  },
-                  "deviceRestrictions": {
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/c6595078-ae06-4a67-b49a-cb0b3e372404"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50773590"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c6595078-ae06-4a67-b49a-cb0b3e372404/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50773590/game-highlight",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50773590"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c6595078-ae06-4a67-b49a-cb0b3e372404/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50773590/game-highlight"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c6595078-ae06-4a67-b49a-cb0b3e372404/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50773590/game-highlight"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9.mp4",
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9/playlist.m3u8",
-                        "9x16": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9/playlist.m3u8"
-                        },
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9/playlist.m3u8"
-                        },
-                        "cmaf": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9/playlist.m3u8",
-                          "9x16": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9/playlist.m3u8"
-                          },
-                          "cmb": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9/playlist.m3u8"
-                          }
-                        },
-                        "cmb": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9/playlist.m3u8"
-                        },
-                        "shield": {
-                          "href": "https://watch.auth.api.espn.com/video/auth/media/c6595078-ae06-4a67-b49a-cb0b3e372404/asset"
-                        }
-                      },
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9.mp4"
-                      }
-                    },
-                    "sportscenter": {
-                      "href": "sportscenter://x-callback-url/showVideo?videoID=50773590&videoDSI=6e31cbcf97a7b"
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50773590/game-highlight",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50773590/game-highlight",
-                        "dsi": {
-                          "href": "https://www.espn.com/video/clip?id=6e31cbcf97a7b"
-                        }
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ],
           "highlights": [
             {
               "id": 50773590,
@@ -7745,6 +7635,116 @@
                 "trackingId": "dm_20261213_NFL_houston_texans_vs_washington_commanders_game_highlight",
                 "trackingName": "COM_NFL Highlight (Houston Texans vs. Washington Commanders: Game Highlight) 2026/12/13 ESHEET"
               }
+            }
+          ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— Jayden Daniels and the Washington Commanders have been trying to generate explosive plays for weeks. On Sunday against the Texans, those plays took an unexpected form.",
+              "shortLinkText": "Jayden Daniels and the Commanders lean on rushing attack to beat the Texans 22-19 in overtime",
+              "video": [
+                {
+                  "id": 50773590,
+                  "source": "espn",
+                  "headline": "Houston Texans vs. Washington Commanders: Game Highlight",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9.jpg",
+                  "duration": 60,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NFL",
+                    "program": "espnnfl",
+                    "sportName": "football",
+                    "trackingId": "dm_20261213_NFL_houston_texans_vs_washington_commanders_game_highlight",
+                    "trackingName": "COM_NFL Highlight (Houston Texans vs. Washington Commanders: Game Highlight) 2026/12/13 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/c6595078-ae06-4a67-b49a-cb0b3e372404"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50773590"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c6595078-ae06-4a67-b49a-cb0b3e372404/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50773590/game-highlight",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50773590"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c6595078-ae06-4a67-b49a-cb0b3e372404/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50773590/game-highlight"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c6595078-ae06-4a67-b49a-cb0b3e372404/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50773590/game-highlight"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/c6595078-ae06-4a67-b49a-cb0b3e372404/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/e72453c7-d921-485b-95a7-e64d129146a9/e72453c7-d921-485b-95a7-e64d129146a9.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50773590&videoDSI=6e31cbcf97a7b"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50773590/game-highlight",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50773590/game-highlight",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=6e31cbcf97a7b"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
             }
           ]
         }
@@ -12790,7 +12790,7 @@
   ],
   "provider": {
     "id": "100",
-    "name": "Draft Kings",
+    "name": "DraftKings",
     "priority": 1,
     "logos": [
       {
@@ -12806,6 +12806,6 @@
         ]
       }
     ],
-    "displayName": "Draft Kings"
+    "displayName": "DraftKings"
   }
 }

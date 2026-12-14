@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T21:28:20.408Z",
+  "generated": "2026-12-14T22:46:33.730Z",
   "hasMoneyModel": false,
   "positions": [
     "QB",
@@ -3815,7 +3815,7 @@
     "week": 14,
     "lineupCheck": {
       "available": true,
-      "fetchedAt": "2026-12-14T21:28:20.125Z",
+      "fetchedAt": "2026-12-14T22:46:32.761Z",
       "lockedCount": 8,
       "changes": [],
       "gain": 0,
@@ -3928,6 +3928,19 @@
           "pickups": []
         }
       ]
+    },
+    "waiverRuns": {
+      "runs": [
+        {
+          "day": "Wednesday",
+          "at": "2026-12-10T01:15:00.000Z"
+        },
+        {
+          "day": "Saturday",
+          "at": "2026-12-12T18:00:00.000Z"
+        }
+      ],
+      "next": null
     },
     "lineup": {
       "total": 125.75,
@@ -4155,7 +4168,7 @@
       }
     },
     "divisionMoves": {
-      "since": "2026-12-14 21:28:15",
+      "since": "2026-12-14 22:46:25",
       "moves": []
     },
     "rosterLimit": 16,
@@ -4493,7 +4506,7 @@
         "name": "Trevor Lawrence",
         "position": "QB",
         "team": "JAX",
-        "projected": 23.788,
+        "projected": 23.776,
         "outlook": {
           "expected": 1.69,
           "bust": 0.185,
@@ -4518,7 +4531,7 @@
           },
           {
             "ruleId": "passing_yards_bonus",
-            "points": 0.764,
+            "points": 0.761,
             "note": "from tier_hits"
           },
           {
@@ -4527,7 +4540,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": 3.753818570640392,
+            "points": 3.7450744871501636,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -5219,7 +5232,7 @@
         "name": "Mason Rudolph",
         "position": "QB",
         "team": "PIT",
-        "projected": 18.236,
+        "projected": 18.225,
         "outlook": {
           "expected": 1.17,
           "bust": 0.31,
@@ -5244,7 +5257,7 @@
           },
           {
             "ruleId": "passing_yards_bonus",
-            "points": 0.187,
+            "points": 0.18400000000000002,
             "note": "from tier_hits"
           },
           {
@@ -5253,7 +5266,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": 4.7190876256623735,
+            "points": 4.711479070456885,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -10770,7 +10783,7 @@
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 359.85"
+            "note": "naive per-game avg = 359.74"
           }
         ],
         "source": "Sleeper Projections"
@@ -20317,7 +20330,7 @@
     },
     "projectionDir": "data/current_season/weeks/wk14/projections/",
     "scheduleLoaded": true,
-    "lineSource": "ESPN / Draft Kings",
+    "lineSource": "ESPN / DraftKings",
     "lineTotals": true,
     "lines": [
       {
