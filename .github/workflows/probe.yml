@@ -6,12 +6,14 @@ jobs:
     steps:
       - name: MFL weeklyResults for the coming week
         run: |
-          curl -s -A "gonculators-ff/1.0" "https://www45.myfantasyleague.com/2026/export?TYPE=weeklyResults&L=71627&W=15&JSON=1" -o wr.json
+          curl -s -A "gonculators-ff/1.0" "https://www45.myfantasyleague.com/2026/export?TYPE=weeklyResults&L=71627&W=14&JSON=1" -o wr.json
           python3 - <<'PY'
           import json
           d=json.load(open('wr.json')); print('top keys', list(d.keys()))
           wr=d.get('weeklyResults',{}); print('wr keys', list(wr.keys()))
           ms=wr.get('matchup',[]); ms=ms if isinstance(ms,list) else [ms]
+          print('n matchups', len(ms))
+          print('w15-style franchise list?', 'franchise' in wr)
           for m in ms:
               fs=m['franchise'] if isinstance(m['franchise'],list) else [m['franchise']]
               for f in fs:
@@ -19,11 +21,8 @@ jobs:
                       print('franchise keys', {k:v for k,v in f.items() if k!='player'})
                       pl=f.get('player',[]); pl=pl if isinstance(pl,list) else [pl]
                       from collections import Counter
-                      print('players', len(pl), Counter(p.get('status') for p in pl)); print(pl[:3])
+                      print('players', len(pl), Counter(p.get('status') for p in pl)); print([ (p['id'],p.get('status'),p.get('score'),p.get('shouldStart')) for p in pl])
           PY
-      - name: Sleeper projections for weeks 15 to 17
+      - name: Week 15 franchise shape
         run: |
-          for w in 15 16 17; do
-            curl -s "https://api.sleeper.app/projections/nfl/2026/$w?season_type=regular&position%5B%5D=QB&position%5B%5D=K&position%5B%5D=DEF" -o s$w.json
-            python3 -c "import json;d=json.load(open('s$w.json'));r=[x for x in d if 'pts_ppr' in (x.get('stats') or {})];print('week $w', len(d), 'records', len(r), 'projected', r[0]['player']['last_name'] if r else None, r[0]['stats'].get('pts_ppr') if r else None)"
-          done
+          curl -s "https://www45.myfantasyleague.com/2026/export?TYPE=weeklyResults&L=71627&W=15&JSON=1" | python3 -c "import json,sys;d=json.load(sys.stdin)['weeklyResults'];f=d['franchise'];f=f if isinstance(f,list) else [f];print(len(f), [x for x in f if x['id']=='0004'][:1] and {k:v for k,v in [x for x in f if x['id']=='0004'][0].items() if k!='player'}, str([x for x in f if x['id']=='0004'][0].get('player'))[:300])"
