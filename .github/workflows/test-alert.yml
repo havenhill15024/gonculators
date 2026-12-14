@@ -1,0 +1,18 @@
+name: Test alert (temporary)
+on: workflow_dispatch
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send a sample lineup alert
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          if [ -z "$NTFY_TOPIC" ]; then echo "NTFY_TOPIC secret is empty"; exit 1; fi
+          curl -s -o /dev/null -w "ntfy HTTP %{http_code}\n" \
+            -H "Title: TEST - Fix your week 15 lineup" \
+            -H "Priority: high" \
+            -H "Tags: rotating_light" \
+            -H "Click: https://havenhill15024.github.io/gonculators/" \
+            -d $'Bench Drake London (ruled out), start Tee Higgins\nBench Jordan Love, start Jared Goff\n\nAbout 26.1 points at stake. Change it in MFL before kickoff.\n\n(Sample only. Nothing in your lineup needs changing.)' \
+            "https://ntfy.sh/$NTFY_TOPIC"
