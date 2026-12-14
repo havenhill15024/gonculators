@@ -1,6 +1,6 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-13T20:35:17.398Z",
+ "fetchedAt": "2026-12-14T12:04:42.707Z",
  "week": 14,
  "players": [
   {
@@ -20,6 +20,14 @@
    "bodyPart": "Ribs"
   },
   {
+   "sleeperId": "11629",
+   "name": "Devontez Walker",
+   "pos": "wr",
+   "team": "BAL",
+   "status": "Questionable",
+   "bodyPart": "Knee"
+  },
+  {
    "sleeperId": "11651",
    "name": "Isaac Guerendo",
    "pos": "rb",
@@ -28,12 +36,52 @@
    "bodyPart": "Pectoral"
   },
   {
+   "sleeperId": "12483",
+   "name": "Jack Bech",
+   "pos": "wr",
+   "team": "LV",
+   "status": "Questionable",
+   "bodyPart": "Concussion"
+  },
+  {
+   "sleeperId": "6427",
+   "name": "Ashton Dulin",
+   "pos": "wr",
+   "team": "IND",
+   "status": "Questionable",
+   "bodyPart": "Toe"
+  },
+  {
    "sleeperId": "6451",
    "name": "Stephen Carlson",
    "pos": "te",
    "team": "CHI",
    "status": "Doubtful",
    "bodyPart": "Knee"
+  },
+  {
+   "sleeperId": "4046",
+   "name": "Patrick Mahomes",
+   "pos": "qb",
+   "team": "KC",
+   "status": "Questionable",
+   "bodyPart": "Hamstring"
+  },
+  {
+   "sleeperId": "8861",
+   "name": "Irvin Charles",
+   "pos": "wr",
+   "team": "SEA",
+   "status": "Questionable",
+   "bodyPart": "Concussion"
+  },
+  {
+   "sleeperId": "13434",
+   "name": "Will Kacmarek",
+   "pos": "te",
+   "team": "MIA",
+   "status": "Questionable",
+   "bodyPart": "Ankle"
   },
   {
    "sleeperId": "11506",
@@ -52,20 +100,28 @@
    "bodyPart": "Concussion"
   },
   {
-   "sleeperId": "5850",
-   "name": "Josh Jacobs",
-   "pos": "rb",
-   "team": "GB",
+   "sleeperId": "7090",
+   "name": "Darnell Mooney",
+   "pos": "wr",
+   "team": "NYG",
    "status": "Questionable",
-   "bodyPart": "Finger"
+   "bodyPart": "Knee"
   },
   {
    "sleeperId": "11729",
    "name": "Sione Vaki",
    "pos": "rb",
    "team": "DET",
+   "status": "Out",
+   "bodyPart": "Ribs"
+  },
+  {
+   "sleeperId": "13296",
+   "name": "Caleb Douglas",
+   "pos": "wr",
+   "team": "MIA",
    "status": "Questionable",
-   "bodyPart": "Undisclosed"
+   "bodyPart": "Quadriceps"
   },
   {
    "sleeperId": "13307",
@@ -80,6 +136,14 @@
    "name": "Dyami Brown",
    "pos": "wr",
    "team": "WAS",
+   "status": "Out",
+   "bodyPart": "Knee"
+  },
+  {
+   "sleeperId": "9484",
+   "name": "Tucker Kraft",
+   "pos": "te",
+   "team": "GB",
    "status": "Out",
    "bodyPart": "Knee"
   },
@@ -1292,6 +1356,14 @@
    "bodyPart": "Undisclosed"
   },
   {
+   "sleeperId": "11581",
+   "name": "MarShawn Lloyd",
+   "pos": "rb",
+   "team": "GB",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "8416",
    "name": "Jalen Virgil",
    "pos": "wr",
@@ -1794,6 +1866,14 @@
    "team": null,
    "status": "Questionable",
    "bodyPart": "Undisclosed"
+  },
+  {
+   "sleeperId": "13402",
+   "name": "Skyler Bell",
+   "pos": "wr",
+   "team": "BUF",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "13725",

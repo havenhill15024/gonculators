@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T20:35:18.237Z",
+  "generated": "2026-12-14T12:04:42.905Z",
   "hasMoneyModel": false,
   "positions": [
     "QB",
@@ -3979,43 +3979,7 @@
       ],
       "unprojected": []
     },
-    "pickups": [
-      {
-        "how": "bench",
-        "roomVia": {
-          "action": "stash",
-          "player": {
-            "playerId": "17485",
-            "name": "Kaelon Black",
-            "position": "RB",
-            "team": "SF",
-            "projected": 2.69,
-            "injury": null
-          },
-          "healthy": true
-        },
-        "add": {
-          "playerId": "16678",
-          "name": "Sione Vaki",
-          "position": "RB",
-          "team": "DET",
-          "projected": 13.23,
-          "injury": {
-            "status": "Questionable",
-            "label": "Q",
-            "bodyPart": "Undisclosed",
-            "out": false
-          }
-        },
-        "replaces": {
-          "name": "Kaelon Black",
-          "projected": 2.69
-        },
-        "gain": 10.54,
-        "coversBye": [],
-        "alternatives": []
-      }
-    ],
+    "pickups": [],
     "spend": {
       "defaultLevel": 2,
       "levels": [
@@ -4025,56 +3989,8 @@
           "startBar": 0.5,
           "depthBar": 1.5,
           "max": 5,
-          "pickups": [
-            {
-              "how": "bench",
-              "roomVia": {
-                "action": "stash",
-                "player": {
-                  "playerId": "17485",
-                  "name": "Kaelon Black",
-                  "position": "RB",
-                  "team": "SF",
-                  "projected": 2.69,
-                  "injury": null
-                },
-                "healthy": true
-              },
-              "add": {
-                "playerId": "16678",
-                "name": "Sione Vaki",
-                "position": "RB",
-                "team": "DET",
-                "projected": 13.23,
-                "injury": {
-                  "status": "Questionable",
-                  "label": "Q",
-                  "bodyPart": "Undisclosed",
-                  "out": false
-                }
-              },
-              "replaces": {
-                "name": "Kaelon Black",
-                "projected": 2.69
-              },
-              "gain": 10.54,
-              "coversBye": [],
-              "alternatives": []
-            }
-          ],
-          "stash": {
-            "action": "stash",
-            "place": {
-              "playerId": "17485",
-              "name": "Kaelon Black",
-              "position": "RB",
-              "team": "SF",
-              "projected": 2.69,
-              "injury": null
-            },
-            "bumpedFromLineup": false,
-            "forPickup": "Sione Vaki"
-          }
+          "pickups": [],
+          "stash": null
         },
         {
           "level": 2,
@@ -4082,56 +3998,8 @@
           "startBar": 1,
           "depthBar": 2.5,
           "max": 4,
-          "pickups": [
-            {
-              "how": "bench",
-              "roomVia": {
-                "action": "stash",
-                "player": {
-                  "playerId": "17485",
-                  "name": "Kaelon Black",
-                  "position": "RB",
-                  "team": "SF",
-                  "projected": 2.69,
-                  "injury": null
-                },
-                "healthy": true
-              },
-              "add": {
-                "playerId": "16678",
-                "name": "Sione Vaki",
-                "position": "RB",
-                "team": "DET",
-                "projected": 13.23,
-                "injury": {
-                  "status": "Questionable",
-                  "label": "Q",
-                  "bodyPart": "Undisclosed",
-                  "out": false
-                }
-              },
-              "replaces": {
-                "name": "Kaelon Black",
-                "projected": 2.69
-              },
-              "gain": 10.54,
-              "coversBye": [],
-              "alternatives": []
-            }
-          ],
-          "stash": {
-            "action": "stash",
-            "place": {
-              "playerId": "17485",
-              "name": "Kaelon Black",
-              "position": "RB",
-              "team": "SF",
-              "projected": 2.69,
-              "injury": null
-            },
-            "bumpedFromLineup": false,
-            "forPickup": "Sione Vaki"
-          }
+          "pickups": [],
+          "stash": null
         },
         {
           "level": 3,
@@ -4139,56 +4007,8 @@
           "startBar": 2,
           "depthBar": 4,
           "max": 3,
-          "pickups": [
-            {
-              "how": "bench",
-              "roomVia": {
-                "action": "stash",
-                "player": {
-                  "playerId": "17485",
-                  "name": "Kaelon Black",
-                  "position": "RB",
-                  "team": "SF",
-                  "projected": 2.69,
-                  "injury": null
-                },
-                "healthy": true
-              },
-              "add": {
-                "playerId": "16678",
-                "name": "Sione Vaki",
-                "position": "RB",
-                "team": "DET",
-                "projected": 13.23,
-                "injury": {
-                  "status": "Questionable",
-                  "label": "Q",
-                  "bodyPart": "Undisclosed",
-                  "out": false
-                }
-              },
-              "replaces": {
-                "name": "Kaelon Black",
-                "projected": 2.69
-              },
-              "gain": 10.54,
-              "coversBye": [],
-              "alternatives": []
-            }
-          ],
-          "stash": {
-            "action": "stash",
-            "place": {
-              "playerId": "17485",
-              "name": "Kaelon Black",
-              "position": "RB",
-              "team": "SF",
-              "projected": 2.69,
-              "injury": null
-            },
-            "bumpedFromLineup": false,
-            "forPickup": "Sione Vaki"
-          }
+          "pickups": [],
+          "stash": null
         },
         {
           "level": 4,
@@ -4196,56 +4016,8 @@
           "startBar": 3,
           "depthBar": 6,
           "max": 2,
-          "pickups": [
-            {
-              "how": "bench",
-              "roomVia": {
-                "action": "stash",
-                "player": {
-                  "playerId": "17485",
-                  "name": "Kaelon Black",
-                  "position": "RB",
-                  "team": "SF",
-                  "projected": 2.69,
-                  "injury": null
-                },
-                "healthy": true
-              },
-              "add": {
-                "playerId": "16678",
-                "name": "Sione Vaki",
-                "position": "RB",
-                "team": "DET",
-                "projected": 13.23,
-                "injury": {
-                  "status": "Questionable",
-                  "label": "Q",
-                  "bodyPart": "Undisclosed",
-                  "out": false
-                }
-              },
-              "replaces": {
-                "name": "Kaelon Black",
-                "projected": 2.69
-              },
-              "gain": 10.54,
-              "coversBye": [],
-              "alternatives": []
-            }
-          ],
-          "stash": {
-            "action": "stash",
-            "place": {
-              "playerId": "17485",
-              "name": "Kaelon Black",
-              "position": "RB",
-              "team": "SF",
-              "projected": 2.69,
-              "injury": null
-            },
-            "bumpedFromLineup": false,
-            "forPickup": "Sione Vaki"
-          }
+          "pickups": [],
+          "stash": null
         },
         {
           "level": 5,
@@ -4253,56 +4025,8 @@
           "startBar": 4,
           "depthBar": 8,
           "max": 1,
-          "pickups": [
-            {
-              "how": "bench",
-              "roomVia": {
-                "action": "stash",
-                "player": {
-                  "playerId": "17485",
-                  "name": "Kaelon Black",
-                  "position": "RB",
-                  "team": "SF",
-                  "projected": 2.69,
-                  "injury": null
-                },
-                "healthy": true
-              },
-              "add": {
-                "playerId": "16678",
-                "name": "Sione Vaki",
-                "position": "RB",
-                "team": "DET",
-                "projected": 13.23,
-                "injury": {
-                  "status": "Questionable",
-                  "label": "Q",
-                  "bodyPart": "Undisclosed",
-                  "out": false
-                }
-              },
-              "replaces": {
-                "name": "Kaelon Black",
-                "projected": 2.69
-              },
-              "gain": 10.54,
-              "coversBye": [],
-              "alternatives": []
-            }
-          ],
-          "stash": {
-            "action": "stash",
-            "place": {
-              "playerId": "17485",
-              "name": "Kaelon Black",
-              "position": "RB",
-              "team": "SF",
-              "projected": 2.69,
-              "injury": null
-            },
-            "bumpedFromLineup": false,
-            "forPickup": "Sione Vaki"
-          }
+          "pickups": [],
+          "stash": null
         }
       ]
     },
@@ -4315,7 +4039,7 @@
       }
     },
     "divisionMoves": {
-      "since": "2026-12-13 20:35:01",
+      "since": "2026-12-14 12:04:38",
       "moves": []
     },
     "rosterLimit": 16,
@@ -4653,16 +4377,16 @@
         "name": "Trevor Lawrence",
         "position": "QB",
         "team": "JAX",
-        "projected": 23.868,
+        "projected": 23.768,
         "outlook": {
-          "expected": 1.71,
-          "bust": 0.181,
-          "spike": 0.51
+          "expected": 1.69,
+          "bust": 0.185,
+          "spike": 0.504
         },
         "breakdown": [
           {
             "ruleId": "passing_td",
-            "points": 7.8500000000000005
+            "points": 7.75
           },
           {
             "ruleId": "rushing_td",
@@ -5379,16 +5103,16 @@
         "name": "Mason Rudolph",
         "position": "QB",
         "team": "PIT",
-        "projected": 18.121,
+        "projected": 18.25,
         "outlook": {
-          "expected": 1.15,
-          "bust": 0.317,
-          "spike": 0.319
+          "expected": 1.17,
+          "bust": 0.31,
+          "spike": 0.327
         },
         "breakdown": [
           {
             "ruleId": "passing_td",
-            "points": 5.550000000000001
+            "points": 5.6499999999999995
           },
           {
             "ruleId": "rushing_td",
@@ -5404,12 +5128,12 @@
           },
           {
             "ruleId": "passing_yards_bonus",
-            "points": 0.17200000000000001,
+            "points": 0.18100000000000002,
             "note": "from tier_hits"
           },
           {
             "ruleId": "interception_thrown",
-            "points": -1.62
+            "points": -1.6
           },
           {
             "ruleId": "completion_pct",
@@ -5804,16 +5528,16 @@
         "name": "James Cook III",
         "position": "RB",
         "team": "BUF",
-        "projected": 15.992,
+        "projected": 16.042,
         "outlook": {
-          "expected": 0.88,
-          "bust": 0.415,
-          "spike": 0.22
+          "expected": 0.89,
+          "bust": 0.411,
+          "spike": 0.224
         },
         "breakdown": [
           {
             "ruleId": "rushing_td",
-            "points": 4.050000000000001
+            "points": 4.1
           },
           {
             "ruleId": "receiving_td",
@@ -6428,12 +6152,12 @@
           {
             "ruleId": "points_allowed",
             "points": 4,
-            "note": "naive per-game avg = 15.50"
+            "note": "naive per-game avg = 15.75"
           },
           {
             "ruleId": "yards_allowed",
             "points": 7,
-            "note": "naive per-game avg = 291.74"
+            "note": "naive per-game avg = 296.06"
           }
         ],
         "source": "Sleeper Projections"
@@ -8167,6 +7891,55 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "15742",
+        "name": "Jaylen Warren",
+        "position": "RB",
+        "team": "PIT",
+        "projected": 10.464,
+        "outlook": {
+          "expected": 0.18,
+          "bust": 0.835,
+          "spike": 0.014
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 0.65
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 0.25
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.02
+          },
+          {
+            "ruleId": "rushing_yards",
+            "points": 6
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 1
+          },
+          {
+            "ruleId": "rushing_yards_bonus",
+            "points": 0.538,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.006,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 2
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "10313",
         "name": "Andy Dalton",
         "position": "QB",
@@ -8253,55 +8026,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "15742",
-        "name": "Jaylen Warren",
-        "position": "RB",
-        "team": "PIT",
-        "projected": 10.388,
-        "outlook": {
-          "expected": 0.17,
-          "bust": 0.844,
-          "spike": 0.013
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 0.6
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 0.25
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.02
-          },
-          {
-            "ruleId": "rushing_yards",
-            "points": 6
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 1
-          },
-          {
-            "ruleId": "rushing_yards_bonus",
-            "points": 0.512,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.006,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 2
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "16846",
         "name": "Jake Bates",
         "position": "K",
@@ -8320,30 +8044,6 @@
           {
             "ruleId": "field_goal_distance",
             "points": 7.203800000000001,
-            "note": "expected over made-FG distance mix"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "16680",
-        "name": "Cam Little",
-        "position": "K",
-        "team": "JAX",
-        "projected": 10.191,
-        "outlook": {
-          "expected": 0,
-          "bust": 1,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "extra_point",
-            "points": 2.77
-          },
-          {
-            "ruleId": "field_goal_distance",
-            "points": 7.421,
             "note": "expected over made-FG distance mix"
           }
         ],
@@ -8418,6 +8118,30 @@
           {
             "ruleId": "reception",
             "points": 2
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "16680",
+        "name": "Cam Little",
+        "position": "K",
+        "team": "JAX",
+        "projected": 10.145,
+        "outlook": {
+          "expected": 0,
+          "bust": 1,
+          "spike": 0
+        },
+        "breakdown": [
+          {
+            "ruleId": "extra_point",
+            "points": 2.76
+          },
+          {
+            "ruleId": "field_goal_distance",
+            "points": 7.384800000000001,
+            "note": "expected over made-FG distance mix"
           }
         ],
         "source": "Sleeper Projections"
@@ -9603,6 +9327,46 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "14102",
+        "name": "DK Metcalf",
+        "position": "WR",
+        "team": "PIT",
+        "projected": 8.442,
+        "outlook": {
+          "expected": 0.26,
+          "bust": 0.771,
+          "spike": 0.028
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 0.05
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 1.25
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.02
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 4
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.122,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 3
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "17052",
         "name": "Bhayshul Tuten",
         "position": "RB",
@@ -10260,7 +10024,7 @@
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 370.54"
+            "note": "naive per-game avg = 370.40"
           }
         ],
         "source": "Sleeper Projections"
@@ -10618,7 +10382,7 @@
         "name": "Chris Boswell",
         "position": "K",
         "team": "PIT",
-        "projected": 7.744,
+        "projected": 7.791,
         "outlook": {
           "expected": 0,
           "bust": 1,
@@ -10627,11 +10391,11 @@
         "breakdown": [
           {
             "ruleId": "extra_point",
-            "points": 1.88
+            "points": 1.89
           },
           {
             "ruleId": "field_goal_distance",
-            "points": 5.864400000000002,
+            "points": 5.900600000000001,
             "note": "expected over made-FG distance mix"
           }
         ],
@@ -10885,52 +10649,12 @@
           {
             "ruleId": "points_allowed",
             "points": 1,
-            "note": "naive per-game avg = 22.00"
+            "note": "naive per-game avg = 21.75"
           },
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 359.09"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "14102",
-        "name": "DK Metcalf",
-        "position": "WR",
-        "team": "PIT",
-        "projected": 7.439,
-        "outlook": {
-          "expected": 0.26,
-          "bust": 0.771,
-          "spike": 0.028
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 0.05
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 1.25
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.02
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 3
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.119,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 3
+            "note": "naive per-game avg = 358.99"
           }
         ],
         "source": "Sleeper Projections"
@@ -11960,6 +11684,42 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "15331",
+        "name": "Pat Freiermuth",
+        "position": "TE",
+        "team": "PIT",
+        "projected": 6.055,
+        "outlook": {
+          "expected": 0.4,
+          "bust": 0.67,
+          "spike": 0.062
+        },
+        "breakdown": [
+          {
+            "ruleId": "receiving_td",
+            "points": 2
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.04
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 2
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.015,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 2
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "13671",
         "name": "Mark Andrews",
         "position": "TE",
@@ -11995,42 +11755,6 @@
           {
             "ruleId": "reception",
             "points": 3
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "15331",
-        "name": "Pat Freiermuth",
-        "position": "TE",
-        "team": "PIT",
-        "projected": 6.002,
-        "outlook": {
-          "expected": 0.39,
-          "bust": 0.677,
-          "spike": 0.059
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 1.9500000000000002
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.04
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 2
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.012,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 2
           }
         ],
         "source": "Sleeper Projections"
@@ -12668,16 +12392,16 @@
         "name": "Rico Dowdle",
         "position": "RB",
         "team": "PIT",
-        "projected": 5.219,
+        "projected": 5.275,
         "outlook": {
-          "expected": 0.21,
-          "bust": 0.811,
-          "spike": 0.019
+          "expected": 0.22,
+          "bust": 0.803,
+          "spike": 0.021
         },
         "breakdown": [
           {
             "ruleId": "rushing_td",
-            "points": 0.65
+            "points": 0.7000000000000001
           },
           {
             "ruleId": "receiving_td",
@@ -12693,7 +12417,7 @@
           },
           {
             "ruleId": "rushing_yards_bonus",
-            "points": 0.14600000000000002,
+            "points": 0.15200000000000002,
             "note": "from tier_hits"
           },
           {
@@ -12942,7 +12666,7 @@
         "name": "Michael Pittman Jr.",
         "position": "WR",
         "team": "PIT",
-        "projected": 4.918,
+        "projected": 4.921,
         "outlook": {
           "expected": 0.17,
           "bust": 0.844,
@@ -12963,7 +12687,7 @@
           },
           {
             "ruleId": "receiving_yards_bonus",
-            "points": 0.048,
+            "points": 0.051000000000000004,
             "note": "from tier_hits"
           },
           {
@@ -13613,20 +13337,56 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "16216",
+        "name": "Darnell Washington",
+        "position": "TE",
+        "team": "PIT",
+        "projected": 4.079,
+        "outlook": {
+          "expected": 0.21,
+          "bust": 0.811,
+          "spike": 0.019
+        },
+        "breakdown": [
+          {
+            "ruleId": "receiving_td",
+            "points": 1.05
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.02
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 2
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.009000000000000001,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 1
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "16174",
         "name": "Chris Rodriguez Jr.",
         "position": "RB",
         "team": "JAX",
-        "projected": 4.117,
+        "projected": 4.067,
         "outlook": {
-          "expected": 0.4,
-          "bust": 0.67,
-          "spike": 0.062
+          "expected": 0.39,
+          "bust": 0.677,
+          "spike": 0.059
         },
         "breakdown": [
           {
             "ruleId": "rushing_td",
-            "points": 1.85
+            "points": 1.7999999999999998
           },
           {
             "ruleId": "receiving_td",
@@ -13649,42 +13409,6 @@
             "ruleId": "receiving_yards_bonus",
             "points": 0.003,
             "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "16216",
-        "name": "Darnell Washington",
-        "position": "TE",
-        "team": "PIT",
-        "projected": 4.029,
-        "outlook": {
-          "expected": 0.2,
-          "bust": 0.819,
-          "spike": 0.018
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 1
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.02
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 2
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.009000000000000001,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 1
           }
         ],
         "source": "Sleeper Projections"
@@ -18480,26 +18204,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "17508",
-        "name": "Skyler Bell",
-        "position": "WR",
-        "team": "BUF",
-        "projected": 0.006,
-        "outlook": {
-          "expected": 0,
-          "bust": 1,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.006,
-            "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "14977",
         "name": "K.J. Osborn",
         "position": "WR",
@@ -18853,7 +18557,7 @@
       "unit": "LEAGUE",
       "currentTotal": 125.75,
       "unfilled": [],
-      "considered": 267,
+      "considered": 266,
       "poolSize": 846,
       "closeBand": 2,
       "board": [
@@ -19653,54 +19357,14 @@
     "lineTotals": true,
     "lines": [
       {
-        "team": "BUF",
-        "spread": -2.5,
-        "total": 51.5
-      },
-      {
-        "team": "GB",
-        "spread": 2.5,
-        "total": 51.5
-      },
-      {
         "team": "JAX",
-        "spread": -6.5,
+        "spread": -6,
         "total": 37.5
-      },
-      {
-        "team": "LAC",
-        "spread": 3,
-        "total": 43.5
-      },
-      {
-        "team": "LAR",
-        "spread": 4.5,
-        "total": 46.5
-      },
-      {
-        "team": "LV",
-        "spread": -3,
-        "total": 43.5
-      },
-      {
-        "team": "NYG",
-        "spread": 9.5,
-        "total": 39.5
       },
       {
         "team": "PIT",
-        "spread": 6.5,
+        "spread": 6,
         "total": 37.5
-      },
-      {
-        "team": "SEA",
-        "spread": -9.5,
-        "total": 39.5
-      },
-      {
-        "team": "SF",
-        "spread": -4.5,
-        "total": 46.5
       }
     ],
     "unpricedPositions": [],
@@ -19749,8 +19413,8 @@
         "position": "WR",
         "team": "NYG",
         "onBye": false,
-        "spread": 9.5,
-        "gameTotal": 39.5,
+        "spread": null,
+        "gameTotal": null,
         "matchup": {
           "opponent": "SEA",
           "isHome": false,
@@ -19806,7 +19470,7 @@
         "position": "RB",
         "team": "JAX",
         "onBye": false,
-        "spread": -6.5,
+        "spread": -6,
         "gameTotal": 37.5,
         "matchup": {
           "opponent": "PIT",
@@ -19882,8 +19546,8 @@
         "position": "QB",
         "team": "GB",
         "onBye": false,
-        "spread": 2.5,
-        "gameTotal": 51.5,
+        "spread": null,
+        "gameTotal": null,
         "matchup": {
           "opponent": "BUF",
           "isHome": true,
@@ -19901,8 +19565,8 @@
         "position": "WR",
         "team": "SF",
         "onBye": false,
-        "spread": -4.5,
-        "gameTotal": 46.5,
+        "spread": null,
+        "gameTotal": null,
         "matchup": {
           "opponent": "LAR",
           "isHome": true,
@@ -19939,8 +19603,8 @@
         "position": "RB",
         "team": "SF",
         "onBye": false,
-        "spread": -4.5,
-        "gameTotal": 46.5,
+        "spread": null,
+        "gameTotal": null,
         "matchup": {
           "opponent": "LAR",
           "isHome": true,
@@ -20012,7 +19676,7 @@
     ]
   },
   "warnings": [
-    "Not yet priced: KC at CIN; ATL at CLE; TEN at DET; CHI at MIA; DEN at NYJ; IND at PHI; HOU at WAS; NO at CAR; TB at BAL; MIN at NE."
+    "Not yet priced: MIN at NE; KC at CIN; ATL at CLE; TEN at DET; CHI at MIA; DEN at NYJ; IND at PHI; HOU at WAS; NO at CAR; TB at BAL; LAC at LV; LAR at SF; NYG at SEA; BUF at GB."
   ],
   "notes": []
 }
