@@ -240,6 +240,14 @@ function render(d) {
 
   // ---- Waivers ---------------------------------------------------------
   html += `<section><h2>Waiver wire <span class="right">$5 per pickup</span></h2>`;
+  // Haven Hill processes claims only twice a week, so say which run is next.
+  const WR = tw.waiverRuns;
+  if (WR) {
+    const when = r => new Date(r.at).toLocaleString('en-US', { timeZone: 'America/New_York', weekday: 'long', hour: 'numeric', minute: '2-digit' });
+    html += WR.next
+      ? `<div class="empty" style="padding-bottom:6px">Next waiver run: <b>${esc(when(WR.next))}</b>. Claims only go through then.</div>`
+      : `<div class="empty" style="padding-bottom:6px">Waivers are closed for week ${tw.week}. Next week's options show up Tuesday.</div>`;
+  }
   const levels = tw.spend?.levels ?? [];
   const level = readLevel(tw.spend?.defaultLevel ?? 3);
   const chosen = levels.find(l => l.level === level);

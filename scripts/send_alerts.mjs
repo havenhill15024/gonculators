@@ -11,7 +11,11 @@
 //      one in a way the page would flag (a starter on bye or ruled out, or a
 //      clearly better player on the bench). Sent again only if the set of
 //      fixes changes, for example when a new player is ruled out on Sunday.
-//   2. "Pickup worth $5": the default spending setting (2) lists a pickup.
+//   2. "Pickup worth $5": the default spending setting (2) lists a pickup AND
+//      a waiver run is still ahead this week. Haven Hill processes claims only
+//      Wednesday evening (24 hours before the first kickoff) and Saturday at
+//      1:00 pm; nothing can be added in between, so after Saturday's run a
+//      pickup alert would be advice that cannot be acted on.
 //      Each phone can set its own dial, but the alert has to pick one, so it
 //      uses the league file's default. Sent again only if the names change.
 //
@@ -59,7 +63,10 @@ export function alertsDue(season, state = {}, { defaultLevel = 2, pageUrl = '' }
 
   // 2. Pickups at the default setting.
   const lvl = tw.spend?.levels?.find(l => l.level === defaultLevel);
-  const picks = lvl?.pickups ?? [];
+  const runNext = tw.waiverRuns?.next ?? null;
+  // No schedule information at all: do not guess, allow the alert.
+  const runsKnown = Boolean(tw.waiverRuns);
+  const picks = (runsKnown && !runNext) ? [] : (lvl?.pickups ?? []);
   if (picks.length) {
     const key = `${tw.week}:` + picks.map(p => p.add.name).sort().join('|');
     if (key !== state.pickupKey) {
@@ -70,7 +77,7 @@ export function alertsDue(season, state = {}, { defaultLevel = 2, pageUrl = '' }
       out.push({
         kind: 'pickup',
         title: `Waiver pickup worth $5 (week ${tw.week})`,
-        body: lines.join('\n'),
+        body: lines.join('\n') + (runNext ? `\n\nNext waiver run: ${runNext.day} ${new Date(runNext.at).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' })}.` : ''),
         priority: 'default', tags: 'football', click: pageUrl,
       });
       next.pickupKey = key;

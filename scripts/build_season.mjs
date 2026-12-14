@@ -1365,6 +1365,43 @@ const playoffOutlook = (() => {
   };
 })();
 
+// Haven Hill's waiver runs for the coming week. Claims are processed twice a
+// week and nowhere else: 24 hours before the week's first kickoff (the
+// Wednesday evening before Thursday night) and Saturday at 1:00 pm Eastern.
+// There are no free-agent adds in between (Chris, 2026-12-14). Pickup advice
+// is only actionable while one of these is still ahead, so the page and the
+// alerts are told which is next.
+const waiverRuns = (() => {
+  let firstKick = null;
+  try {
+    const sched = JSON.parse(readFileSync(join(weeksRoot, `wk${String(nextWeek).padStart(2, '0')}`, 'nflSchedule.json'), 'utf8'));
+    const ms = sched?.nflSchedule?.matchup;
+    const ks = (Array.isArray(ms) ? ms : ms ? [ms] : []).map(m => Number(m.kickoff) * 1000).filter(Boolean);
+    if (ks.length) firstKick = Math.min(...ks);
+  } catch { /* no schedule for the week yet */ }
+  if (!firstKick) return null;
+  // Saturday 1:00 pm in New York, in the same week: the first Saturday after
+  // the first kickoff. The UTC offset is looked up for that date so daylight
+  // time is handled.
+  const nyParts = d => Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', weekday: 'short' }).formatToParts(d).map(p => [p.type, p.value]));
+  let sat = new Date(firstKick);
+  for (let i = 0; i < 7 && nyParts(sat).weekday !== 'Sat'; i++) sat = new Date(sat.getTime() + 86400000);
+  const { year, month, day } = nyParts(sat);
+  const offsetFor = d => {
+    const name = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', timeZoneName: 'shortOffset' }).formatToParts(d).find(p => p.type === 'timeZoneName')?.value ?? 'GMT-5';
+    return Number(name.replace('GMT', '') || 0);
+  };
+  const guess = new Date(`${year}-${month}-${day}T13:00:00Z`);
+  const saturday = new Date(guess.getTime() - offsetFor(guess) * 3600000).getTime();
+  const runs = [
+    { day: 'Wednesday', at: new Date(firstKick - 86400000).toISOString() },
+    { day: 'Saturday', at: new Date(saturday).toISOString() },
+  ];
+  const now = Date.now();
+  const next = runs.find(r => new Date(r.at).getTime() > now) ?? null;
+  return { runs, next };
+})();
+
 // Lineup check: the lineup actually set in MFL against the recommended one.
 //
 // scripts/fetch_lineup.mjs saves the Gonculators' submitted starters for the
@@ -1455,6 +1492,7 @@ const thisWeek = {
   week: nextWeek,
   lineupCheck,
   playoffOutlook,
+  waiverRuns,
   lineup: lineupThisWeek,
   pickups: pickupsThisWeek,
   spend: { defaultLevel: SPEND_DEFAULT, levels: spendLevels },

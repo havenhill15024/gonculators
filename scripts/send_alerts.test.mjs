@@ -34,3 +34,13 @@ assert.equal(alertsDue(season(fix, pick.pickups), r4.state).alerts.length, 1);
 assert.equal(alertsDue(season({ available: false, reason: 'not posted' }), {}).alerts.length, 0);
 
 console.log('send_alerts: 5 checks passed');
+
+// 6. After the week's last waiver run, pickups do not alert; lineups still do.
+{
+  const closed = { thisWeek: { week: 15, lineupCheck: fix, waiverRuns: { runs: [], next: null }, spend: { levels: [{ level: 2, pickups: pick.pickups }] } } };
+  assert.deepEqual(alertsDue(closed, {}).alerts.map(a => a.kind), ['lineup']);
+  const open = { thisWeek: { ...closed.thisWeek, waiverRuns: { runs: [], next: { day: 'Saturday', at: '2026-12-19T18:00:00.000Z' } } } };
+  const a = alertsDue(open, {}).alerts.find(x => x.kind === 'pickup');
+  assert.match(a.body, /Next waiver run: Saturday 1:00 PM/);
+  console.log('send_alerts: waiver-window checks passed');
+}
