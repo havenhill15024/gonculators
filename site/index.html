@@ -77,6 +77,14 @@
   .dial button.on { background: var(--field); border-color: var(--field); color: #fff; }
   .dial .ends { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-top: 6px; }
   .dial .now { font-size: 13px; color: var(--ink); margin-top: 8px; }
+  .check { margin: 0 16px 12px; padding: 12px 14px; border-radius: 12px; font-size: 14px; }
+  .check.ok { background: #e8f3ec; color: #1f5a37; }
+  .check.fix { background: #fdf0d2; color: #5c3d00; }
+  .check.na { background: #f2f0ea; color: var(--muted); }
+  .check b { font-weight: 700; }
+  .check ul { margin: 6px 0 4px; padding-left: 18px; }
+  .check a { color: inherit; font-weight: 700; }
+  .weeks { font-size: 13px; color: var(--muted); margin: 4px 0 0 54px; }
   .err { margin: 20px; padding: 16px; background: #fff3f0; border-radius: var(--radius); color: #7a2a1f; }
 </style>
 </head>
@@ -156,6 +164,20 @@ function render(d) {
     html += `<section><h2>Start these</h2><div class="empty">Projections for week ${tw.week} aren't out yet. They usually appear by Tuesday; this page updates itself every morning.</div></section>`;
   } else {
     html += `<section><h2>Start these <span class="right">${pts(L.total)} projected</span></h2>`;
+    // Lineup check: what is actually set in MFL against this recommendation.
+    const C = tw.lineupCheck;
+    const MFL = 'https://www45.myfantasyleague.com/2026/home/71627';
+    if (C?.available && C.ok) {
+      html += `<div class="check ok">Your lineup in MFL matches. Nothing to change${C.lockedCount ? ` (${C.lockedCount} player${C.lockedCount === 1 ? '' : 's'} already locked)` : ''}.</div>`;
+    } else if (C?.available) {
+      const line = c => c.bench && c.start
+        ? `Bench <b>${esc(c.bench.name)}</b>${c.bench.reason ? ` (${esc(c.bench.reason)})` : ''}, start <b>${esc(c.start.name)}</b>${c.gain > 0 ? ` (+${pts(c.gain)})` : ''}`
+        : c.bench ? `Bench <b>${esc(c.bench.name)}</b>${c.bench.reason ? ` (${esc(c.bench.reason)})` : ''}`
+        : `Start <b>${esc(c.start.name)}</b> (+${pts(c.gain)})`;
+      html += `<div class="check fix"><b>Your MFL lineup needs a change:</b><ul>${C.changes.map(c => `<li>${line(c)}</li>`).join('')}</ul><a href="${MFL}" target="_blank" rel="noopener">Open MFL to fix it</a></div>`;
+    } else if (C?.reason === 'not posted') {
+      html += `<div class="check na">MFL hasn't opened week ${tw.week} lineups yet, so they can't be checked.</div>`;
+    }
     for (const s of L.starters) {
       if (!s.name) {
         html += `<div class="row"><div class="slot">${esc(s.slot)}</div><div class="who"><div class="name muted">Nobody available</div></div><div></div></div>`;
@@ -253,6 +275,27 @@ function render(d) {
     }
   }
   html += `</section>`;
+
+  // ---- Pickups across the playoff weeks -------------------------------
+  const PO = tw.playoffOutlook;
+  if (PO && L) {
+    const lvl = PO.levels.find(l => l.level === level) ?? PO.levels[0];
+    html += `<section><h2>Looking ahead <span class="right">${esc(PO.label)}</span></h2>
+      <div class="empty" style="padding-bottom:4px">Free agents who add the most to your best lineup across these weeks, counting byes. Uses the same 1 to 5 setting.</div>`;
+    if (!lvl.pickups.length) {
+      html += `<div class="empty" style="border-top:1px solid var(--line);padding-top:12px">Nobody adds enough across these weeks at this setting.</div>`;
+    } else {
+      for (const c of lvl.pickups) {
+        const wk = c.byWeek.map(b => b.projected == null ? `wk ${b.week}: out` : `wk ${b.week}: ${b.gain > 0 ? '+' + pts(b.gain) : 'bench'}`).join(' · ');
+        html += `<div class="pick">
+          <div class="line"><span class="verb add">ADD</span><span><b>${esc(c.name)}</b>${injTag(c.injury)} <span class="muted">${esc(c.position)}, ${esc(c.team ?? '')}</span></span></div>
+          <div class="why">Adds about ${pts(c.total)} points across the ${c.byWeek.length} weeks.</div>
+          <div class="weeks">${wk}</div>
+        </div>`;
+      }
+    }
+    html += `</section>`;
+  }
 
   // ---- Last week -------------------------------------------------------
   if (last?.me) {

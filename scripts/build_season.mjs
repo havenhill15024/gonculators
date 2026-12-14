@@ -714,7 +714,7 @@ const waivers = (() => {
       };
     }).filter(p => p.position);
 
-    return { unit, ...waiverBoard({
+    return { unit, allFreeAgentIds: [...fa.ids], ...waiverBoard({
       projections: projection.players,
       freeAgentIds: fa.ids,
       roster, config, byeWeeks, week: nextWeek, limit: 20,
@@ -1259,8 +1259,202 @@ const pickupsAt = ({ startBar, depthBar, max }) => {
 const spendLevels = SPEND_LEVELS.map(l => ({ ...l, ...pickupsAt(l) }));
 const pickupsThisWeek = spendLevels.find(l => l.level === SPEND_DEFAULT)?.pickups ?? [];
 
+// Pickups ranked over the next three weeks: for the Gonculators in December,
+// the fantasy playoffs.
+//
+// The weekly board asks who helps this Sunday. In the playoffs the better
+// question is who helps across the weeks that are left: a defence with two
+// soft matchups beats one with a single good one, and a player on bye in the
+// semifinal is worth less than his week-15 number says.
+//
+// fetch_sleeper.mjs saves Sleeper's projections for each of these weeks into
+// that week's folder. Each week is scored under Haven Hill's rules exactly as
+// the coming week is. A free agent's value in a week is how much he would add
+// to the BEST lineup that week (his points over the man he would push out,
+// zero if he would not start), so byes, injuries and lineup fit are all
+// counted without special cases. The weeks are added up.
+//
+// Injury designations are only known for the coming week. A player marked
+// IR or PUP is treated as out for the whole horizon; Out, Doubtful and
+// Questionable only for the coming week.
+//
+// The spending dial applies per week of value: at setting 2 a pickup has to
+// add more than 1 point a week on average across the horizon.
+const HORIZON = 3;
+const lastWeek = (config.in_season?.schedule?.regular_season_weeks ?? 14) + (config.in_season?.schedule?.playoff_weeks ?? 3);
+const outlookWeeks = Array.from({ length: HORIZON }, (_, i) => nextWeek + i).filter(w => w <= lastWeek);
+const playoffOutlook = (() => {
+  if (!projection || !waivers?.allFreeAgentIds?.length || outlookWeeks.length < 2) return null;
+  const paramsPath = join(root, 'data', 'current_season', 'bonus_model_params.json');
+  const bonusParams = existsSync(paramsPath) ? JSON.parse(readFileSync(paramsPath, 'utf8')) : null;
+  const longTerm = new Set(['IR', 'PUP']);
+  const onIr = new Set(reserved.map(r => String(r.playerId)));
+  const weeks = [];
+  for (const w of outlookWeeks) {
+    let proj;
+    if (w === nextWeek) proj = projection;
+    else {
+      const dir = join(weeksRoot, `wk${String(w).padStart(2, '0')}`, 'projections');
+      const file = existsSync(dir) ? readdirSync(dir).filter(f => f.endsWith('.csv')).sort()[0] : null;
+      if (!file) continue;
+      try { proj = projectWeek({ csvText: readFileSync(join(dir, file), 'utf8'), playersDoc: ref.players.doc, config, bonusParams, vegas: null }); }
+      catch (err) { warnings.push(`Week ${w} projections could not be read: ${err.message}`); continue; }
+    }
+    const pts = new Map(proj.players.map(p => [String(p.playerId), p.projected]));
+    const plays = id => {
+      const row = players.get(String(id));
+      const team = row ? standardTeam(row.team) : null;
+      if (team && byeWeeks[team] === w) return false;
+      const inj = injuryOf(id);
+      if (inj?.out && (w === nextWeek || longTerm.has(inj.status))) return false;
+      return true;
+    };
+    const pool = myRoster.active
+      .filter(r => !onIr.has(String(r.playerId)) && plays(r.playerId) && pts.has(String(r.playerId)))
+      .map(r => {
+        const pl = players.get(String(r.playerId));
+        return { playerId: String(r.playerId), position: positionForLeague(pl?.mflPosition, config), projected: pts.get(String(r.playerId)) };
+      }).filter(p => p.position);
+    const base = optimalLineup(pool, config.roster?.starters ?? []).total;
+    weeks.push({ week: w, pts, plays, pool, base });
+  }
+  if (weeks.length < 2) return null;
+
+  const candidates = [];
+  for (const id of waivers.allFreeAgentIds.map(String)) {
+    const pl = players.get(id);
+    const position = pl ? positionForLeague(pl.mflPosition, config) : null;
+    if (!position) continue;
+    const byWeek = weeks.map(W => {
+      if (!W.pts.has(id) || !W.plays(id)) return { week: W.week, gain: 0, projected: null };
+      const me = { playerId: id, position, projected: W.pts.get(id) };
+      const gain = optimalLineup([...W.pool, me], config.roster?.starters ?? []).total - W.base;
+      return { week: W.week, gain: Number(Math.max(0, gain).toFixed(2)), projected: Number(W.pts.get(id).toFixed(2)) };
+    });
+    const total = byWeek.reduce((a, b) => a + b.gain, 0);
+    if (total <= 0) continue;
+    candidates.push({
+      playerId: id, name: pl?.name ?? id, position, team: pl ? standardTeam(pl.team) : null,
+      injury: injuryOf(id), total: Number(total.toFixed(2)), byWeek,
+    });
+  }
+  candidates.sort((a, b) => b.total - a.total);
+
+  // Per spending setting: the average weekly gain must clear the setting's
+  // start bar, one pickup per position (five running backs for one spot is
+  // five fees), and the setting's cap on how many to show.
+  const levels = SPEND_LEVELS.map(l => {
+    const used = new Set();
+    const list = [];
+    for (const c of candidates) {
+      if (list.length >= l.max) break;
+      if (c.total / weeks.length <= l.startBar) continue;
+      if (c.injury?.out && longTerm.has(c.injury.status)) continue;
+      if (used.has(c.position)) continue;
+      used.add(c.position);
+      list.push(c);
+    }
+    return { level: l.level, pickups: list };
+  });
+  const first = weeks[0].week, last = weeks[weeks.length - 1].week;
+  const regular = config.in_season?.schedule?.regular_season_weeks ?? 14;
+  return {
+    weeks: weeks.map(W => W.week),
+    label: first > regular ? `Playoffs, weeks ${first} to ${last}` : `Weeks ${first} to ${last}`,
+    levels,
+  };
+})();
+
+// Lineup check: the lineup actually set in MFL against the recommended one.
+//
+// scripts/fetch_lineup.mjs saves the Gonculators' submitted starters for the
+// coming week. Comparing them with the best lineup catches the costly
+// mistakes: a player on bye or ruled out still in the lineup, or a clearly
+// better player left on the bench.
+//
+// Rules:
+//   - A player whose game has kicked off is locked in MFL, so he is left out
+//     of the comparison on both sides. Advice to start someone who played on
+//     Thursday is worse than none.
+//   - A recommended change that the lineup itself calls a close call (within
+//     the 2-point band) is not raised: either choice is fine.
+//   - A starter who will score nothing (bye, ruled out, on IR) is always
+//     raised, however small the swap.
+const lineupCheck = (() => {
+  if (!lineupThisWeek) return null;
+  const path = join(root, 'data', 'current_season', 'live', `lineup-wk${String(nextWeek).padStart(2, '0')}.json`);
+  if (!existsSync(path)) return { available: false, reason: 'not fetched' };
+  let saved;
+  try { saved = JSON.parse(readFileSync(path, 'utf8')); } catch { return { available: false, reason: 'unreadable' }; }
+  if (!saved.found) return { available: false, reason: 'not posted', fetchedAt: saved.fetchedAt };
+
+  // Kickoff time per NFL team this week, from the schedule MFL publishes.
+  const kickoff = new Map();
+  try {
+    const sched = JSON.parse(readFileSync(join(weeksRoot, `wk${String(nextWeek).padStart(2, '0')}`, 'nflSchedule.json'), 'utf8'));
+    const ms = sched?.nflSchedule?.matchup;
+    for (const m of (Array.isArray(ms) ? ms : ms ? [ms] : [])) {
+      const k = Number(m.kickoff) * 1000;
+      for (const t of (Array.isArray(m.team) ? m.team : [m.team])) if (t?.id) kickoff.set(standardTeam(t.id), k);
+    }
+  } catch { /* no schedule: nothing is treated as locked */ }
+  const now = Date.now();
+  const rowById = new Map(playerRows.map(p => [String(p.playerId), p]));
+  const projById = new Map((projection?.players ?? []).map(p => [String(p.playerId), p.projected]));
+  const onIr = new Set(reserved.map(r => String(r.playerId)));
+  const info = id => {
+    const row = rowById.get(String(id));
+    const team = row?.standardTeam ?? row?.team ?? null;
+    const ko = team ? kickoff.get(team) : null;
+    const injury = injuryOf(id);
+    const onBye = team ? byeWeeks[team] === nextWeek : false;
+    const zero = onBye || injury?.out || onIr.has(String(id));
+    return {
+      playerId: String(id),
+      name: row?.name ?? players.get(String(id))?.name ?? String(id),
+      position: row?.position ?? null,
+      team,
+      locked: ko != null && ko <= now,
+      projected: zero ? 0 : Number((projById.get(String(id)) ?? 0).toFixed(2)),
+      reason: onBye ? 'on bye' : onIr.has(String(id)) ? 'on IR' : injury?.out ? `ruled ${injury.status === 'Out' ? 'out' : injury.status}` : null,
+    };
+  };
+
+  const recommended = new Set(lineupThisWeek.starters.filter(s => s.playerId).map(s => String(s.playerId)));
+  const submitted = new Set(saved.starters.map(String));
+  const closePairs = new Set(lineupThisWeek.starters
+    .filter(s => s.closeCall).map(s => `${s.name}|${s.closeCall.name}`));
+
+  const wrongIn = [...submitted].filter(id => !recommended.has(id)).map(info).filter(p => !p.locked);
+  const missing = [...recommended].filter(id => !submitted.has(id)).map(info).filter(p => !p.locked);
+
+  const changes = [];
+  const pool = [...missing];
+  for (const out of wrongIn.sort((a, b) => (b.reason ? 1 : 0) - (a.reason ? 1 : 0))) {
+    // Prefer a replacement at the same position, then anyone left.
+    let i = pool.findIndex(p => p.position === out.position);
+    if (i < 0) i = 0;
+    const inn = pool.splice(i, 1)[0] ?? null;
+    if (inn && !out.reason && closePairs.has(`${inn.name}|${out.name}`)) continue;
+    changes.push({ bench: out, start: inn, gain: Number(((inn?.projected ?? 0) - out.projected).toFixed(2)) });
+  }
+  for (const inn of pool) changes.push({ bench: null, start: inn, gain: inn.projected });
+
+  const worthRaising = changes.filter(c => c.bench?.reason || c.gain >= 0.5);
+  return {
+    available: true,
+    fetchedAt: saved.fetchedAt,
+    lockedCount: [...submitted].map(info).filter(p => p.locked).length,
+    changes: worthRaising,
+    gain: Number(worthRaising.reduce((a, c) => a + c.gain, 0).toFixed(2)),
+    ok: worthRaising.length === 0,
+  };
+})();
+
 const thisWeek = {
   week: nextWeek,
+  lineupCheck,
+  playoffOutlook,
   lineup: lineupThisWeek,
   pickups: pickupsThisWeek,
   spend: { defaultLevel: SPEND_DEFAULT, levels: spendLevels },

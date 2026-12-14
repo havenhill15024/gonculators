@@ -212,29 +212,44 @@ if (isMain) {
     process.exit(0);
   }
 
+  // The week ahead plus the two after it (the fantasy playoffs in December),
+  // for the multi-week pickup ranking. One request per week. The injury
+  // report is only meaningful for the week ahead, so only that week saves one.
+  // A failure on a later week is reported and skipped; the week ahead is the
+  // one that must succeed.
+  const horizon = Array.from({ length: 3 }, (_, i) => week + i).filter(w => w <= lastWeek);
   const qs = POSITIONS.map(p => `position%5B%5D=${p}`).join('&');
-  const url = `https://api.sleeper.app/projections/nfl/${season}/${week}?season_type=regular&${qs}`;
-  if (argv.includes('--dry-run')) { console.log(url); process.exit(0); }
+  const urlFor = w => `https://api.sleeper.app/projections/nfl/${season}/${w}?season_type=regular&${qs}`;
+  if (argv.includes('--dry-run')) { horizon.forEach(w => console.log(urlFor(w))); process.exit(0); }
 
-  const res = await fetch(url, { headers: { 'User-Agent': `gonculators-ff/1.0${process.env.CONTACT_EMAIL ? ` (${process.env.CONTACT_EMAIL})` : ''}` } });
-  if (!res.ok) { console.error(`Sleeper answered HTTP ${res.status} for ${url}`); process.exit(1); }
-  const records = await res.json();
-  const { csv, count, byPos } = convert(records);
-  const injuries = injuriesFromSleeper(records);
-
-  const dir = join(root, 'data', 'current_season', 'weeks', `wk${String(week).padStart(2, '0')}`, 'projections');
-  mkdirSync(dir, { recursive: true });
-  // Written beside the target first and renamed, so a crash mid-write never
-  // leaves a half file for the builder to read.
-  const target = join(dir, `sleeper-wk${String(week).padStart(2, '0')}.csv`);
-  writeFileSync(`${target}.tmp`, csv, 'utf8');
-  renameSync(`${target}.tmp`, target);
-  console.log(`Week ${week}: ${count} projected players from Sleeper ${JSON.stringify(byPos)} -> ${target.slice(root.length + 1)}`);
-
-  // Written on every run, even when empty, so a player who has come off the
-  // report loses his label instead of keeping yesterday's.
-  const injPath = join(dir, '..', 'injuries.json');
-  writeFileSync(`${injPath}.tmp`, JSON.stringify({ source: 'sleeper', fetchedAt: new Date().toISOString(), week, players: injuries }, null, 1), 'utf8');
-  renameSync(`${injPath}.tmp`, injPath);
-  console.log(`Week ${week}: ${injuries.length} players on the injury report`);
+  for (const w of horizon) {
+    const isAhead = w === week;
+    try {
+      const res = await fetch(urlFor(w), { headers: { 'User-Agent': `gonculators-ff/1.0${process.env.CONTACT_EMAIL ? ` (${process.env.CONTACT_EMAIL})` : ''}` } });
+      if (!res.ok) throw new Error(`Sleeper answered HTTP ${res.status}`);
+      const records = await res.json();
+      const { csv, count, byPos } = convert(records);
+      const wk = `wk${String(w).padStart(2, '0')}`;
+      const dir = join(root, 'data', 'current_season', 'weeks', wk, 'projections');
+      mkdirSync(dir, { recursive: true });
+      // Written beside the target first and renamed, so a crash mid-write
+      // never leaves a half file for the builder to read.
+      const target = join(dir, `sleeper-${wk}.csv`);
+      writeFileSync(`${target}.tmp`, csv, 'utf8');
+      renameSync(`${target}.tmp`, target);
+      console.log(`Week ${w}: ${count} projected players from Sleeper ${JSON.stringify(byPos)} -> ${target.slice(root.length + 1)}`);
+      if (isAhead) {
+        // Written on every run, even when empty, so a player who has come off
+        // the report loses his label instead of keeping yesterday's.
+        const injuries = injuriesFromSleeper(records);
+        const injPath = join(dir, '..', 'injuries.json');
+        writeFileSync(`${injPath}.tmp`, JSON.stringify({ source: 'sleeper', fetchedAt: new Date().toISOString(), week: w, players: injuries }, null, 1), 'utf8');
+        renameSync(`${injPath}.tmp`, injPath);
+        console.log(`Week ${w}: ${injuries.length} players on the injury report`);
+      }
+    } catch (err) {
+      if (isAhead) { console.error(`Week ${w}: ${err.message}`); process.exit(1); }
+      console.warn(`Week ${w}: skipped (${err.message})`);
+    }
+  }
 }

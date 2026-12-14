@@ -45,8 +45,22 @@ jobs:
           CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
         run: node scripts/fetch_sleeper.mjs
 
+      - name: Fetch the lineup set in MFL
+        continue-on-error: true
+        env:
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+        run: node scripts/fetch_lineup.mjs
+
       - name: Build
         run: node scripts/build_season.mjs
+
+      # Before the data is saved, so the record of what was sent is saved too.
+      # Does nothing until the NTFY_TOPIC secret exists.
+      - name: Send phone alerts
+        continue-on-error: true
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: node scripts/send_alerts.mjs
 
       - name: Save the new data back to the repository
         run: |
