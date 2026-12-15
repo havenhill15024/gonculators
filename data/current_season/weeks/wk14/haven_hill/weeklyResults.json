@@ -1,0 +1,923 @@
+{
+  "version": "1.0",
+  "encoding": "utf-8",
+  "weeklyResults": {
+    "matchup": [
+      {
+        "franchise": [
+          {
+            "isHome": "0",
+            "id": "0008",
+            "nonstarters": "15256,15794,16192,12616,13672,16342,0505,16585,",
+            "spread": "-15.1",
+            "result": "T",
+            "starters": "15698,16593,12626,17527,15287,15802,16680,0518,",
+            "player": [
+              {
+                "id": "15698",
+                "status": "starter"
+              },
+              {
+                "id": "16593",
+                "status": "starter"
+              },
+              {
+                "id": "12626",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "17527"
+              },
+              {
+                "status": "starter",
+                "id": "15287"
+              },
+              {
+                "status": "starter",
+                "id": "15802"
+              },
+              {
+                "status": "starter",
+                "id": "16680"
+              },
+              {
+                "id": "0518",
+                "status": "starter"
+              },
+              {
+                "id": "15256",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "15794"
+              },
+              {
+                "status": "nonstarter",
+                "id": "16192"
+              },
+              {
+                "id": "12616",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "13672"
+              },
+              {
+                "id": "16342",
+                "status": "nonstarter"
+              },
+              {
+                "id": "0505",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "16585"
+              }
+            ]
+          },
+          {
+            "spread": "15.1",
+            "isHome": "1",
+            "id": "0009",
+            "nonstarters": "15708,17104,16581,17045,14102,17066,16584,16778,15712,",
+            "player": [
+              {
+                "id": "16148",
+                "status": "starter"
+              },
+              {
+                "id": "17068",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "15711"
+              },
+              {
+                "id": "15281",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "16788"
+              },
+              {
+                "status": "starter",
+                "id": "14717"
+              },
+              {
+                "id": "0530",
+                "status": "starter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "15708"
+              },
+              {
+                "status": "nonstarter",
+                "id": "17104"
+              },
+              {
+                "status": "nonstarter",
+                "id": "16581"
+              },
+              {
+                "status": "nonstarter",
+                "id": "17045"
+              },
+              {
+                "id": "14102",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "17066"
+              },
+              {
+                "id": "16584",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "16778"
+              },
+              {
+                "status": "nonstarter",
+                "id": "15712"
+              }
+            ],
+            "starters": "16148,17068,15711,15281,16788,14717,0530,",
+            "result": "T"
+          }
+        ],
+        "regularSeason": "1"
+      },
+      {
+        "regularSeason": "1",
+        "franchise": [
+          {
+            "spread": "15.5",
+            "id": "0011",
+            "isHome": "0",
+            "nonstarters": "15329,0511,0526,11150,13133,17475,17512,17511,",
+            "player": [
+              {
+                "id": "16579",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "15715"
+              },
+              {
+                "status": "starter",
+                "id": "17500"
+              },
+              {
+                "id": "16194",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "17498"
+              },
+              {
+                "id": "13772",
+                "status": "starter"
+              },
+              {
+                "id": "17277",
+                "status": "starter"
+              },
+              {
+                "id": "0525",
+                "status": "starter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "15329"
+              },
+              {
+                "id": "0511",
+                "status": "nonstarter"
+              },
+              {
+                "id": "0526",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "11150"
+              },
+              {
+                "status": "nonstarter",
+                "id": "13133"
+              },
+              {
+                "status": "nonstarter",
+                "id": "17475"
+              },
+              {
+                "id": "17512",
+                "status": "nonstarter"
+              },
+              {
+                "id": "17511",
+                "status": "nonstarter"
+              }
+            ],
+            "starters": "16579,15715,17500,16194,17498,13772,17277,0525,",
+            "result": "T"
+          },
+          {
+            "result": "T",
+            "player": [
+              {
+                "status": "starter",
+                "id": "16582"
+              },
+              {
+                "status": "starter",
+                "id": "17042"
+              },
+              {
+                "id": "15259",
+                "status": "starter"
+              },
+              {
+                "id": "17071",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "16185"
+              },
+              {
+                "status": "starter",
+                "id": "16222"
+              },
+              {
+                "id": "11945",
+                "status": "starter"
+              },
+              {
+                "id": "0521",
+                "status": "starter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "17081"
+              },
+              {
+                "id": "13674",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "0515"
+              },
+              {
+                "status": "nonstarter",
+                "id": "11936"
+              },
+              {
+                "status": "nonstarter",
+                "id": "14085"
+              },
+              {
+                "id": "13319",
+                "status": "nonstarter"
+              },
+              {
+                "id": "15779",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "14059"
+              }
+            ],
+            "starters": "16582,17042,15259,17071,16185,16222,11945,0521,",
+            "isHome": "1",
+            "id": "0005",
+            "nonstarters": "17081,13674,0515,11936,14085,13319,15779,14059,",
+            "spread": "-15.5"
+          }
+        ]
+      },
+      {
+        "franchise": [
+          {
+            "id": "0012",
+            "isHome": "0",
+            "nonstarters": "13299,16598,7836,16681,15721,0522,14127,",
+            "spread": "5.4",
+            "result": "T",
+            "player": [
+              {
+                "status": "starter",
+                "id": "14777"
+              },
+              {
+                "status": "starter",
+                "id": "16162"
+              },
+              {
+                "status": "starter",
+                "id": "15261"
+              },
+              {
+                "status": "starter",
+                "id": "15290"
+              },
+              {
+                "id": "16618",
+                "status": "starter"
+              },
+              {
+                "id": "15331",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "13303"
+              },
+              {
+                "status": "starter",
+                "id": "0510"
+              },
+              {
+                "status": "nonstarter",
+                "id": "13299"
+              },
+              {
+                "id": "16598",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "7836"
+              },
+              {
+                "id": "16681",
+                "status": "nonstarter"
+              },
+              {
+                "id": "15721",
+                "status": "nonstarter"
+              },
+              {
+                "id": "0522",
+                "status": "nonstarter"
+              },
+              {
+                "id": "14127",
+                "status": "nonstarter"
+              }
+            ],
+            "starters": "14777,16162,15261,15290,16618,15331,13303,0510,"
+          },
+          {
+            "nonstarters": "14832,17059,13590,13132,16269,0519,16441,17031,",
+            "id": "0006",
+            "isHome": "1",
+            "spread": "-5.4",
+            "result": "T",
+            "player": [
+              {
+                "id": "15237",
+                "status": "starter"
+              },
+              {
+                "id": "14797",
+                "status": "starter"
+              },
+              {
+                "id": "17075",
+                "status": "starter"
+              },
+              {
+                "id": "15282",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "15753"
+              },
+              {
+                "id": "16723",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "14983"
+              },
+              {
+                "id": "0513",
+                "status": "starter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "14832"
+              },
+              {
+                "id": "17059",
+                "status": "nonstarter"
+              },
+              {
+                "id": "13590",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "13132"
+              },
+              {
+                "id": "16269",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "0519"
+              },
+              {
+                "id": "16441",
+                "status": "nonstarter"
+              },
+              {
+                "id": "17031",
+                "status": "nonstarter"
+              }
+            ],
+            "starters": "15237,14797,17075,15282,15753,16723,14983,0513,"
+          }
+        ],
+        "regularSeason": "1"
+      },
+      {
+        "franchise": [
+          {
+            "player": [
+              {
+                "status": "starter",
+                "id": "10700"
+              },
+              {
+                "id": "16596",
+                "status": "starter"
+              },
+              {
+                "id": "17044",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "17599"
+              },
+              {
+                "id": "15754",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "16214"
+              },
+              {
+                "status": "starter",
+                "id": "15368"
+              },
+              {
+                "id": "0532",
+                "status": "starter"
+              },
+              {
+                "id": "0506",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "16626"
+              },
+              {
+                "status": "nonstarter",
+                "id": "16583"
+              },
+              {
+                "status": "nonstarter",
+                "id": "16204"
+              },
+              {
+                "status": "nonstarter",
+                "id": "15972"
+              },
+              {
+                "status": "nonstarter",
+                "id": "16152"
+              },
+              {
+                "status": "nonstarter",
+                "id": "17256"
+              },
+              {
+                "status": "nonstarter",
+                "id": "17472"
+              }
+            ],
+            "starters": "10700,16596,17044,17599,15754,16214,15368,0532,",
+            "result": "T",
+            "spread": "1.6",
+            "nonstarters": "0506,16626,16583,16204,15972,16152,17256,17472,",
+            "id": "0002",
+            "isHome": "0"
+          },
+          {
+            "spread": "-1.6",
+            "isHome": "1",
+            "id": "0003",
+            "nonstarters": "15762,17102,16414,14073,13116,16620,0517,17482,13719,",
+            "starters": "13589,17477,15742,13635,15761,16213,0528,",
+            "player": [
+              {
+                "id": "13589",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "17477"
+              },
+              {
+                "status": "starter",
+                "id": "15742"
+              },
+              {
+                "id": "13635",
+                "status": "starter"
+              },
+              {
+                "id": "15761",
+                "status": "starter"
+              },
+              {
+                "id": "16213",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "0528"
+              },
+              {
+                "status": "nonstarter",
+                "id": "15762"
+              },
+              {
+                "id": "17102",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "16414"
+              },
+              {
+                "status": "nonstarter",
+                "id": "14073"
+              },
+              {
+                "status": "nonstarter",
+                "id": "13116"
+              },
+              {
+                "status": "nonstarter",
+                "id": "16620"
+              },
+              {
+                "status": "nonstarter",
+                "id": "0517"
+              },
+              {
+                "id": "17482",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "13719"
+              }
+            ],
+            "result": "T"
+          }
+        ],
+        "regularSeason": "1"
+      },
+      {
+        "franchise": [
+          {
+            "spread": "-20.2",
+            "nonstarters": "14835,17052,14782,14136,15889,17485,14086,16186,",
+            "isHome": "0",
+            "id": "0004",
+            "player": [
+              {
+                "status": "starter",
+                "id": "12611"
+              },
+              {
+                "id": "14802",
+                "status": "starter"
+              },
+              {
+                "id": "17070",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "15751"
+              },
+              {
+                "status": "starter",
+                "id": "16615"
+              },
+              {
+                "status": "starter",
+                "id": "14138"
+              },
+              {
+                "id": "12860",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "0524"
+              },
+              {
+                "id": "14835",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "17052"
+              },
+              {
+                "id": "14782",
+                "status": "nonstarter"
+              },
+              {
+                "id": "14136",
+                "status": "nonstarter"
+              },
+              {
+                "id": "15889",
+                "status": "nonstarter"
+              },
+              {
+                "id": "17485",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "14086"
+              },
+              {
+                "id": "16186",
+                "status": "nonstarter"
+              }
+            ],
+            "starters": "12611,14802,17070,15751,16615,14138,12860,0524,",
+            "result": "T"
+          },
+          {
+            "player": [
+              {
+                "status": "starter",
+                "id": "17030"
+              },
+              {
+                "status": "starter",
+                "id": "13604"
+              },
+              {
+                "id": "14836",
+                "status": "starter"
+              },
+              {
+                "id": "15789",
+                "status": "starter"
+              },
+              {
+                "id": "15756",
+                "status": "starter"
+              },
+              {
+                "id": "11244",
+                "status": "starter"
+              },
+              {
+                "id": "15979",
+                "status": "starter"
+              },
+              {
+                "id": "0504",
+                "status": "starter"
+              },
+              {
+                "id": "15710",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "9431"
+              },
+              {
+                "status": "nonstarter",
+                "id": "14071"
+              },
+              {
+                "status": "nonstarter",
+                "id": "12186"
+              },
+              {
+                "id": "12676",
+                "status": "nonstarter"
+              },
+              {
+                "id": "0516",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "14833"
+              },
+              {
+                "id": "16809",
+                "status": "nonstarter"
+              }
+            ],
+            "starters": "17030,13604,14836,15789,15756,11244,15979,0504,",
+            "result": "T",
+            "spread": "20.2",
+            "nonstarters": "15710,9431,14071,12186,12676,0516,14833,16809,",
+            "isHome": "1",
+            "id": "0010"
+          }
+        ],
+        "regularSeason": "1"
+      },
+      {
+        "franchise": [
+          {
+            "spread": "9.4",
+            "nonstarters": "14104,12620,16896,0523,16181,16188,16174,0529,",
+            "id": "0007",
+            "isHome": "0",
+            "starters": "17462,15253,13130,16627,16616,17103,12437,0509,",
+            "player": [
+              {
+                "status": "starter",
+                "id": "17462"
+              },
+              {
+                "id": "15253",
+                "status": "starter"
+              },
+              {
+                "id": "13130",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "16627"
+              },
+              {
+                "status": "starter",
+                "id": "16616"
+              },
+              {
+                "id": "17103",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "12437"
+              },
+              {
+                "status": "starter",
+                "id": "0509"
+              },
+              {
+                "id": "14104",
+                "status": "nonstarter"
+              },
+              {
+                "id": "12620",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "16896"
+              },
+              {
+                "id": "0523",
+                "status": "nonstarter"
+              },
+              {
+                "id": "16181",
+                "status": "nonstarter"
+              },
+              {
+                "id": "16188",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "16174"
+              },
+              {
+                "id": "0529",
+                "status": "nonstarter"
+              }
+            ],
+            "result": "T"
+          },
+          {
+            "starters": "16150,16169,16161,16190,17497,16641,14244,0507,",
+            "player": [
+              {
+                "id": "16150",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "16169"
+              },
+              {
+                "id": "16161",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "16190"
+              },
+              {
+                "id": "17497",
+                "status": "starter"
+              },
+              {
+                "status": "starter",
+                "id": "16641"
+              },
+              {
+                "id": "14244",
+                "status": "starter"
+              },
+              {
+                "id": "0507",
+                "status": "starter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "15798"
+              },
+              {
+                "id": "17501",
+                "status": "nonstarter"
+              },
+              {
+                "id": "11222",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "17474"
+              },
+              {
+                "id": "16187",
+                "status": "nonstarter"
+              },
+              {
+                "id": "11671",
+                "status": "nonstarter"
+              },
+              {
+                "status": "nonstarter",
+                "id": "17254"
+              },
+              {
+                "status": "nonstarter",
+                "id": "13595"
+              }
+            ],
+            "result": "T",
+            "spread": "-9.4",
+            "id": "0001",
+            "isHome": "1",
+            "nonstarters": "15798,17501,11222,17474,16187,11671,17254,13595,"
+          }
+        ],
+        "regularSeason": "1"
+      }
+    ],
+    "week": "14"
+  }
+}
