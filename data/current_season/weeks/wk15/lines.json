@@ -996,7 +996,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $244",
-              "numberAvailable": 1167,
+              "numberAvailable": 1141,
               "links": [
                 {
                   "href": "https://www.vividseats.com/los-angeles-chargers-tickets-inglewood-sofi-stadium-3-7-2026/production/6491372?wsUser=717"
@@ -1082,7 +1082,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+469",
+                    "odds": "+441",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1114,7 +1114,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-640",
+                    "odds": "-591",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1151,7 +1151,7 @@
                 "home": {
                   "close": {
                     "line": "+10.5",
-                    "odds": "-106",
+                    "odds": "-110",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1185,7 +1185,7 @@
                 "away": {
                   "close": {
                     "line": "-10.5",
-                    "odds": "-114",
+                    "odds": "-109",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1347,8 +1347,8 @@
       ],
       "weather": {
         "displayValue": "Mostly clear",
-        "temperature": 68,
-        "highTemperature": 68,
+        "temperature": 69,
+        "highTemperature": 69,
         "conditionId": "34",
         "link": {
           "language": "en-US",
@@ -2076,8 +2076,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $53",
-              "numberAvailable": 2523,
+              "summary": "Tickets as low as $55",
+              "numberAvailable": 2480,
               "links": [
                 {
                   "href": "https://www.vividseats.com/philadelphia-eagles-tickets-philadelphia-lincoln-financial-field-3-5-2027/production/6494988?wsUser=717"
@@ -2162,7 +2162,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+480",
+                    "odds": "+484",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2194,7 +2194,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-660",
+                    "odds": "-670",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2427,8 +2427,8 @@
       ],
       "weather": {
         "displayValue": "Partly cloudy",
-        "temperature": 41,
-        "highTemperature": 41,
+        "temperature": 39,
+        "highTemperature": 39,
         "conditionId": "35",
         "link": {
           "language": "en-US",
@@ -3156,8 +3156,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $354",
-              "numberAvailable": 1756,
+              "summary": "Tickets as low as $359",
+              "numberAvailable": 1698,
               "links": [
                 {
                   "href": "https://www.vividseats.com/buffalo-bills-tickets-orchard-park-highmark-stadium-3-7-2026/production/6488375?wsUser=717"
@@ -3242,7 +3242,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-158",
+                    "odds": "-154",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3274,7 +3274,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+134",
+                    "odds": "+130",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3311,7 +3311,7 @@
                 "home": {
                   "close": {
                     "line": "-3",
-                    "odds": "-106",
+                    "odds": "-104",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3345,7 +3345,7 @@
                 "away": {
                   "close": {
                     "line": "+3",
-                    "odds": "-113",
+                    "odds": "-115",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3383,7 +3383,7 @@
                 "over": {
                   "close": {
                     "line": "o56.5",
-                    "odds": "-112",
+                    "odds": "-117",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3417,7 +3417,7 @@
                 "under": {
                   "close": {
                     "line": "u56.5",
-                    "odds": "-107",
+                    "odds": "-102",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -4236,8 +4236,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $131",
-              "numberAvailable": 1594,
+              "summary": "Tickets as low as $142",
+              "numberAvailable": 1596,
               "links": [
                 {
                   "href": "https://www.vividseats.com/green-bay-packers-tickets-green-bay-lambeau-field-3-7-2026/production/6489958?wsUser=717"
@@ -4322,7 +4322,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-930",
+                    "odds": "-890",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -4354,7 +4354,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+620",
+                    "odds": "+610",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -4586,10 +4586,10 @@
         }
       ],
       "weather": {
-        "displayValue": "Mostly cloudy",
+        "displayValue": "Intermittent clouds",
         "temperature": 40,
         "highTemperature": 40,
-        "conditionId": "6",
+        "conditionId": "4",
         "link": {
           "language": "en-US",
           "rel": [
@@ -5317,7 +5317,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $15",
-              "numberAvailable": 1936,
+              "numberAvailable": 1957,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tennessee-titans-tickets-nashville-nissan-stadium-3-2-2027/production/6493539?wsUser=717"
@@ -5369,7 +5369,7 @@
                 ]
               },
               "details": "TEN -1.5",
-              "overUnder": 48.5,
+              "overUnder": 47.5,
               "spread": -1.5,
               "awayTeamOdds": {
                 "favorite": false,
@@ -5542,8 +5542,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o48.5",
-                    "odds": "-104",
+                    "line": "o47.5",
+                    "odds": "-115",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -5551,7 +5551,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118230%3Foutcomes%3D0OU84695673O4850_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118230%3Foutcomes%3D0OU84695673O4750_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -5564,7 +5564,7 @@
                           "gameId": 401873131,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:48.5"
+                          "betDetails": "Over:47.5"
                         }
                       }
                     }
@@ -5576,8 +5576,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u48.5",
-                    "odds": "-115",
+                    "line": "u47.5",
+                    "odds": "-104",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -5585,7 +5585,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118230%3Foutcomes%3D0OU84695673U4850_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118230%3Foutcomes%3D0OU84695673U4750_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -5598,7 +5598,7 @@
                           "gameId": 401873131,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:48.5"
+                          "betDetails": "Under:47.5"
                         }
                       }
                     }
@@ -5666,10 +5666,10 @@
         }
       ],
       "weather": {
-        "displayValue": "Mostly sunny",
+        "displayValue": "Sunny",
         "temperature": 54,
         "highTemperature": 54,
-        "conditionId": "2",
+        "conditionId": "1",
         "link": {
           "language": "en-US",
           "rel": [
@@ -6397,7 +6397,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $103",
-              "numberAvailable": 3418,
+              "numberAvailable": 3404,
               "links": [
                 {
                   "href": "https://www.vividseats.com/new-york-giants-tickets-east-rutherford-metlife-stadium-3-5-2027/production/6494180?wsUser=717"
@@ -6482,7 +6482,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-151",
+                    "odds": "-150",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -6551,7 +6551,7 @@
                 "home": {
                   "close": {
                     "line": "-3",
-                    "odds": "+100",
+                    "odds": "+101",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -6585,7 +6585,7 @@
                 "away": {
                   "close": {
                     "line": "+3",
-                    "odds": "-120",
+                    "odds": "-121",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -6747,8 +6747,8 @@
       ],
       "weather": {
         "displayValue": "Intermittent clouds",
-        "temperature": 45,
-        "highTemperature": 45,
+        "temperature": 43,
+        "highTemperature": 43,
         "conditionId": "4",
         "link": {
           "language": "en-US",
@@ -7476,8 +7476,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $99",
-              "numberAvailable": 2138,
+              "summary": "Tickets as low as $91",
+              "numberAvailable": 2107,
               "links": [
                 {
                   "href": "https://www.vividseats.com/pittsburgh-steelers-tickets-pittsburgh-acrisure-stadium-3-1-2027/production/6495077?wsUser=717"
@@ -7529,7 +7529,7 @@
                 ]
               },
               "details": "PIT -2.5",
-              "overUnder": 38.5,
+              "overUnder": 39.5,
               "spread": -2.5,
               "awayTeamOdds": {
                 "favorite": false,
@@ -7562,7 +7562,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-136",
+                    "odds": "-138",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -7594,7 +7594,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+115",
+                    "odds": "+116",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -7702,8 +7702,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o38.5",
-                    "odds": "-116",
+                    "line": "o39.5",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -7711,7 +7711,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118049%3Foutcomes%3D0OU84695482O3850_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118049%3Foutcomes%3D0OU84695482O3950_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -7724,7 +7724,7 @@
                           "gameId": 401873128,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:38.5"
+                          "betDetails": "Over:39.5"
                         }
                       }
                     }
@@ -7736,8 +7736,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u38.5",
-                    "odds": "-103",
+                    "line": "u39.5",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -7745,7 +7745,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118049%3Foutcomes%3D0OU84695482U3850_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118049%3Foutcomes%3D0OU84695482U3950_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -7758,7 +7758,7 @@
                           "gameId": 401873128,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:38.5"
+                          "betDetails": "Under:39.5"
                         }
                       }
                     }
@@ -7826,10 +7826,10 @@
         }
       ],
       "weather": {
-        "displayValue": "Mostly cloudy",
+        "displayValue": "Showers",
         "temperature": 43,
         "highTemperature": 43,
-        "conditionId": "6",
+        "conditionId": "12",
         "link": {
           "language": "en-US",
           "rel": [
@@ -8557,7 +8557,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $36",
-              "numberAvailable": 5050,
+              "numberAvailable": 5006,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tampa-bay-buccaneers-tickets-tampa-raymond-james-stadium-3-8-2027/production/6496283?wsUser=717"
@@ -8642,7 +8642,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-305",
+                    "odds": "-301",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -8674,7 +8674,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+248",
+                    "odds": "+245",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -8907,8 +8907,8 @@
       ],
       "weather": {
         "displayValue": "Intermittent clouds",
-        "temperature": 60,
-        "highTemperature": 60,
+        "temperature": 59,
+        "highTemperature": 59,
         "conditionId": "4",
         "link": {
           "language": "en-US",
@@ -9636,8 +9636,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $75",
-              "numberAvailable": 3882,
+              "summary": "Tickets as low as $74",
+              "numberAvailable": 3790,
               "links": [
                 {
                   "href": "https://www.vividseats.com/washington-commanders-tickets-landover-northwest-stadium-3-8-2026/production/6493330?wsUser=717"
@@ -9722,7 +9722,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-238",
+                    "odds": "-247",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -9754,7 +9754,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+197",
+                    "odds": "+204",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -9987,8 +9987,8 @@
       ],
       "weather": {
         "displayValue": "Partly sunny",
-        "temperature": 46,
-        "highTemperature": 46,
+        "temperature": 47,
+        "highTemperature": 47,
         "conditionId": "3",
         "link": {
           "language": "en-US",
@@ -10716,8 +10716,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $97",
-              "numberAvailable": 2738,
+              "summary": "Tickets as low as $95",
+              "numberAvailable": 2730,
               "links": [
                 {
                   "href": "https://www.vividseats.com/carolina-panthers-tickets-charlotte-bank-of-america-stadium-3-7-2026/production/6488725?wsUser=717"
@@ -10802,7 +10802,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+164",
+                    "odds": "+166",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -10834,7 +10834,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-196",
+                    "odds": "-198",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -11797,7 +11797,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $43",
-              "numberAvailable": 3486,
+              "numberAvailable": 3454,
               "links": [
                 {
                   "href": "https://www.vividseats.com/houston-texans-tickets-houston-nrg-stadium-3-2-2026/production/6490002?wsUser=717"
@@ -11848,9 +11848,9 @@
                   }
                 ]
               },
-              "details": "HOU -3.5",
+              "details": "HOU -3",
               "overUnder": 42.5,
-              "spread": -3.5,
+              "spread": -3,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -11882,7 +11882,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-183",
+                    "odds": "-170",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -11914,7 +11914,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+154",
+                    "odds": "+143",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -11950,8 +11950,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-3.5",
-                    "odds": "+100",
+                    "line": "-3",
+                    "odds": "-118",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -11959,7 +11959,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118015%3Foutcomes%3D0HC84695448N350_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118015%3Foutcomes%3D0HC84695448N300_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -11972,7 +11972,7 @@
                           "gameId": 401873132,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:HOU-3.5"
+                          "betDetails": "Spread:HOU-3"
                         }
                       }
                     }
@@ -11984,8 +11984,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+3.5",
-                    "odds": "-120",
+                    "line": "+3",
+                    "odds": "-101",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -11993,7 +11993,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118015%3Foutcomes%3D0HC84695448P350_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118015%3Foutcomes%3D0HC84695448P300_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -12006,7 +12006,7 @@
                           "gameId": 401873132,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:JAX+3.5"
+                          "betDetails": "Spread:JAX+3"
                         }
                       }
                     }
@@ -12023,7 +12023,7 @@
                 "over": {
                   "close": {
                     "line": "o42.5",
-                    "odds": "-114",
+                    "odds": "-109",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -12057,7 +12057,7 @@
                 "under": {
                   "close": {
                     "line": "u42.5",
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -12147,8 +12147,8 @@
       ],
       "weather": {
         "displayValue": "Intermittent clouds",
-        "temperature": 65,
-        "highTemperature": 65,
+        "temperature": 62,
+        "highTemperature": 62,
         "conditionId": "4",
         "link": {
           "language": "en-US",
@@ -12875,8 +12875,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $26",
-              "numberAvailable": 4808,
+              "summary": "Tickets as low as $25",
+              "numberAvailable": 4798,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arizona-cardinals-tickets-glendale-state-farm-stadium-3-6-2026/production/6487016?wsUser=717"
@@ -12961,7 +12961,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+188",
+                    "odds": "+182",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -12993,7 +12993,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-226",
+                    "odds": "-219",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -13955,8 +13955,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $197",
-              "numberAvailable": 2255,
+              "summary": "Tickets as low as $199",
+              "numberAvailable": 2216,
               "links": [
                 {
                   "href": "https://www.vividseats.com/las-vegas-raiders-tickets-las-vegas-allegiant-stadium-3-1-2026/production/6491177?wsUser=717"
@@ -14007,9 +14007,9 @@
                   }
                 ]
               },
-              "details": "DEN -6.5",
+              "details": "DEN -7",
               "overUnder": 45.5,
-              "spread": 6.5,
+              "spread": 7,
               "awayTeamOdds": {
                 "favorite": true,
                 "underdog": false,
@@ -14041,7 +14041,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+230",
+                    "odds": "+262",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14073,7 +14073,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-281",
+                    "odds": "-324",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14109,8 +14109,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "+6.5",
-                    "odds": "-109",
+                    "line": "+7",
+                    "odds": "-111",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14118,7 +14118,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118240%3Foutcomes%3D0HC84695683P650_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118240%3Foutcomes%3D0HC84695683P700_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -14131,7 +14131,7 @@
                           "gameId": 401873137,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:LV+6.5"
+                          "betDetails": "Spread:LV+7"
                         }
                       }
                     }
@@ -14143,8 +14143,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "-6.5",
-                    "odds": "-110",
+                    "line": "-7",
+                    "odds": "-108",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14152,7 +14152,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118240%3Foutcomes%3D0HC84695683N650_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118240%3Foutcomes%3D0HC84695683N700_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -14165,7 +14165,7 @@
                           "gameId": 401873137,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:DEN-6.5"
+                          "betDetails": "Spread:DEN-7"
                         }
                       }
                     }
@@ -14182,7 +14182,7 @@
                 "over": {
                   "close": {
                     "line": "o45.5",
-                    "odds": "-103",
+                    "odds": "-106",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14216,7 +14216,7 @@
                 "under": {
                   "close": {
                     "line": "u45.5",
-                    "odds": "-116",
+                    "odds": "-113",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14306,8 +14306,8 @@
       ],
       "weather": {
         "displayValue": "Mostly sunny",
-        "temperature": 61,
-        "highTemperature": 61,
+        "temperature": 62,
+        "highTemperature": 62,
         "conditionId": "2",
         "link": {
           "language": "en-US",
@@ -15036,7 +15036,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $179",
-              "numberAvailable": 3509,
+              "numberAvailable": 3513,
               "links": [
                 {
                   "href": "https://www.vividseats.com/los-angeles-rams-tickets-inglewood-sofi-stadium-3-4-2026/production/6491606?wsUser=717"
@@ -15121,7 +15121,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-199",
+                    "odds": "-183",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -15153,7 +15153,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+167",
+                    "odds": "+154",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -15190,7 +15190,7 @@
                 "home": {
                   "close": {
                     "line": "-3.5",
-                    "odds": "-109",
+                    "odds": "-102",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -15224,7 +15224,7 @@
                 "away": {
                   "close": {
                     "line": "+3.5",
-                    "odds": "-110",
+                    "odds": "-117",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -15385,10 +15385,10 @@
         }
       ],
       "weather": {
-        "displayValue": "Mostly sunny",
+        "displayValue": "Intermittent clouds",
         "temperature": 72,
         "highTemperature": 72,
-        "conditionId": "2",
+        "conditionId": "4",
         "link": {
           "language": "en-US",
           "rel": [
@@ -15817,24 +15817,6 @@
                 "current": 99
               },
               "statistics": [],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "10-3"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "7-1"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "3-2"
-                }
-              ],
               "leaders": [
                 {
                   "name": "passingLeader",
@@ -15955,6 +15937,24 @@
                       }
                     }
                   ]
+                }
+              ],
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Any",
+                  "type": "total",
+                  "summary": "10-3"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "7-1"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "3-2"
                 }
               ]
             }
@@ -16115,8 +16115,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $182",
-              "numberAvailable": 4372,
+              "summary": "Tickets as low as $173",
+              "numberAvailable": 4339,
               "links": [
                 {
                   "href": "https://www.vividseats.com/minnesota-vikings-tickets-minneapolis-us-bank-stadium-3-6-2027/production/6492310?wsUser=717"
@@ -16201,7 +16201,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-215",
+                    "odds": "-200",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -16233,7 +16233,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+179",
+                    "odds": "+168",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -16270,7 +16270,7 @@
                 "home": {
                   "close": {
                     "line": "-4.5",
-                    "odds": "-112",
+                    "odds": "-103",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -16304,7 +16304,7 @@
                 "away": {
                   "close": {
                     "line": "+4.5",
-                    "odds": "-107",
+                    "odds": "-116",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -17196,8 +17196,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $127",
-              "numberAvailable": 5164,
+              "summary": "Tickets as low as $118",
+              "numberAvailable": 5097,
               "links": [
                 {
                   "href": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-5-2026/production/6491112?wsUser=717"
@@ -17268,7 +17268,7 @@
                 ]
               },
               "details": "KC -10.5",
-              "overUnder": 38.5,
+              "overUnder": 37.5,
               "spread": -10.5,
               "awayTeamOdds": {
                 "favorite": false,
@@ -17301,7 +17301,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-600",
+                    "odds": "-577",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -17333,7 +17333,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+447",
+                    "odds": "+432",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -17441,8 +17441,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o38.5",
-                    "odds": "-112",
+                    "line": "o37.5",
+                    "odds": "-110",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -17450,7 +17450,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0OU84695700O3850_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0OU84695700O3750_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -17463,7 +17463,7 @@
                           "gameId": 401873139,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:38.5"
+                          "betDetails": "Over:37.5"
                         }
                       }
                     }
@@ -17475,8 +17475,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u38.5",
-                    "odds": "-107",
+                    "line": "u37.5",
+                    "odds": "-110",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -17484,7 +17484,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0OU84695700U3850_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0OU84695700U3750_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -17497,7 +17497,7 @@
                           "gameId": 401873139,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:38.5"
+                          "betDetails": "Under:37.5"
                         }
                       }
                     }
@@ -17566,8 +17566,8 @@
       ],
       "weather": {
         "displayValue": "Intermittent clouds",
-        "temperature": 51,
-        "highTemperature": 51,
+        "temperature": 55,
+        "highTemperature": 55,
         "conditionId": "36",
         "link": {
           "language": "en-US",
