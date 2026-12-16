@@ -1,0 +1,28 @@
+{
+  "about": "Hand corrections for news Sleeper has not caught up with. Each entry applies only to the weeks it lists. See src/season/overrides.mjs.",
+  "players": [
+    {
+      "name": "Bucky Irving",
+      "team": "TB",
+      "weeks": [
+        15,
+        16,
+        17
+      ],
+      "zero": true,
+      "reason": "Posted an apparent retirement announcement Dec. 16; not expected to play"
+    },
+    {
+      "name": "Sean Tucker",
+      "team": "TB",
+      "weeks": [
+        15,
+        16,
+        17
+      ],
+      "copyFrom": "Bucky Irving",
+      "scale": 0.91,
+      "reason": "Takes over as Tampa's lead back with Irving gone and Gainwell on IR; projected at about 17 Haven Hill points"
+    }
+  ]
+}

@@ -72,7 +72,10 @@ export function alertsDue(season, state = {}, { defaultLevel = 2, pageUrl = '' }
     if (key !== state.pickupKey) {
       const lines = picks.map(p => {
         const room = p.roomVia?.player ? ` (make room: ${p.roomVia.healthy ? 'park' : 'move'} ${p.roomVia.player.name} on IR)` : '';
-        return `Add ${p.add.name}, ${p.add.position} ${p.add.team}: about +${p.gain.toFixed(1)} over ${p.replaces?.name ?? 'your starter'}${room}`;
+        const what = p.how === 'bench'
+          ? `bench upgrade, about +${p.gain.toFixed(1)} over ${p.replaces?.name ?? 'your weakest player'}`
+          : `about +${p.gain.toFixed(1)} to your lineup${p.replaces ? ` (${p.replaces.name} sits)` : ''}`;
+        return `Add ${p.add.name}, ${p.add.position} ${p.add.team}: ${what}${room}`;
       });
       out.push({
         kind: 'pickup',

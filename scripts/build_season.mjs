@@ -46,6 +46,7 @@ import { byeOutlook, byeTrouble, coversBye } from '../src/season/byes.mjs';
 import { parseMatchups, matchupFor } from '../src/season/matchup.mjs';
 import { rosterDiff, describeMoves, latestSnapshot } from '../src/season/transactions.mjs';
 import { optimalLineup } from '../src/season/lineup.mjs';
+import { loadOverrides, applyOverrides } from '../src/season/overrides.mjs';
 
 const fs = { readFileSync, readdirSync };
 const here = dirname(fileURLToPath(import.meta.url));
@@ -433,6 +434,20 @@ const projectionCandidates = [
 ].filter(looksLikeProjectionCsv).sort();
 
 const projectionPath = projectionCandidates[0] ?? null;
+
+// Hand corrections for news the projection source has not caught up with
+// (src/season/overrides.mjs). Applied to every week's CSV before scoring.
+const projectionOverrides = (() => {
+  try { return loadOverrides(join(root, 'data', 'projection_overrides.json')); }
+  catch (err) { warnings.push(`projection_overrides.json could not be read: ${err.message}`); return []; }
+})();
+const overridesApplied = [];
+const withOverrides = (csvText, week) => {
+  const r = applyOverrides(csvText, week, projectionOverrides);
+  overridesApplied.push(...r.applied);
+  for (const a of r.applied.filter(x => !x.ok)) warnings.push(`Override for ${a.name} (week ${a.week}): ${a.note}`);
+  return r.csvText;
+};
 const projectionFiles = projectionCandidates.map(f => f.slice(weekDir.length + 1));
 if (projectionPath && !projectionPath.startsWith(projectionDir)) {
   warnings.push(`Projections were read from the week folder rather than its projections/ subfolder (${projectionFiles[0]}). That works, but projections/ keeps the folder tidy.`);
@@ -514,7 +529,7 @@ const matchups = (() => {
 const projection = (() => {
   if (!projectionPath) return null;
   try {
-    const csvText = readFileSync(projectionPath, 'utf8');
+    const csvText = withOverrides(readFileSync(projectionPath, 'utf8'), nextWeek);
     const paramsPath = join(root, 'data', 'current_season', 'bonus_model_params.json');
     const bonusParams = existsSync(paramsPath) ? JSON.parse(readFileSync(paramsPath, 'utf8')) : null;
     const playersDoc = ref.players?.doc ?? null;
@@ -1178,6 +1193,31 @@ const weakestAt = (() => {
   return m;
 })();
 
+// What a free agent adds to this week's BEST lineup, solved whole. Comparing
+// position by position misses the flex: a running back who does not beat the
+// starting RB can still move him to flex and push out the weakest receiver.
+// Found 2026-12-16 with Sean Tucker, who the position-by-position margin
+// filed as a bench add while he was actually +2.6 to the lineup. The man who
+// drops out of the lineup is the one he "replaces".
+const lineupPool = lineupThisWeek
+  ? [...lineupThisWeek.starters.filter(s => s.playerId), ...lineupThisWeek.bench]
+      .map(p => ({ playerId: String(p.playerId), name: p.name, position: p.position, projected: p.projected }))
+  : [];
+const lineupGainCache = new Map();
+const lineupGain = c => {
+  if (!lineupThisWeek || c.projected == null) return null;
+  if (lineupGainCache.has(c.playerId)) return lineupGainCache.get(c.playerId);
+  const me = { playerId: String(c.playerId), name: c.name, position: c.position, projected: c.projected };
+  const best = optimalLineup([...lineupPool, me], config.roster?.starters ?? []);
+  const before = new Set(lineupThisWeek.starters.filter(s => s.playerId).map(s => String(s.playerId)));
+  const after = new Set(best.lineup.filter(l => l.player).map(l => String(l.player.playerId)));
+  const droppedId = [...before].find(id => !after.has(id));
+  const dropped = droppedId ? lineupPool.find(p => p.playerId === droppedId) : null;
+  const r = { gain: best.total - lineupThisWeek.total, dropped };
+  lineupGainCache.set(c.playerId, r);
+  return r;
+};
+
 const pickupsAt = ({ startBar, depthBar, max }) => {
   if (!waivers?.board) return { pickups: [], stash: null };
   const qualifies = c => {
@@ -1188,23 +1228,28 @@ const pickupsAt = ({ startBar, depthBar, max }) => {
     // (The Nov. 24 bye-coverage flaw, which the board's 'gap' route would
     // otherwise reintroduce here.)
     if (c.fillsEmptySlot) return 'gap';
-    if (c.margin > startBar && c.displaces) return 'start';
+    const g = lineupGain(c);
+    if (g ? g.gain > startBar : (c.margin > startBar && c.displaces)) return 'start';
     const floor = weakestAt.get(c.position);
     if (floor && c.projected - floor.projected > depthBar) return 'bench';
     return null;
   };
-  const keyOf = (c, how) => how === 'bench' ? `bench:${c.position}` : (c.displaces?.name ?? c.wouldBeat?.name ?? `slot:${c.position}`);
+  const keyOf = (c, how) => how === 'bench' ? `bench:${c.position}` : (lineupGain(c)?.dropped?.name ?? c.displaces?.name ?? `slot:${c.position}`);
   const scored = waivers.board
     .map(c => ({ c, how: qualifies(c) }))
     .filter(x => x.how)
     .sort((a, b) =>
       (a.how === 'gap' ? 0 : 1) - (b.how === 'gap' ? 0 : 1)
       || (a.how === 'bench' ? 1 : 0) - (b.how === 'bench' ? 1 : 0)
-      || b.c.margin - a.c.margin
+      || (lineupGain(b.c)?.gain ?? b.c.margin) - (lineupGain(a.c)?.gain ?? a.c.margin)
       || b.c.projected - a.c.projected);
   const used = new Set();
   const out = [];
   let stash = null;
+  // The IR room goes to the first pickup that is not a kicker or defence. A
+  // defence-for-defence swap is a straight swap; nobody keeps a spare
+  // defence, so parking the old one on IR would waste the slot.
+  let irUsed = false;
   for (const { c, how } of scored) {
     if (out.length >= max) break;
     const key = keyOf(c, how);
@@ -1215,7 +1260,8 @@ const pickupsAt = ({ startBar, depthBar, max }) => {
       .slice(0, 2).map(o => ({ name: o.c.name, team: o.c.team, projected: Number(o.c.projected.toFixed(2)) }));
 
     // The first pickup can use an open IR slot instead of a cut.
-    const viaIr = out.length === 0 && ['place', 'open'].includes(irPlan?.suggestion?.action);
+    const viaIr = !irUsed && !['K', 'DEF'].includes(c.position) && ['place', 'open'].includes(irPlan?.suggestion?.action);
+    if (viaIr) irUsed = true;
     // Strategic stash (Chris, 2026-12-12): with the slot open and nobody
     // hurt, park a healthy player who will not start this week instead of
     // cutting anyone. First choice is the starter this pickup bumps, who
@@ -1225,8 +1271,9 @@ const pickupsAt = ({ startBar, depthBar, max }) => {
       room = { action: 'place', player: irPlan.suggestion.place, healthy: false };
     } else if (viaIr) {
       const bench = lineupThisWeek?.bench ?? [];
-      const bumped = how === 'start' && c.displaces?.name
-        ? (lineupThisWeek?.starters ?? []).find(st => st.name === c.displaces.name) : null;
+      const droppedName = lineupGain(c)?.dropped?.name ?? c.displaces?.name;
+      const bumped = how === 'start' && droppedName
+        ? (lineupThisWeek?.starters ?? []).find(st => st.name === droppedName) : null;
       const pick = bumped?.playerId ? bumped : [...bench].sort((a, b) => a.projected - b.projected)[0];
       if (pick) {
         stash = {
@@ -1247,8 +1294,13 @@ const pickupsAt = ({ startBar, depthBar, max }) => {
       add: { playerId: c.playerId, name: c.name, position: c.position, team: c.team, projected: Number(c.projected.toFixed(2)), injury: injuryOf(c.playerId) },
       replaces: how === 'bench'
         ? (floor ? { name: floor.name, projected: Number(floor.projected.toFixed(2)) } : null)
-        : (c.displaces ? { name: c.displaces.name, projected: Number(c.displaces.projected.toFixed(2)) } : null),
-      gain: Number((how === 'bench' && floor ? c.projected - floor.projected : c.margin).toFixed(2)),
+        : (lineupGain(c)?.dropped
+            ? { name: lineupGain(c).dropped.name, projected: Number(lineupGain(c).dropped.projected.toFixed(2)) }
+            : c.displaces ? { name: c.displaces.name, projected: Number(c.displaces.projected.toFixed(2)) } : null),
+      // For a starter: what the whole lineup gains. For a bench add: how far he
+      // projects above the weakest player at his position.
+      gain: Number((how === 'bench' && floor ? c.projected - floor.projected : (lineupGain(c)?.gain ?? c.margin)).toFixed(2)),
+      reshuffle: how === 'start' && lineupGain(c)?.dropped && lineupGain(c).dropped.position !== c.position,
       coversBye: (c.coversBye ?? []).map(b => b.week),
       alternatives,
     });
@@ -1297,7 +1349,7 @@ const playoffOutlook = (() => {
       const dir = join(weeksRoot, `wk${String(w).padStart(2, '0')}`, 'projections');
       const file = existsSync(dir) ? readdirSync(dir).filter(f => f.endsWith('.csv')).sort()[0] : null;
       if (!file) continue;
-      try { proj = projectWeek({ csvText: readFileSync(join(dir, file), 'utf8'), playersDoc: ref.players.doc, config, bonusParams, vegas: null }); }
+      try { proj = projectWeek({ csvText: withOverrides(readFileSync(join(dir, file), 'utf8'), w), playersDoc: ref.players.doc, config, bonusParams, vegas: null }); }
       catch (err) { warnings.push(`Week ${w} projections could not be read: ${err.message}`); continue; }
     }
     const pts = new Map(proj.players.map(p => [String(p.playerId), p.projected]));
@@ -1492,6 +1544,7 @@ const thisWeek = {
   week: nextWeek,
   lineupCheck,
   playoffOutlook,
+  overrides: overridesApplied.filter(a => a.ok && a.week === nextWeek).map(a => ({ name: a.name, note: a.note })),
   waiverRuns,
   lineup: lineupThisWeek,
   pickups: pickupsThisWeek,
