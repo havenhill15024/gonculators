@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T16:27:25.293Z",
+  "generated": "2026-12-16T16:31:46.753Z",
   "hasMoneyModel": false,
   "positions": [
     "QB",
@@ -4062,7 +4062,7 @@
     "week": 15,
     "lineupCheck": {
       "available": true,
-      "fetchedAt": "2026-12-16T16:27:24.373Z",
+      "fetchedAt": "2026-12-16T16:31:46.432Z",
       "lockedCount": 0,
       "changes": [],
       "gain": 0,
@@ -4103,6 +4103,31 @@
                   "projected": 8.38
                 }
               ]
+            },
+            {
+              "playerId": "16166",
+              "name": "Sean Tucker",
+              "position": "RB",
+              "team": "TB",
+              "injury": null,
+              "total": 3.18,
+              "byWeek": [
+                {
+                  "week": 15,
+                  "gain": 3.18,
+                  "projected": 17.33
+                },
+                {
+                  "week": 16,
+                  "gain": 0,
+                  "projected": 14.73
+                },
+                {
+                  "week": 17,
+                  "gain": 0,
+                  "projected": 13.71
+                }
+              ]
             }
           ]
         },
@@ -4133,6 +4158,31 @@
                   "projected": 8.38
                 }
               ]
+            },
+            {
+              "playerId": "16166",
+              "name": "Sean Tucker",
+              "position": "RB",
+              "team": "TB",
+              "injury": null,
+              "total": 3.18,
+              "byWeek": [
+                {
+                  "week": 15,
+                  "gain": 3.18,
+                  "projected": 17.33
+                },
+                {
+                  "week": 16,
+                  "gain": 0,
+                  "projected": 14.73
+                },
+                {
+                  "week": 17,
+                  "gain": 0,
+                  "projected": 13.71
+                }
+              ]
             }
           ]
         },
@@ -4150,6 +4200,16 @@
         }
       ]
     },
+    "overrides": [
+      {
+        "name": "Bucky Irving",
+        "note": "Posted an apparent retirement announcement Dec. 16; not expected to play"
+      },
+      {
+        "name": "Sean Tucker",
+        "note": "Takes over as Tampa's lead back with Irving gone and Gainwell on IR; projected at about 17 Haven Hill points"
+      }
+    ],
     "waiverRuns": {
       "runs": [
         {
@@ -4167,7 +4227,7 @@
       }
     },
     "lineup": {
-      "total": 129.234,
+      "total": 129.284,
       "unfilled": [],
       "starters": [
         {
@@ -4176,7 +4236,7 @@
           "name": "Jordan Love",
           "position": "QB",
           "team": "GB",
-          "projected": 29.91,
+          "projected": 29.96,
           "injury": null,
           "closeCall": null
         },
@@ -4331,18 +4391,7 @@
     "pickups": [
       {
         "how": "start",
-        "roomVia": {
-          "action": "stash",
-          "player": {
-            "playerId": "0524",
-            "name": "Minnesota Vikings",
-            "position": "DEF",
-            "team": "MIN",
-            "projected": 11.39,
-            "injury": null
-          },
-          "healthy": true
-        },
+        "roomVia": null,
         "add": {
           "playerId": "0512",
           "name": "Kansas City Chiefs",
@@ -4356,6 +4405,38 @@
           "projected": 11.39
         },
         "gain": 3.41,
+        "reshuffle": false,
+        "coversBye": [],
+        "alternatives": []
+      },
+      {
+        "how": "start",
+        "roomVia": {
+          "action": "stash",
+          "player": {
+            "playerId": "16615",
+            "name": "Malik Nabers",
+            "position": "WR",
+            "team": "NYG",
+            "projected": 14.15,
+            "injury": null
+          },
+          "healthy": true
+        },
+        "add": {
+          "playerId": "16166",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
+          "projected": 17.33,
+          "injury": null
+        },
+        "replaces": {
+          "name": "Malik Nabers",
+          "projected": 14.15
+        },
+        "gain": 3.18,
+        "reshuffle": true,
         "coversBye": [],
         "alternatives": []
       }
@@ -4372,18 +4453,7 @@
           "pickups": [
             {
               "how": "start",
-              "roomVia": {
-                "action": "stash",
-                "player": {
-                  "playerId": "0524",
-                  "name": "Minnesota Vikings",
-                  "position": "DEF",
-                  "team": "MIN",
-                  "projected": 11.39,
-                  "injury": null
-                },
-                "healthy": true
-              },
+              "roomVia": null,
               "add": {
                 "playerId": "0512",
                 "name": "Kansas City Chiefs",
@@ -4397,6 +4467,38 @@
                 "projected": 11.39
               },
               "gain": 3.41,
+              "reshuffle": false,
+              "coversBye": [],
+              "alternatives": []
+            },
+            {
+              "how": "start",
+              "roomVia": {
+                "action": "stash",
+                "player": {
+                  "playerId": "16615",
+                  "name": "Malik Nabers",
+                  "position": "WR",
+                  "team": "NYG",
+                  "projected": 14.15,
+                  "injury": null
+                },
+                "healthy": true
+              },
+              "add": {
+                "playerId": "16166",
+                "name": "Sean Tucker",
+                "position": "RB",
+                "team": "TB",
+                "projected": 17.33,
+                "injury": null
+              },
+              "replaces": {
+                "name": "Malik Nabers",
+                "projected": 14.15
+              },
+              "gain": 3.18,
+              "reshuffle": true,
               "coversBye": [],
               "alternatives": []
             }
@@ -4404,15 +4506,15 @@
           "stash": {
             "action": "stash",
             "place": {
-              "playerId": "0524",
-              "name": "Minnesota Vikings",
-              "position": "DEF",
-              "team": "MIN",
-              "projected": 11.39,
+              "playerId": "16615",
+              "name": "Malik Nabers",
+              "position": "WR",
+              "team": "NYG",
+              "projected": 14.15,
               "injury": null
             },
             "bumpedFromLineup": true,
-            "forPickup": "Kansas City Chiefs"
+            "forPickup": "Sean Tucker"
           }
         },
         {
@@ -4424,18 +4526,7 @@
           "pickups": [
             {
               "how": "start",
-              "roomVia": {
-                "action": "stash",
-                "player": {
-                  "playerId": "0524",
-                  "name": "Minnesota Vikings",
-                  "position": "DEF",
-                  "team": "MIN",
-                  "projected": 11.39,
-                  "injury": null
-                },
-                "healthy": true
-              },
+              "roomVia": null,
               "add": {
                 "playerId": "0512",
                 "name": "Kansas City Chiefs",
@@ -4449,6 +4540,38 @@
                 "projected": 11.39
               },
               "gain": 3.41,
+              "reshuffle": false,
+              "coversBye": [],
+              "alternatives": []
+            },
+            {
+              "how": "start",
+              "roomVia": {
+                "action": "stash",
+                "player": {
+                  "playerId": "16615",
+                  "name": "Malik Nabers",
+                  "position": "WR",
+                  "team": "NYG",
+                  "projected": 14.15,
+                  "injury": null
+                },
+                "healthy": true
+              },
+              "add": {
+                "playerId": "16166",
+                "name": "Sean Tucker",
+                "position": "RB",
+                "team": "TB",
+                "projected": 17.33,
+                "injury": null
+              },
+              "replaces": {
+                "name": "Malik Nabers",
+                "projected": 14.15
+              },
+              "gain": 3.18,
+              "reshuffle": true,
               "coversBye": [],
               "alternatives": []
             }
@@ -4456,15 +4579,15 @@
           "stash": {
             "action": "stash",
             "place": {
-              "playerId": "0524",
-              "name": "Minnesota Vikings",
-              "position": "DEF",
-              "team": "MIN",
-              "projected": 11.39,
+              "playerId": "16615",
+              "name": "Malik Nabers",
+              "position": "WR",
+              "team": "NYG",
+              "projected": 14.15,
               "injury": null
             },
             "bumpedFromLineup": true,
-            "forPickup": "Kansas City Chiefs"
+            "forPickup": "Sean Tucker"
           }
         },
         {
@@ -4476,18 +4599,7 @@
           "pickups": [
             {
               "how": "start",
-              "roomVia": {
-                "action": "stash",
-                "player": {
-                  "playerId": "0524",
-                  "name": "Minnesota Vikings",
-                  "position": "DEF",
-                  "team": "MIN",
-                  "projected": 11.39,
-                  "injury": null
-                },
-                "healthy": true
-              },
+              "roomVia": null,
               "add": {
                 "playerId": "0512",
                 "name": "Kansas City Chiefs",
@@ -4501,6 +4613,38 @@
                 "projected": 11.39
               },
               "gain": 3.41,
+              "reshuffle": false,
+              "coversBye": [],
+              "alternatives": []
+            },
+            {
+              "how": "start",
+              "roomVia": {
+                "action": "stash",
+                "player": {
+                  "playerId": "16615",
+                  "name": "Malik Nabers",
+                  "position": "WR",
+                  "team": "NYG",
+                  "projected": 14.15,
+                  "injury": null
+                },
+                "healthy": true
+              },
+              "add": {
+                "playerId": "16166",
+                "name": "Sean Tucker",
+                "position": "RB",
+                "team": "TB",
+                "projected": 17.33,
+                "injury": null
+              },
+              "replaces": {
+                "name": "Malik Nabers",
+                "projected": 14.15
+              },
+              "gain": 3.18,
+              "reshuffle": true,
               "coversBye": [],
               "alternatives": []
             }
@@ -4508,15 +4652,15 @@
           "stash": {
             "action": "stash",
             "place": {
-              "playerId": "0524",
-              "name": "Minnesota Vikings",
-              "position": "DEF",
-              "team": "MIN",
-              "projected": 11.39,
+              "playerId": "16615",
+              "name": "Malik Nabers",
+              "position": "WR",
+              "team": "NYG",
+              "projected": 14.15,
               "injury": null
             },
             "bumpedFromLineup": true,
-            "forPickup": "Kansas City Chiefs"
+            "forPickup": "Sean Tucker"
           }
         },
         {
@@ -4528,18 +4672,7 @@
           "pickups": [
             {
               "how": "start",
-              "roomVia": {
-                "action": "stash",
-                "player": {
-                  "playerId": "0524",
-                  "name": "Minnesota Vikings",
-                  "position": "DEF",
-                  "team": "MIN",
-                  "projected": 11.39,
-                  "injury": null
-                },
-                "healthy": true
-              },
+              "roomVia": null,
               "add": {
                 "playerId": "0512",
                 "name": "Kansas City Chiefs",
@@ -4553,6 +4686,38 @@
                 "projected": 11.39
               },
               "gain": 3.41,
+              "reshuffle": false,
+              "coversBye": [],
+              "alternatives": []
+            },
+            {
+              "how": "start",
+              "roomVia": {
+                "action": "stash",
+                "player": {
+                  "playerId": "16615",
+                  "name": "Malik Nabers",
+                  "position": "WR",
+                  "team": "NYG",
+                  "projected": 14.15,
+                  "injury": null
+                },
+                "healthy": true
+              },
+              "add": {
+                "playerId": "16166",
+                "name": "Sean Tucker",
+                "position": "RB",
+                "team": "TB",
+                "projected": 17.33,
+                "injury": null
+              },
+              "replaces": {
+                "name": "Malik Nabers",
+                "projected": 14.15
+              },
+              "gain": 3.18,
+              "reshuffle": true,
               "coversBye": [],
               "alternatives": []
             }
@@ -4560,15 +4725,15 @@
           "stash": {
             "action": "stash",
             "place": {
-              "playerId": "0524",
-              "name": "Minnesota Vikings",
-              "position": "DEF",
-              "team": "MIN",
-              "projected": 11.39,
+              "playerId": "16615",
+              "name": "Malik Nabers",
+              "position": "WR",
+              "team": "NYG",
+              "projected": 14.15,
               "injury": null
             },
             "bumpedFromLineup": true,
-            "forPickup": "Kansas City Chiefs"
+            "forPickup": "Sean Tucker"
           }
         },
         {
@@ -4577,8 +4742,52 @@
           "startBar": 4,
           "depthBar": 8,
           "max": 1,
-          "pickups": [],
-          "stash": null
+          "pickups": [
+            {
+              "how": "bench",
+              "roomVia": {
+                "action": "stash",
+                "player": {
+                  "playerId": "17485",
+                  "name": "Kaelon Black",
+                  "position": "RB",
+                  "team": "SF",
+                  "projected": 3.15,
+                  "injury": null
+                },
+                "healthy": true
+              },
+              "add": {
+                "playerId": "16166",
+                "name": "Sean Tucker",
+                "position": "RB",
+                "team": "TB",
+                "projected": 17.33,
+                "injury": null
+              },
+              "replaces": {
+                "name": "Kaelon Black",
+                "projected": 3.15
+              },
+              "gain": 14.18,
+              "reshuffle": false,
+              "coversBye": [],
+              "alternatives": []
+            }
+          ],
+          "stash": {
+            "action": "stash",
+            "place": {
+              "playerId": "17485",
+              "name": "Kaelon Black",
+              "position": "RB",
+              "team": "SF",
+              "projected": 3.15,
+              "injury": null
+            },
+            "bumpedFromLineup": false,
+            "forPickup": "Sean Tucker"
+          }
         }
       ]
     },
@@ -4591,7 +4800,7 @@
       }
     },
     "divisionMoves": {
-      "since": "2026-12-16 16:27:16",
+      "since": "2026-12-16 16:31:41",
       "moves": []
     },
     "rosterLimit": 16,
@@ -4704,16 +4913,16 @@
         "name": "Jordan Love",
         "position": "QB",
         "team": "GB",
-        "projected": 29.913,
+        "projected": 29.963,
         "outlook": {
-          "expected": 2.45,
-          "bust": 0.086,
-          "spike": 0.702
+          "expected": 2.46,
+          "bust": 0.085,
+          "spike": 0.704
         },
         "breakdown": [
           {
             "ruleId": "passing_td",
-            "points": 11.399999999999999
+            "points": 11.45
           },
           {
             "ruleId": "rushing_td",
@@ -4884,7 +5093,7 @@
         "name": "Josh Allen",
         "position": "QB",
         "team": "BUF",
-        "projected": 24.874,
+        "projected": 24.886,
         "outlook": {
           "expected": 2.21,
           "bust": 0.11,
@@ -4909,16 +5118,16 @@
           },
           {
             "ruleId": "passing_yards_bonus",
-            "points": 0.9860000000000001,
+            "points": 0.9780000000000001,
             "note": "from tier_hits"
           },
           {
             "ruleId": "interception_thrown",
-            "points": -1.86
+            "points": -1.84
           },
           {
             "ruleId": "completion_pct",
-            "points": 1.3777858461413852,
+            "points": 1.3777858461413854,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -5153,7 +5362,7 @@
         "name": "Mason Rudolph",
         "position": "QB",
         "team": "PIT",
-        "projected": 22.227,
+        "projected": 22.238,
         "outlook": {
           "expected": 1.73,
           "bust": 0.177,
@@ -5178,7 +5387,7 @@
           },
           {
             "ruleId": "passing_yards_bonus",
-            "points": 0.35500000000000004,
+            "points": 0.35800000000000004,
             "note": "from tier_hits"
           },
           {
@@ -5187,7 +5396,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": 4.62226311224508,
+            "points": 4.629994259744521,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -5243,7 +5452,7 @@
         "name": "Caleb Williams",
         "position": "QB",
         "team": "CHI",
-        "projected": 21.314,
+        "projected": 21.311,
         "outlook": {
           "expected": 1.71,
           "bust": 0.181,
@@ -5268,7 +5477,7 @@
           },
           {
             "ruleId": "passing_yards_bonus",
-            "points": 0.698,
+            "points": 0.695,
             "note": "from tier_hits"
           },
           {
@@ -5279,55 +5488,6 @@
             "ruleId": "completion_pct",
             "points": 1.0855768788218971,
             "note": "variance-aware (sd=8)"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "16598",
-        "name": "Bucky Irving",
-        "position": "RB",
-        "team": "TB",
-        "projected": 21.176,
-        "outlook": {
-          "expected": 1.09,
-          "bust": 0.336,
-          "spike": 0.297
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 4.65
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 0.8
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.12000000000000001
-          },
-          {
-            "ruleId": "rushing_yards",
-            "points": 9
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 2
-          },
-          {
-            "ruleId": "rushing_yards_bonus",
-            "points": 1.597,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.009000000000000001,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 3
           }
         ],
         "source": "Sleeper Projections"
@@ -5472,7 +5632,7 @@
         "name": "Baker Mayfield",
         "position": "QB",
         "team": "TB",
-        "projected": 20.769,
+        "projected": 20.767,
         "outlook": {
           "expected": 1.56,
           "bust": 0.21,
@@ -5497,7 +5657,7 @@
           },
           {
             "ruleId": "passing_yards_bonus",
-            "points": 0.454,
+            "points": 0.457,
             "note": "from tier_hits"
           },
           {
@@ -5506,7 +5666,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": 2.8547531046528944,
+            "points": 2.8500643823345237,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -6005,7 +6165,7 @@
         "name": "Bijan Robinson",
         "position": "RB",
         "team": "ATL",
-        "projected": 18.15,
+        "projected": 18.147,
         "outlook": {
           "expected": 0.55,
           "bust": 0.577,
@@ -6034,7 +6194,7 @@
           },
           {
             "ruleId": "rushing_yards_bonus",
-            "points": 1.3079999999999998,
+            "points": 1.305,
             "note": "from tier_hits"
           },
           {
@@ -6220,6 +6380,51 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "10313",
+        "name": "Andy Dalton",
+        "position": "QB",
+        "team": "ATL",
+        "projected": 17.598,
+        "outlook": {
+          "expected": 1.35,
+          "bust": 0.259,
+          "spike": 0.391
+        },
+        "breakdown": [
+          {
+            "ruleId": "passing_td",
+            "points": 6.550000000000001
+          },
+          {
+            "ruleId": "rushing_td",
+            "points": 0.2
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.14
+          },
+          {
+            "ruleId": "passing_yards",
+            "points": 10
+          },
+          {
+            "ruleId": "passing_yards_bonus",
+            "points": 0.36400000000000005,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "interception_thrown",
+            "points": -2.24
+          },
+          {
+            "ruleId": "completion_pct",
+            "points": 2.584323078080108,
+            "note": "variance-aware (sd=8)"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "17462",
         "name": "Fernando Mendoza",
         "position": "QB",
@@ -6259,51 +6464,6 @@
           {
             "ruleId": "completion_pct",
             "points": -0.7042952728720459,
-            "note": "variance-aware (sd=8)"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "10313",
-        "name": "Andy Dalton",
-        "position": "QB",
-        "team": "ATL",
-        "projected": 17.575,
-        "outlook": {
-          "expected": 1.35,
-          "bust": 0.259,
-          "spike": 0.391
-        },
-        "breakdown": [
-          {
-            "ruleId": "passing_td",
-            "points": 6.550000000000001
-          },
-          {
-            "ruleId": "rushing_td",
-            "points": 0.2
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.14
-          },
-          {
-            "ruleId": "passing_yards",
-            "points": 10
-          },
-          {
-            "ruleId": "passing_yards_bonus",
-            "points": 0.36400000000000005,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "interception_thrown",
-            "points": -2.24
-          },
-          {
-            "ruleId": "completion_pct",
-            "points": 2.561114029904763,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -6385,6 +6545,55 @@
           {
             "ruleId": "reception",
             "points": 6
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "16166",
+        "name": "Sean Tucker",
+        "position": "RB",
+        "team": "TB",
+        "projected": 17.33,
+        "outlook": {
+          "expected": 0.992,
+          "bust": 0.371,
+          "spike": 0.261
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 4.2315000000000005
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 0.728
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.10920000000000002
+          },
+          {
+            "ruleId": "rushing_yards",
+            "points": 8
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 1
+          },
+          {
+            "ruleId": "rushing_yards_bonus",
+            "points": 1.2550000000000001,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.006,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 2
           }
         ],
         "source": "Sleeper Projections"
@@ -6488,7 +6697,7 @@
         "name": "Christian Watson",
         "position": "WR",
         "team": "GB",
-        "projected": 16.995,
+        "projected": 16.998,
         "outlook": {
           "expected": 0.75,
           "bust": 0.472,
@@ -6513,7 +6722,7 @@
           },
           {
             "ruleId": "receiving_yards_bonus",
-            "points": 1.165,
+            "points": 1.1680000000000001,
             "note": "from tier_hits"
           },
           {
@@ -6528,7 +6737,7 @@
         "name": "Jacoby Brissett",
         "position": "QB",
         "team": "BAL",
-        "projected": 16.942,
+        "projected": 16.951,
         "outlook": {
           "expected": 0.9,
           "bust": 0.407,
@@ -6562,7 +6771,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": 3.2181076456126707,
+            "points": 3.2272772789378186,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -7002,7 +7211,7 @@
         "name": "Josh Jacobs",
         "position": "RB",
         "team": "GB",
-        "projected": 14.696,
+        "projected": 14.693,
         "outlook": {
           "expected": 0.79,
           "bust": 0.454,
@@ -7031,7 +7240,7 @@
           },
           {
             "ruleId": "rushing_yards_bonus",
-            "points": 0.6340000000000001,
+            "points": 0.631,
             "note": "from tier_hits"
           },
           {
@@ -7078,7 +7287,7 @@
           {
             "ruleId": "yards_allowed",
             "points": 7,
-            "note": "naive per-game avg = 284.51"
+            "note": "naive per-game avg = 284.53"
           }
         ],
         "source": "Sleeper Projections"
@@ -7939,7 +8148,7 @@
         "name": "Derrick Henry",
         "position": "RB",
         "team": "BAL",
-        "projected": 11.795,
+        "projected": 11.792,
         "outlook": {
           "expected": 0.85,
           "bust": 0.427,
@@ -7964,7 +8173,7 @@
           },
           {
             "ruleId": "rushing_yards_bonus",
-            "points": 0.442,
+            "points": 0.439,
             "note": "from tier_hits"
           },
           {
@@ -8067,7 +8276,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": -2.0329573954282227,
+            "points": -2.033375650471375,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -8155,6 +8364,55 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "14797",
+        "name": "D'Andre Swift",
+        "position": "RB",
+        "team": "CHI",
+        "projected": 11.561,
+        "outlook": {
+          "expected": 0.85,
+          "bust": 0.427,
+          "spike": 0.209
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 3.7
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 0.55
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.1
+          },
+          {
+            "ruleId": "rushing_yards",
+            "points": 4
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 1
+          },
+          {
+            "ruleId": "rushing_yards_bonus",
+            "points": 0.20500000000000002,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.006,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 2
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "0530",
         "name": "San Francisco 49ers",
         "position": "DEF",
@@ -8187,55 +8445,6 @@
             "ruleId": "yards_allowed",
             "points": 4,
             "note": "naive per-game avg = 308.96"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "14797",
-        "name": "D'Andre Swift",
-        "position": "RB",
-        "team": "CHI",
-        "projected": 11.558,
-        "outlook": {
-          "expected": 0.85,
-          "bust": 0.427,
-          "spike": 0.209
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 3.7
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 0.55
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.1
-          },
-          {
-            "ruleId": "rushing_yards",
-            "points": 4
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 1
-          },
-          {
-            "ruleId": "rushing_yards_bonus",
-            "points": 0.202,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.006,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 2
           }
         ],
         "source": "Sleeper Projections"
@@ -8436,7 +8645,7 @@
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 315.01"
+            "note": "naive per-game avg = 315.05"
           }
         ],
         "source": "Sleeper Projections"
@@ -8815,35 +9024,11 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "15368",
-        "name": "Evan McPherson",
-        "position": "K",
-        "team": "CIN",
-        "projected": 10.437,
-        "outlook": {
-          "expected": 0,
-          "bust": 1,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "extra_point",
-            "points": 2.98
-          },
-          {
-            "ruleId": "field_goal_distance",
-            "points": 7.457200000000001,
-            "note": "expected over made-FG distance mix"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "15694",
         "name": "Malik Willis",
         "position": "QB",
         "team": "MIA",
-        "projected": 10.434,
+        "projected": 10.437,
         "outlook": {
           "expected": 0.85,
           "bust": 0.427,
@@ -8877,8 +9062,32 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": -0.4845188955065211,
+            "points": -0.4824770923879483,
             "note": "variance-aware (sd=8)"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "15368",
+        "name": "Evan McPherson",
+        "position": "K",
+        "team": "CIN",
+        "projected": 10.437,
+        "outlook": {
+          "expected": 0,
+          "bust": 1,
+          "spike": 0
+        },
+        "breakdown": [
+          {
+            "ruleId": "extra_point",
+            "points": 2.98
+          },
+          {
+            "ruleId": "field_goal_distance",
+            "points": 7.457200000000001,
+            "note": "expected over made-FG distance mix"
           }
         ],
         "source": "Sleeper Projections"
@@ -10498,7 +10707,7 @@
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 327.70"
+            "note": "naive per-game avg = 327.74"
           }
         ],
         "source": "Sleeper Projections"
@@ -11236,7 +11445,7 @@
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 328.40"
+            "note": "naive per-game avg = 328.42"
           }
         ],
         "source": "Sleeper Projections"
@@ -11751,7 +11960,7 @@
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 368.15"
+            "note": "naive per-game avg = 368.17"
           }
         ],
         "source": "Sleeper Projections"
@@ -12488,7 +12697,7 @@
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 389.17"
+            "note": "naive per-game avg = 389.08"
           }
         ],
         "source": "Sleeper Projections"
@@ -16292,42 +16501,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "16166",
-        "name": "Sean Tucker",
-        "position": "RB",
-        "team": "TB",
-        "projected": 1.744,
-        "outlook": {
-          "expected": 0.14,
-          "bust": 0.869,
-          "spike": 0.009
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 0.65
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 0.05
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.02
-          },
-          {
-            "ruleId": "rushing_yards",
-            "points": 1
-          },
-          {
-            "ruleId": "rushing_yards_bonus",
-            "points": 0.024,
-            "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "17476",
         "name": "Nicholas Singleton",
         "position": "RB",
@@ -20110,6 +20283,26 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "16598",
+        "name": "Bucky Irving",
+        "position": "RB",
+        "team": "TB",
+        "projected": 0.009,
+        "outlook": {
+          "expected": 0,
+          "bust": 1,
+          "spike": 0
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_yards_bonus",
+            "points": 0.009000000000000001,
+            "note": "from tier_hits"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "17641",
         "name": "Max Bredeson",
         "position": "RB",
@@ -21515,7 +21708,7 @@
         "17736",
         "15604"
       ],
-      "currentTotal": 129.234,
+      "currentTotal": 129.284,
       "unfilled": [],
       "considered": 302,
       "poolSize": 846,
@@ -21552,6 +21745,40 @@
             ],
             "bar": 2,
             "fillsGap": false
+          }
+        },
+        {
+          "playerId": "16166",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
+          "projected": 17.33,
+          "gain": 3.179,
+          "starts": true,
+          "fillsEmptySlot": false,
+          "margin": 0.121,
+          "wouldBeat": {
+            "name": "Jonathan Taylor",
+            "slot": "RB",
+            "projected": 17.209
+          },
+          "verdict": "upgrade",
+          "article": null,
+          "displaces": {
+            "name": "Malik Nabers",
+            "position": "WR",
+            "projected": 14.151
+          },
+          "coversBye": [],
+          "claim": {
+            "verdict": "spend",
+            "route": "depth",
+            "reasons": [
+              "projects 14.18 above the worst RB on the roster, and the body that goes projects 3.15"
+            ],
+            "bar": 2,
+            "fillsGap": false,
+            "over": 14.181999999999999
           }
         },
         {
@@ -21928,7 +22155,7 @@
           "depth": 2,
           "slots": 1,
           "surplus": 1,
-          "behind": 8.887,
+          "behind": 8.937,
           "ceiling": 0.366,
           "article": null,
           "dropAdvised": false,
@@ -21972,6 +22199,18 @@
       "bestAvailable": {
         "RB": [
           {
+            "playerId": "16166",
+            "name": "Sean Tucker",
+            "team": "TB",
+            "projected": 17.33,
+            "gain": 3.179,
+            "starts": true,
+            "displaces": {
+              "name": "Malik Nabers",
+              "projected": 14.151
+            }
+          },
+          {
             "playerId": "17053",
             "name": "Woody Marks",
             "team": "HOU",
@@ -21985,15 +22224,6 @@
             "name": "Rico Dowdle",
             "team": "PIT",
             "projected": 7.692,
-            "gain": 0,
-            "starts": false,
-            "displaces": null
-          },
-          {
-            "playerId": "16773",
-            "name": "Jawhar Jordan",
-            "team": "HOU",
-            "projected": 7.58,
             "gain": 0,
             "starts": false,
             "displaces": null
@@ -22100,7 +22330,7 @@
             "playerId": "10313",
             "name": "Andy Dalton",
             "team": "ATL",
-            "projected": 17.575,
+            "projected": 17.598,
             "gain": 0,
             "starts": false,
             "displaces": null
@@ -22291,6 +22521,40 @@
               "bar": 2,
               "fillsGap": false
             }
+          },
+          {
+            "playerId": "16166",
+            "name": "Sean Tucker",
+            "position": "RB",
+            "team": "TB",
+            "projected": 17.33,
+            "gain": 3.179,
+            "starts": true,
+            "fillsEmptySlot": false,
+            "margin": 0.121,
+            "wouldBeat": {
+              "name": "Jonathan Taylor",
+              "slot": "RB",
+              "projected": 17.209
+            },
+            "verdict": "upgrade",
+            "article": null,
+            "displaces": {
+              "name": "Malik Nabers",
+              "position": "WR",
+              "projected": 14.151
+            },
+            "coversBye": [],
+            "claim": {
+              "verdict": "spend",
+              "route": "depth",
+              "reasons": [
+                "projects 14.18 above the worst RB on the roster, and the body that goes projects 3.15"
+              ],
+              "bar": 2,
+              "fillsGap": false,
+              "over": 14.181999999999999
+            }
           }
         ],
         "alsoWorthIt": [],
@@ -22351,7 +22615,7 @@
     },
     "projectionDir": "data/current_season/weeks/wk15/projections/",
     "scheduleLoaded": true,
-    "lineSource": "ESPN / Draft Kings",
+    "lineSource": "ESPN / DraftKings",
     "lineTotals": true,
     "lines": [
       {
