@@ -1,8 +1,18 @@
-// Phone alerts through ntfy (https://ntfy.sh), a free push service. Anyone
-// who installs the ntfy app and subscribes to the topic gets these.
+// Phone alerts, through Pushover (https://pushover.net) and, if configured,
+// ntfy (https://ntfy.sh).
 //
-//   NTFY_TOPIC=... node scripts/send_alerts.mjs      send if something is new
-//   node scripts/send_alerts.mjs --dry-run           print what would be sent
+// Pushover is the main channel. ntfy came first, but its iPhone app often
+// shows messages only when opened, with no notification (a known issue in
+// ntfy's own docs; confirmed on Chris's phone 2026-12-16), which defeats the
+// point of a game-day alert. Pushover is a $4.99 one-time purchase per
+// platform and delivers reliably. ntfy stays as an optional second channel.
+//
+//   PUSHOVER_TOKEN=... PUSHOVER_USER=... node scripts/send_alerts.mjs
+//   NTFY_TOPIC=... node scripts/send_alerts.mjs       either or both
+//   node scripts/send_alerts.mjs --dry-run            print what would be sent
+//
+// PUSHOVER_USER can be a delivery group key, so one send reaches Will, his
+// grandfather and Chris.
 //
 // Two alerts, each sent once per distinct situation, never repeated on every
 // run (the job runs several times a day):
@@ -22,8 +32,8 @@
 // What has been sent is remembered in data/current_season/live/alert_state.json,
 // which the workflow commits with the rest of the data.
 //
-// The topic name is the only thing protecting the alerts, so it lives in a
-// repository secret and never in a file.
+// The Pushover token and key, and the ntfy topic name, live in repository
+// secrets and never in a file.
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -109,19 +119,39 @@ if (isMain) {
   });
   if (!alerts.length) { console.log('No new alerts.'); }
   if (dry) { for (const a of alerts) console.log(`--- ${a.title}\n${a.body}`); process.exit(0); }
-  if (alerts.length && !topic) { console.log('NTFY_TOPIC is not set; alerts not sent.'); process.exit(0); }
+  const pushover = process.env.PUSHOVER_TOKEN && process.env.PUSHOVER_USER
+    ? { token: process.env.PUSHOVER_TOKEN, user: process.env.PUSHOVER_USER } : null;
+  if (alerts.length && !pushover && !topic) { console.log('No alert channel is configured (PUSHOVER_TOKEN/PUSHOVER_USER or NTFY_TOPIC); alerts not sent.'); process.exit(0); }
 
   for (const a of alerts) {
-    // ntfy reads the title and options from headers, which must be plain
-    // ASCII; the body can be anything.
-    const ascii = s => String(s).replace(/[^\x20-\x7E]/g, '');
-    const res = await fetch(`https://ntfy.sh/${topic}`, {
-      method: 'POST',
-      body: a.body,
-      headers: { Title: ascii(a.title), Priority: a.priority, Tags: a.tags, ...(a.click ? { Click: a.click } : {}) },
-    });
-    if (!res.ok) { console.error(`ntfy answered HTTP ${res.status} for "${a.title}"`); process.exit(1); }
-    console.log(`Sent: ${a.title}`);
+    let delivered = false;
+    if (pushover) {
+      // Pushover priority 1 sounds even during the phone's quiet hours;
+      // used for lineup problems only.
+      const form = new URLSearchParams({
+        token: pushover.token, user: pushover.user,
+        title: a.title.slice(0, 250), message: a.body.slice(0, 1024),
+        priority: a.priority === 'high' ? '1' : '0',
+        ...(a.click ? { url: a.click, url_title: 'Open the Gonculators page' } : {}),
+      });
+      const res = await fetch('https://api.pushover.net/1/messages.json', { method: 'POST', body: form });
+      if (res.ok) { delivered = true; console.log(`Sent via Pushover: ${a.title}`); }
+      else console.error(`Pushover answered HTTP ${res.status} for "${a.title}": ${(await res.text()).slice(0, 200)}`);
+    }
+    if (topic) {
+      // ntfy reads the title and options from headers, which must be plain
+      // ASCII; the body can be anything.
+      const ascii = v => String(v).replace(/[^\x20-\x7E]/g, '');
+      const res = await fetch(`https://ntfy.sh/${topic}`, {
+        method: 'POST',
+        body: a.body,
+        headers: { Title: ascii(a.title), Priority: a.priority, Tags: a.tags, ...(a.click ? { Click: a.click } : {}) },
+      });
+      if (res.ok) { delivered = true; console.log(`Sent via ntfy: ${a.title}`); }
+      else console.error(`ntfy answered HTTP ${res.status} for "${a.title}"`);
+    }
+    // If no channel took it, stop without saving, so the next run tries again.
+    if (!delivered) process.exit(1);
   }
   // Remember what was sent only after it was sent.
   mkdirSync(stateDir, { recursive: true });

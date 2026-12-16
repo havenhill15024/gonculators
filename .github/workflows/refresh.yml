@@ -55,10 +55,13 @@ jobs:
         run: node scripts/build_season.mjs
 
       # Before the data is saved, so the record of what was sent is saved too.
-      # Does nothing until the NTFY_TOPIC secret exists.
+      # Pushover is the main channel; ntfy is optional. Does nothing until
+      # at least one of them is configured.
       - name: Send phone alerts
         continue-on-error: true
         env:
+          PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
+          PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: node scripts/send_alerts.mjs
 
