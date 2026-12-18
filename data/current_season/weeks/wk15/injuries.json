@@ -1,6 +1,6 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-17T23:56:12.559Z",
+ "fetchedAt": "2026-12-18T10:55:07.909Z",
  "week": 15,
  "players": [
   {
@@ -20,19 +20,11 @@
    "bodyPart": "Shoulder"
   },
   {
-   "sleeperId": "12509",
-   "name": "Tre' Harris",
-   "pos": "wr",
-   "team": "LAC",
-   "status": "Questionable",
-   "bodyPart": "Back"
-  },
-  {
    "sleeperId": "2216",
    "name": "Mike Evans",
    "pos": "wr",
    "team": "SF",
-   "status": "Questionable",
+   "status": "Out",
    "bodyPart": "Achilles"
   },
   {
@@ -476,6 +468,14 @@
    "bodyPart": "Ankle"
   },
   {
+   "sleeperId": "11616",
+   "name": "Jacob Cowing",
+   "pos": "wr",
+   "team": "SF",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "4992",
    "name": "Dante Pettis",
    "pos": "wr",
@@ -628,6 +628,14 @@
    "bodyPart": "Hamstring"
   },
   {
+   "sleeperId": "2197",
+   "name": "Brandin Cooks",
+   "pos": "wr",
+   "team": "SF",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "13826",
    "name": "Caullin Lacy",
    "pos": "wr",
@@ -658,6 +666,14 @@
    "team": null,
    "status": "Questionable",
    "bodyPart": "Undisclosed"
+  },
+  {
+   "sleeperId": "6111",
+   "name": "Jake Browning",
+   "pos": "qb",
+   "team": "LAC",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "11273",
@@ -850,6 +866,14 @@
    "team": null,
    "status": "NA",
    "bodyPart": null
+  },
+  {
+   "sleeperId": "12509",
+   "name": "Tre' Harris",
+   "pos": "wr",
+   "team": "LAC",
+   "status": "Out",
+   "bodyPart": "Back"
   },
   {
    "sleeperId": "13272",
@@ -1290,6 +1314,14 @@
    "team": "NO",
    "status": "IR",
    "bodyPart": "Knee"
+  },
+  {
+   "sleeperId": "12477",
+   "name": "Kurtis Rourke",
+   "pos": "qb",
+   "team": "SF",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "7204",
