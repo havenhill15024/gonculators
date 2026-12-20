@@ -1,6 +1,6 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-20T10:45:42.932Z",
+ "fetchedAt": "2026-12-20T16:23:22.093Z",
  "week": 15,
  "players": [
   {
@@ -154,22 +154,6 @@
    "team": "ARI",
    "status": "Questionable",
    "bodyPart": "Hamstring"
-  },
-  {
-   "sleeperId": "12495",
-   "name": "Ollie Gordon II",
-   "pos": "rb",
-   "team": "MIA",
-   "status": "Questionable",
-   "bodyPart": "Ankle"
-  },
-  {
-   "sleeperId": "1945",
-   "name": "Chris Boswell",
-   "pos": "pk",
-   "team": "PIT",
-   "status": "Questionable",
-   "bodyPart": "Back"
   },
   {
    "sleeperId": "5844",
@@ -996,6 +980,14 @@
    "bodyPart": "Undisclosed"
   },
   {
+   "sleeperId": "12495",
+   "name": "Ollie Gordon II",
+   "pos": "rb",
+   "team": "MIA",
+   "status": "Questionable",
+   "bodyPart": "Ankle"
+  },
+  {
    "sleeperId": "13354",
    "name": "Eric McAlister",
    "pos": "wr",
@@ -1042,6 +1034,14 @@
    "team": "DAL",
    "status": "IR",
    "bodyPart": "Knee - ACL + MCL"
+  },
+  {
+   "sleeperId": "1945",
+   "name": "Chris Boswell",
+   "pos": "pk",
+   "team": "PIT",
+   "status": "Out",
+   "bodyPart": "Back"
   },
   {
    "sleeperId": "2028",
