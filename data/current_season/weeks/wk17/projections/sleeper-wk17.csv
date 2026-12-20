@@ -1,43 +1,42 @@
 id,name,pos,team,set-id,set-userid,set-name,ssn-gms,ssn-ssn,pass-2pt,pass-att,pass-cmp,pass-1d,pass-int,pass-sck,pass-td,pass-yds,rush-2pt,rush-car,rush-1d,rush-td,rush-yds,rec-2pt,rec-1d,rec-rec,rec-tgt,rec-td,rec-yds,fum-lost,kck-xpa,kck-xpc,kck-xpm,kck-fga,kck-fgc,kck-fgm,tmd-2pr,tmd-blk,tmd-fmf,tmd-fmr,tmd-int,tmd-pa,tmd-sck,tmd-saf,tmd-td,tmd-ya,pr-td,pr-yds,kr-td,kr-yds
-slp11068,Mitch Tinsley,wr,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.11,0.18,0.01,1.22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp11570,Rasheen Ali,rb,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.1,0,0,0.44,0,0,0.1,0.14,0.01,0.81,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp11629,Devontez Walker,wr,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.05,0,0,0.25,0.01,0,0.99,2.03,0.12,20.51,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp12543,Tahj Brooks,rb,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.84,0,0.02,2.39,0,0,0.03,0.04,0,0.24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp13264,Dohnte Meyers,wr,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.06,0,0,0.21,0,0,0.92,1.36,0.08,10.84,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8.71,0,0
-slp13273,Josh Cuevas,te,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,1.66,2.27,0.11,20.32,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp13324,Matt Hibner,te,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,1.46,2.03,0.1,17.77,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp6770,Joe Burrow,qb,CIN,sleeper,sleeper,Sleeper Projections,1,0,0.14,35.8,25.66,0,0.43,2.86,2.41,293.27,0.01,3.5,0,0.2,13.07,0,0,0,0,0,0,0.21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp9224,Chase Brown,rb,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.01,12.8,0,0.16,44.3,0.01,0,3.42,3.9,0.14,18.66,0.06,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slpBAL,Baltimore Ravens,td,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.04,0.58,0.41,0.58,22.75,1.85,0,0.12,381.41,0,11.53,0,0
-slp13477,Colbie Young,wr,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.05,0.07,0.01,0.51,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp11068,Mitch Tinsley,wr,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.11,0.18,0.01,1.21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp11570,Rasheen Ali,rb,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.11,0,0,0.45,0,0,0.1,0.13,0.01,0.8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp11629,Devontez Walker,wr,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.05,0,0,0.25,0.01,0,0.97,2,0.12,20.26,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp12543,Tahj Brooks,rb,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.85,0,0.02,2.43,0,0,0.03,0.04,0,0.24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp13264,Dohnte Meyers,wr,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.06,0,0,0.22,0,0,0.91,1.34,0.08,10.71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8.71,0,0
+slp13273,Josh Cuevas,te,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,1.64,2.24,0.11,20.07,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp13324,Matt Hibner,te,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,1.44,2,0.1,17.55,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp6770,Joe Burrow,qb,CIN,sleeper,sleeper,Sleeper Projections,1,0,0.14,35.37,25.35,0,0.43,2.83,2.38,289.75,0.01,3.56,0,0.2,13.3,0,0,0,0,0,0,0.21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp9224,Chase Brown,rb,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.01,13.01,0,0.16,45.05,0.01,0,3.38,3.86,0.14,18.43,0.06,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slpBAL,Baltimore Ravens,td,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.04,0.58,0.41,0.58,22.75,1.85,0,0.12,379.38,0,11.53,0,0
+slp13477,Colbie Young,wr,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.05,0.07,0.01,0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp3258,Nick Vannett,te,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.05,0.07,0,0.48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp4993,Mike Gesicki,te,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.02,0,2.72,3.76,0.43,34.4,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp5995,Justice Hill,rb,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.01,4.64,0,0.15,32.66,0,0,2.25,2.98,0.03,14.9,0.03,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp10226,Andrei Iosivas,wr,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.21,0,0.01,0.81,0.01,0,1.65,2.87,0.14,23.8,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp13101,Gage Larvadain,wr,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.02,0.03,0,0.23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,0,0
-slp7564,Ja'Marr Chase,wr,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.28,0,0.01,0.99,0.04,0,6.19,9.38,0.68,91.07,0.03,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp4993,Mike Gesicki,te,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.02,0,2.69,3.71,0.42,33.99,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp5995,Justice Hill,rb,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.01,4.72,0,0.16,33.19,0,0,2.22,2.94,0.03,14.72,0.03,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp10226,Andrei Iosivas,wr,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.21,0,0.01,0.82,0.01,0,1.63,2.83,0.14,23.52,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp7564,Ja'Marr Chase,wr,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.28,0,0.01,1,0.04,0,6.12,9.27,0.67,89.98,0.03,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp7839,Evan McPherson,pk,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2.81,2.68,0.13,2.23,1.85,0.3799999999999999,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp9997,Zay Flowers,wr,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.18,0,0.01,1.05,0.02,0,5.91,9.35,0.34,96.13,0.03,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp12062,Cam Grandy,te,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.28,0.36,0.02,2.67,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp13302,Adam Randall,rb,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.26,0,0.01,1.22,0,0,0.02,0.03,0,0.22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp3198,Derrick Henry,rb,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.05,17.16,0,0.83,77.15,0.01,0,1.4,1.74,0.07,9.37,0.07,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp13293,Ja'Kobi Lane,wr,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.03,0,0,0.13,0.01,0,1.73,3.55,0.07,25.18,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp3257,Jacoby Brissett,qb,BAL,sleeper,sleeper,Sleeper Projections,1,0,0.07,33.82,20.93,0,0.63,2.71,0.93,233.95,0,2.85,0,0.07,11.82,0,0,0,0,0,0,0.19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp5012,Mark Andrews,te,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.19,0,0.01,0.87,0.01,0,3.58,4.94,0.14,33.48,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp6801,Tee Higgins,wr,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.06,0,0,0.25,0.03,0,5.07,7.52,0.58,85.57,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp7571,Rashod Bateman,wr,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.05,0,0,0.28,0.01,0,2.15,4.06,0.17,38.33,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp9997,Zay Flowers,wr,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.18,0,0.01,1.07,0.02,0,5.84,9.23,0.33,94.94,0.03,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp12062,Cam Grandy,te,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.27,0.35,0.02,2.64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp13302,Adam Randall,rb,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.26,0,0.01,1.24,0,0,0.02,0.03,0,0.21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp3198,Derrick Henry,rb,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.05,17.44,0,0.85,78.4,0.01,0,1.38,1.72,0.07,9.26,0.07,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp13293,Ja'Kobi Lane,wr,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.03,0,0,0.13,0.01,0,1.71,3.51,0.07,24.87,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp3257,Jacoby Brissett,qb,BAL,sleeper,sleeper,Sleeper Projections,1,0,0.06,33.4,20.67,0,0.62,2.67,0.91,231.05,0,2.89,0,0.07,12.01,0,0,0,0,0,0,0.19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp5012,Mark Andrews,te,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.2,0,0.01,0.88,0.01,0,3.53,4.88,0.14,33.06,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp6801,Tee Higgins,wr,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.06,0,0,0.25,0.03,0,5.01,7.43,0.57,84.55,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp7571,Rashod Bateman,wr,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.05,0,0,0.28,0.01,0,2.12,4.01,0.17,37.86,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp12711,Tyler Loop,pk,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2.61,2.49,0.12,2.02,1.72,0.30000000000000004,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp13268,Elijah Sarratt,wr,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.01,0,0,0.03,0,0,0.19,0.34,0.01,2.42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp13282,Jack Endries,te,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.7,0.86,0.06,6.51,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp4147,Samaje Perine,rb,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.02,7.67,0,0.27,26.12,0.01,0,1.79,2.04,0.12,15.39,0.04,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp6001,Drew Sample,te,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,1.97,2.23,0.17,15.57,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slpCIN,Cincinnati Bengals,td,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.07,0.74,0.59,0.81,22.75,2.87,0,0.07,359.86,0,18.38,0,0
+slp13268,Elijah Sarratt,wr,BAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.01,0,0,0.03,0,0,0.19,0.33,0.01,2.39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp13282,Jack Endries,te,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.69,0.85,0.06,6.43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp4147,Samaje Perine,rb,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.02,7.8,0,0.28,26.56,0.01,0,1.76,2.02,0.12,15.21,0.04,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp6001,Drew Sample,te,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,1.95,2.2,0.17,15.38,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slpCIN,Cincinnati Bengals,td,CIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.07,0.74,0.59,0.81,22.75,2.87,0,0.07,359,0,18.38,0,0
 slp10219,Chris Rodriguez Jr.,rb,JAX,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.86,0,0.07,3.59,0,0,0.09,0.14,0,0.61,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp10224,Brayden Willis,te,SF,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.04,0.06,0,0.51,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp11292,Tommy DeVito,qb,NE,sleeper,sleeper,Sleeper Projections,1,0,0.07,32.69,18.91,0,0.82,2.62,1.25,195.87,0,3.97,0,0.13,14.54,0,0,0,0,0,0,0.21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp11623,Jordan Whittington,wr,LAR,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.06,0.1,0,0.73,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp11625,Adonai Mitchell,wr,NYJ,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.05,0,0,0.17,0.01,0,2.37,5.51,0.15,43.75,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp11643,Jaylen Wright,rb,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.01,4.38,0,0.08,9.96,0,0,0.67,1.09,0.03,4.5,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp11643,Jaylen Wright,rb,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.01,4.38,0,0.08,9.96,0,0,0.69,1.09,0.03,5.07,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp11647,Kimani Vidal,rb,LAC,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,2.75,0,0.03,10.81,0,0,0.92,1.29,0.06,5.5,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp12496,Tai Felton,wr,MIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,1.49,2.7,0.14,16.8,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp12506,Harold Fannin Jr.,te,CLE,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.11,0,0.01,0.42,0.02,0,4.05,5.82,0.39,54.58,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -148,7 +147,7 @@ slp5045,Courtland Sutton,wr,DEN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,
 slp5857,Noah Fant,te,NO,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,1.46,2.2,0.18,12.56,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp5947,Jakobi Meyers,wr,JAX,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.09,0,0,0.34,0.01,0,3,4.79,0.25,39.78,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp6797,Justin Herbert,qb,LAC,sleeper,sleeper,Sleeper Projections,1,0,0.06,32.24,19.88,0,1.04,2.58,0.58,215.13,0.01,4.46,0,0.19,21.63,0,0,0,0,0,0,0.18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp6798,Jalen Reagor,wr,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.01,0,0,0.06,0,0,0.08,0.15,0.01,0.82,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp6798,Jalen Reagor,wr,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.01,0,0,0.06,0,0,0.08,0.15,0.01,0.9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp6931,DeeJay Dallas,rb,MIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.53,0,0.01,2.37,0,0,0.62,0.67,0.04,4.1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp7021,Rico Dowdle,rb,PIT,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.01,10.67,0,0.35,45.69,0,0,1.96,2.14,0.06,13.53,0.05,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp7525,DeVonta Smith,wr,PHI,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.04,0,0,0.16,0.03,0,5.42,9.17,0.47,71.05,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -193,18 +192,18 @@ slp12634,Jordan Watkins,wr,SF,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,
 slp12765,Keleki Latu,te,BUF,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.3,0.41,0.02,3.22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13270,CJ Daniels,wr,LAR,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.51,1.03,0.05,7.45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13281,Jordyn Tyson,wr,NO,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.1,0,0,0.43,0.01,0,3.87,5.68,0.17,36.22,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.55,0,0
-slp13296,Caleb Douglas,wr,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.05,0,0,0.22,0.02,0,3.19,6.94,0.27,55.22,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp13296,Caleb Douglas,wr,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.05,0,0,0.22,0.02,0,3.28,6.94,0.25,58.83,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13317,Ted Hurst III,wr,TB,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.09,0,0,0.35,0.02,0,2.18,4.61,0.25,33.64,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp13320,Zachariah Branch,wr,ATL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.14,0,0.01,0.71,0,0,1.24,1.79,0.06,12.13,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7.44,0,0
-slp13338,Kevin Coleman Jr.,wr,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,1.43,4.52,0.23,18.09,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.5,0,0
+slp13320,Zachariah Branch,wr,ATL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.14,0,0.01,0.71,0,0,1.24,1.79,0.06,12.13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7.44,0,0
+slp13338,Kevin Coleman Jr.,wr,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,1.49,4.52,0.22,20.44,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.5,0,0
 slp13394,Josh Cameron,wr,JAX,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.13,0,0,0.51,0.01,0,1.76,2.89,0.24,23.56,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp13400,Justin Joly,te,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.19,0.3,0.01,1.85,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp13400,Justin Joly,te,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.19,0.3,0.01,2.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13419,Jaydn Ott,rb,KC,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.89,0,0.03,3.29,0,0,0.05,0.07,0,0.51,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13433,Riley Nowakowski,rb,PIT,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.01,0,0,0.06,0,0,0.05,0.06,0,0.49,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13491,Kaden Wetjen,wr,PIT,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.05,0,0,0.25,0,0,0.04,0.06,0,0.52,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13670,Harrison Wallace III,wr,ARI,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3.59,5.82,0.32,44.64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13825,Malik McClain,wr,NYJ,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp14026,DJ Herman,rb,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.05,0,0,0.23,0,0,0.44,0.72,0.03,4.09,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp14026,DJ Herman,rb,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.05,0,0,0.23,0,0,0.45,0.72,0.03,4.47,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp2020,Cairo Santos,pk,CHI,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2.42,2.3,0.11,1.96,1.67,0.29000000000000004,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp2306,Jameis Winston,qb,NYG,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.94,0,0.05,4.44,0,0,0,0,0,0,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp2449,Stefon Diggs,wr,WAS,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.08,0,0,0.32,0.03,0,4.67,7.08,0.45,53.64,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -283,7 +282,7 @@ slp13297,Reggie Virgil,wr,ARI,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,
 slp13298,KC Concepcion Jr.,wr,CLE,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,1.24,0,0.07,5.7,0.01,0,4.07,6.75,0.27,62.41,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.06,15.63,0,0
 slp13345,Jonah Coleman,rb,DEN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.05,12.5,0,0.83,47.73,0,0,2.35,2.61,0.09,17.1,0.06,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13346,Denzel Boston,wr,CLE,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.14,0,0.01,0.71,0.02,0,3.06,6.13,0.4,60.47,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5.63,0,0
-slp13434,Will Kacmarek,te,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.49,0.9,0.03,4.25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp13434,Will Kacmarek,te,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.5,0.9,0.03,4.73,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13516,Max Bredeson,rb,MIN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.01,0,0,0.05,0,0,0.04,0.07,0,0.41,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13533,Barion Brown,wr,NO,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.25,0.36,0.01,3.65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3.13,0,0
 slp13580,Carsen Ryan,te,CLE,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.17,0.25,0.01,2.11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -402,7 +401,7 @@ slp7694,Tommy Tremble,te,CAR,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0
 slp7812,Simi Fehoko,wr,ARI,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.57,2.58,0.14,19.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp8110,Jake Ferguson,te,DAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.02,0,3.36,4.79,0.45,27.04,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp8150,Kyren Williams,rb,LAR,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.02,9.21,0,0.34,37.23,0.01,0,2.41,3.09,0.09,14.2,0.05,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.25,0,0
-slp8172,Greg Dulcich,te,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,2.84,4.52,0.1,28.44,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp8172,Greg Dulcich,te,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,2.9,4.52,0.09,30.79,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp8183,Brock Purdy,qb,SF,sleeper,sleeper,Sleeper Projections,1,0,0.13,32.26,21.97,0,0.5,2.58,2.33,297.31,0.01,4.1,0,0.18,20.41,0,0,0,0,0,0,0.18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp8195,Ronnie Rivers,rb,LAR,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.39,0,0.01,1.63,0,0,0.09,0.1,0,0.64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp8210,Chig Okonkwo,te,WAS,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.02,0,4.13,5.73,0.23,39.61,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -410,7 +409,6 @@ slp8219,Jelani Woods,te,NYJ,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,
 slp8254,Julius Chestnut,rb,TEN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,1.16,0,0.02,4.12,0,0,0.09,0.14,0,0.7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp9482,Michael Mayer,te,LV,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,2.82,3.82,0.16,32.24,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp9754,Quentin Johnston,wr,LAC,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.18,0,0,0.55,0.01,0,2.36,5.16,0.15,42.14,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp9757,Kendre Miller,rb,DAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.76,0,0.03,2.68,0,0,0.14,0.18,0.01,0.86,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slpATL,Atlanta Falcons,td,ATL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.06,0.75,0.56,0.69,22.75,2.56,0,0.12,326.55,0,16.21,0,0
 slpBUF,Buffalo Bills,td,BUF,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.07,0.83,0.62,0.83,22.75,2.75,0,0.14,298.23,0,18.31,0,0
 slpDET,Detroit Lions,td,DET,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.05,0.51,0.51,0.6,22.75,1.95,0,0.14,374.65,0,12.08,0,0
@@ -425,7 +423,7 @@ slp11630,Roman Wilson,wr,PIT,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0
 slp11655,Tyrone Tracy Jr.,rb,NYG,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.02,7.63,0,0.43,34.49,0.01,0,1.54,1.93,0.13,14.44,0.04,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp11729,Sione Vaki,rb,DET,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,2.35,0,0.04,11.31,0,0,0.73,0.88,0.03,6.29,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp12492,Pat Bryant,wr,DEN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.09,0,0,0.47,0.02,0,3.99,5.57,0.44,55.34,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp12495,Ollie Gordon II,rb,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.02,13.27,0,0.36,55.57,0,0,1.6,2.11,0.07,8.14,0.06,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp12495,Ollie Gordon II,rb,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.02,13.27,0,0.36,55.57,0,0,1.63,2.11,0.07,9.24,0.06,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp12498,Mason Taylor,te,NYJ,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,2.85,3.89,0.15,25.99,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp12523,Jimmy Horn Jr.,wr,CLE,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.06,0.09,0,0.76,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp12526,Tetairoa McMillan,wr,CAR,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.08,0,0,0.27,0.02,0,5.02,8.68,0.35,65.87,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -442,12 +440,12 @@ slp13274,Germie Bernard,wr,PIT,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0
 slp13276,Omar Cooper Jr.,wr,NYJ,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.21,0,0.01,0.84,0.02,0,3.29,4.54,0.24,45.78,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13288,Nicholas Singleton,rb,TEN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,1.87,0,0.04,5.59,0,0,0.24,0.34,0.01,1.89,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13308,Bauer Sharp,te,TB,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.04,0.06,0,0.46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp13311,Chris Bell,wr,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.04,0,0,0.19,0.01,0,2.02,5.13,0.13,28.1,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp13311,Chris Bell,wr,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.04,0,0,0.19,0.01,0,2.09,5.13,0.12,30.77,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13329,Malik Benson,wr,LV,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.11,0.35,0.02,1.83,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13333,Deion Burks,wr,IND,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,1.37,3.15,0.09,18.68,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13349,Eli Stowers,te,PHI,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.03,0,0,0.08,0,0,0.82,1.24,0.05,8.32,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp1339,Zach Ertz,te,PHI,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.6,0.93,0.03,4.9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp13405,Kaytron Allen,rb,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,3.13,0,0.06,10.59,0,0,0.43,0.6,0.02,3.81,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp13405,Kaytron Allen,rb,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,3.13,0,0.06,10.59,0,0,0.43,0.6,0.02,4.12,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13420,Bryce Lance,wr,NO,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.06,0.14,0,0.61,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13554,CJ Williams,wr,JAX,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.04,0.06,0,0.46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp13577,Dallen Bentley,te,DEN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.1,0.14,0.01,0.98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -468,7 +466,7 @@ slp7523,Trevor Lawrence,qb,JAX,sleeper,sleeper,Sleeper Projections,1,0,0.11,32.1
 slp7594,Chuba Hubbard,rb,CAR,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.05,17.14,0,0.79,66.55,0.01,0,3.06,3.66,0.17,16.42,0.08,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp7670,Joshua Palmer,wr,BUF,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.44,0.94,0.07,8.85,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp8112,Drake London,wr,ATL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.06,0,0,0.25,0.02,0,5.81,9.37,0.3,99.49,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-slp8117,Jalen Tolbert,wr,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.74,1.51,0.08,11.1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slp8117,Jalen Tolbert,wr,MIA,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.76,1.51,0.07,11.89,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp8151,Kenneth Walker III,rb,KC,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0.05,17.61,0,0.92,86.51,0.02,0,3.87,4.64,0.36,27.4,0.08,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp8207,Tyler Goodson,rb,DAL,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,2.52,0,0.04,11.8,0,0,0.69,1.1,0.05,4.38,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 slp8208,Tyler Badie,rb,DEN,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.91,0,0.03,4.02,0,0,1,1.22,0.05,8.3,0.01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -482,7 +480,7 @@ slp9487,Parker Washington,wr,JAX,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0
 slp9500,Josh Downs,wr,KC,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.01,0,4.02,6.19,0.29,56.23,0.02,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5.38,0,0
 slpJAX,Jacksonville Jaguars,td,JAX,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.06,0.73,0.56,0.73,22.75,2.4,0,0.17,324.53,0,15.09,0,0
 slpNO,New Orleans Saints,td,NO,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.07,0.69,0.56,0.69,22.75,2.71,0,0.07,363.99,0,17.35,0,0
-slpNYG,New York Giants,td,NYG,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.05,0.49,0.44,0.59,22.75,2.08,0,0.1,368.42,0,12.35,0,0
+slpNYG,New York Giants,td,NYG,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.05,0.49,0.44,0.59,22.75,2.08,0,0.1,365.74,0,12.35,0,0
 slpSF,San Francisco 49ers,td,SF,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.07,0.73,0.66,0.88,22.75,2.92,0,0.15,278.18,0,18.6,0,0
 slpTB,Tampa Bay Buccaneers,td,TB,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.06,0.68,0.49,0.68,22.75,2.53,0,0.12,363.94,0,16.06,0,0
 slp11599,Cade Stover,te,HOU,sleeper,sleeper,Sleeper Projections,1,0,0,0,0,0,0,0,0,0,0,0.11,0,0,0.39,0,0,0.05,0.07,0,0.4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
