@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T20:13:51.071Z",
+  "generated": "2026-12-21T11:01:53.003Z",
   "hasMoneyModel": false,
   "positions": [
     "QB",
@@ -4062,8 +4062,8 @@
     "week": 15,
     "lineupCheck": {
       "available": true,
-      "fetchedAt": "2026-12-20T20:13:50.162Z",
-      "lockedCount": 6,
+      "fetchedAt": "2026-12-21T11:01:52.711Z",
+      "lockedCount": 8,
       "changes": [],
       "gain": 0,
       "ok": true
@@ -4085,17 +4085,17 @@
               "position": "DEF",
               "team": "WAS",
               "injury": null,
-              "total": 2.75,
+              "total": 2.71,
               "byWeek": [
                 {
                   "week": 15,
-                  "gain": 2.75,
+                  "gain": 2.71,
                   "projected": 11.18
                 },
                 {
                   "week": 16,
                   "gain": 0,
-                  "projected": 7.44
+                  "projected": 7.4
                 },
                 {
                   "week": 17,
@@ -4139,7 +4139,7 @@
       "next": null
     },
     "lineup": {
-      "total": 121.703,
+      "total": 121.843,
       "unfilled": [],
       "starters": [
         {
@@ -4192,13 +4192,8 @@
           "name": "T.J. Hockenson",
           "position": "TE",
           "team": "MIN",
-          "projected": 9.99,
-          "injury": {
-            "status": "Questionable",
-            "label": "Q",
-            "bodyPart": "Illness",
-            "out": false
-          },
+          "projected": 10.1,
+          "injury": null,
           "closeCall": null
         },
         {
@@ -4227,7 +4222,7 @@
           "name": "Minnesota Vikings",
           "position": "DEF",
           "team": "MIN",
-          "projected": 8.43,
+          "projected": 8.47,
           "injury": null,
           "closeCall": null
         }
@@ -4238,7 +4233,7 @@
           "name": "Jared Goff",
           "position": "QB",
           "team": "DET",
-          "projected": 21.52,
+          "projected": 21.78,
           "injury": null
         },
         {
@@ -4267,7 +4262,7 @@
           "name": "Jordan Addison",
           "position": "WR",
           "team": "MIN",
-          "projected": 8.56,
+          "projected": 8.61,
           "injury": null
         },
         {
@@ -4284,7 +4279,12 @@
           "position": "RB",
           "team": "BAL",
           "projected": 6.92,
-          "injury": null
+          "injury": {
+            "status": "Questionable",
+            "label": "Q",
+            "bodyPart": "Concussion",
+            "out": false
+          }
         },
         {
           "playerId": "17485",
@@ -4324,9 +4324,9 @@
         },
         "replaces": {
           "name": "Minnesota Vikings",
-          "projected": 8.43
+          "projected": 8.47
         },
-        "gain": 2.75,
+        "gain": 2.72,
         "reshuffle": false,
         "coversBye": [],
         "alternatives": []
@@ -4355,9 +4355,9 @@
               },
               "replaces": {
                 "name": "Minnesota Vikings",
-                "projected": 8.43
+                "projected": 8.47
               },
-              "gain": 2.75,
+              "gain": 2.72,
               "reshuffle": false,
               "coversBye": [],
               "alternatives": []
@@ -4385,9 +4385,9 @@
               },
               "replaces": {
                 "name": "Minnesota Vikings",
-                "projected": 8.43
+                "projected": 8.47
               },
-              "gain": 2.75,
+              "gain": 2.72,
               "reshuffle": false,
               "coversBye": [],
               "alternatives": []
@@ -4415,9 +4415,9 @@
               },
               "replaces": {
                 "name": "Minnesota Vikings",
-                "projected": 8.43
+                "projected": 8.47
               },
-              "gain": 2.75,
+              "gain": 2.72,
               "reshuffle": false,
               "coversBye": [],
               "alternatives": []
@@ -4468,7 +4468,7 @@
       }
     },
     "divisionMoves": {
-      "since": "2026-12-20 20:13:41",
+      "since": "2026-12-21 11:01:48",
       "moves": []
     },
     "rosterLimit": 16,
@@ -4626,20 +4626,20 @@
         "name": "Matthew Stafford",
         "position": "QB",
         "team": "LAR",
-        "projected": 26.575,
+        "projected": 26.792,
         "outlook": {
-          "expected": 1.77,
-          "bust": 0.17,
-          "spike": 0.528
+          "expected": 1.81,
+          "bust": 0.164,
+          "spike": 0.54
         },
         "breakdown": [
           {
             "ruleId": "passing_td",
-            "points": 8.7
+            "points": 8.85
           },
           {
             "ruleId": "rushing_td",
-            "points": 0.15
+            "points": 0.2
           },
           {
             "ruleId": "two_point_conversion",
@@ -4651,16 +4651,61 @@
           },
           {
             "ruleId": "passing_yards_bonus",
-            "points": 0.844,
+            "points": 0.841,
             "note": "from tier_hits"
           },
           {
             "ruleId": "interception_thrown",
-            "points": -1.42
+            "points": -1.4
           },
           {
             "ruleId": "completion_pct",
-            "points": 6.121419025809567,
+            "points": 6.12141902580957,
+            "note": "variance-aware (sd=8)"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "10700",
+        "name": "Kirk Cousins",
+        "position": "QB",
+        "team": "MIN",
+        "projected": 26.052,
+        "outlook": {
+          "expected": 2.11,
+          "bust": 0.121,
+          "spike": 0.623
+        },
+        "breakdown": [
+          {
+            "ruleId": "passing_td",
+            "points": 9.9
+          },
+          {
+            "ruleId": "rushing_td",
+            "points": 0.65
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.24
+          },
+          {
+            "ruleId": "passing_yards",
+            "points": 12
+          },
+          {
+            "ruleId": "passing_yards_bonus",
+            "points": 0.741,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "interception_thrown",
+            "points": -1.46
+          },
+          {
+            "ruleId": "completion_pct",
+            "points": 3.9805504871790736,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -4706,51 +4751,6 @@
           {
             "ruleId": "completion_pct",
             "points": 3.848262620217447,
-            "note": "variance-aware (sd=8)"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "10700",
-        "name": "Kirk Cousins",
-        "position": "QB",
-        "team": "MIN",
-        "projected": 25.432,
-        "outlook": {
-          "expected": 1.99,
-          "bust": 0.137,
-          "spike": 0.591
-        },
-        "breakdown": [
-          {
-            "ruleId": "passing_td",
-            "points": 9.350000000000001
-          },
-          {
-            "ruleId": "rushing_td",
-            "points": 0.6
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.24
-          },
-          {
-            "ruleId": "passing_yards",
-            "points": 12
-          },
-          {
-            "ruleId": "passing_yards_bonus",
-            "points": 0.721,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "interception_thrown",
-            "points": -1.46
-          },
-          {
-            "ruleId": "completion_pct",
-            "points": 3.9805504871790736,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -5075,20 +5075,20 @@
         "name": "Dak Prescott",
         "position": "QB",
         "team": "DAL",
-        "projected": 22.075,
+        "projected": 22.407,
         "outlook": {
-          "expected": 1.74,
-          "bust": 0.176,
-          "spike": 0.519
+          "expected": 1.81,
+          "bust": 0.164,
+          "spike": 0.54
         },
         "breakdown": [
           {
             "ruleId": "passing_td",
-            "points": 8.2
+            "points": 8.5
           },
           {
             "ruleId": "rushing_td",
-            "points": 0.5
+            "points": 0.55
           },
           {
             "ruleId": "two_point_conversion",
@@ -5100,7 +5100,7 @@
           },
           {
             "ruleId": "passing_yards_bonus",
-            "points": 0.858,
+            "points": 0.85,
             "note": "from tier_hits"
           },
           {
@@ -5109,7 +5109,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": 1.8565238482979558,
+            "points": 1.8469576746365706,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -5165,16 +5165,16 @@
         "name": "Jared Goff",
         "position": "QB",
         "team": "DET",
-        "projected": 21.525,
+        "projected": 21.78,
         "outlook": {
-          "expected": 1.25,
-          "bust": 0.287,
-          "spike": 0.355
+          "expected": 1.29,
+          "bust": 0.275,
+          "spike": 0.37
         },
         "breakdown": [
           {
             "ruleId": "passing_td",
-            "points": 6
+            "points": 6.2
           },
           {
             "ruleId": "rushing_td",
@@ -5190,7 +5190,7 @@
           },
           {
             "ruleId": "passing_yards_bonus",
-            "points": 0.9520000000000001,
+            "points": 1.0119999999999998,
             "note": "from tier_hits"
           },
           {
@@ -5199,7 +5199,7 @@
           },
           {
             "ruleId": "completion_pct",
-            "points": 2.46295845939796,
+            "points": 2.458198990344854,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -5210,16 +5210,16 @@
         "name": "Jahmyr Gibbs",
         "position": "RB",
         "team": "DET",
-        "projected": 21.064,
+        "projected": 21.117,
         "outlook": {
-          "expected": 0.93,
-          "bust": 0.395,
-          "spike": 0.239
+          "expected": 0.94,
+          "bust": 0.391,
+          "spike": 0.242
         },
         "breakdown": [
           {
             "ruleId": "rushing_td",
-            "points": 4.2
+            "points": 4.25
           },
           {
             "ruleId": "receiving_td",
@@ -5244,7 +5244,7 @@
           },
           {
             "ruleId": "receiving_yards_bonus",
-            "points": 0.026999999999999996,
+            "points": 0.03,
             "note": "from tier_hits"
           },
           {
@@ -5349,16 +5349,16 @@
         "name": "Blake Corum",
         "position": "RB",
         "team": "LAR",
-        "projected": 19.983,
+        "projected": 20.041,
         "outlook": {
-          "expected": 0.94,
-          "bust": 0.391,
-          "spike": 0.242
+          "expected": 0.95,
+          "bust": 0.387,
+          "spike": 0.246
         },
         "breakdown": [
           {
             "ruleId": "rushing_td",
-            "points": 4.050000000000001
+            "points": 4.1
           },
           {
             "ruleId": "receiving_td",
@@ -5378,7 +5378,7 @@
           },
           {
             "ruleId": "rushing_yards_bonus",
-            "points": 2.177,
+            "points": 2.1849999999999996,
             "note": "from tier_hits"
           },
           {
@@ -5716,16 +5716,16 @@
         "name": "CeeDee Lamb",
         "position": "WR",
         "team": "DAL",
-        "projected": 19.198,
+        "projected": 19.295,
         "outlook": {
-          "expected": 0.55,
-          "bust": 0.577,
-          "spike": 0.106
+          "expected": 0.57,
+          "bust": 0.566,
+          "spike": 0.112
         },
         "breakdown": [
           {
             "ruleId": "receiving_td",
-            "points": 2.75
+            "points": 2.8499999999999996
           },
           {
             "ruleId": "two_point_conversion",
@@ -5737,7 +5737,7 @@
           },
           {
             "ruleId": "receiving_yards_bonus",
-            "points": 1.368,
+            "points": 1.365,
             "note": "from tier_hits"
           },
           {
@@ -5850,16 +5850,16 @@
         "name": "Justin Jefferson",
         "position": "WR",
         "team": "MIN",
-        "projected": 18.374,
+        "projected": 18.541,
         "outlook": {
-          "expected": 0.64,
-          "bust": 0.527,
-          "spike": 0.135
+          "expected": 0.67,
+          "bust": 0.512,
+          "spike": 0.145
         },
         "breakdown": [
           {
             "ruleId": "receiving_td",
-            "points": 3.2
+            "points": 3.35
           },
           {
             "ruleId": "two_point_conversion",
@@ -5871,7 +5871,7 @@
           },
           {
             "ruleId": "receiving_yards_bonus",
-            "points": 1.1139999999999999,
+            "points": 1.131,
             "note": "from tier_hits"
           },
           {
@@ -6047,11 +6047,11 @@
         "name": "Amon-Ra St. Brown",
         "position": "WR",
         "team": "DET",
-        "projected": 17.65,
+        "projected": 17.748,
         "outlook": {
-          "expected": 0.49,
-          "bust": 0.613,
-          "spike": 0.087
+          "expected": 0.5,
+          "bust": 0.607,
+          "spike": 0.09
         },
         "breakdown": [
           {
@@ -6060,7 +6060,7 @@
           },
           {
             "ruleId": "receiving_td",
-            "points": 2.4
+            "points": 2.45
           },
           {
             "ruleId": "two_point_conversion",
@@ -6072,7 +6072,7 @@
           },
           {
             "ruleId": "receiving_yards_bonus",
-            "points": 1.1199999999999999,
+            "points": 1.1680000000000001,
             "note": "from tier_hits"
           },
           {
@@ -6122,47 +6122,6 @@
           {
             "ruleId": "completion_pct",
             "points": 2.3974668488894273,
-            "note": "variance-aware (sd=8)"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "16682",
-        "name": "Kedon Slovis",
-        "position": "QB",
-        "team": "ARI",
-        "projected": 17.336,
-        "outlook": {
-          "expected": 1.48,
-          "bust": 0.228,
-          "spike": 0.435
-        },
-        "breakdown": [
-          {
-            "ruleId": "passing_td",
-            "points": 6.949999999999999
-          },
-          {
-            "ruleId": "rushing_td",
-            "points": 0.44999999999999996
-          },
-          {
-            "ruleId": "passing_yards",
-            "points": 10
-          },
-          {
-            "ruleId": "passing_yards_bonus",
-            "points": 0.27,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "interception_thrown",
-            "points": -1.42
-          },
-          {
-            "ruleId": "completion_pct",
-            "points": 1.0855768788218971,
             "note": "variance-aware (sd=8)"
           }
         ],
@@ -6442,6 +6401,51 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "17462",
+        "name": "Fernando Mendoza",
+        "position": "QB",
+        "team": "LV",
+        "projected": 16.289,
+        "outlook": {
+          "expected": 1.61,
+          "bust": 0.2,
+          "spike": 0.478
+        },
+        "breakdown": [
+          {
+            "ruleId": "passing_td",
+            "points": 7.25
+          },
+          {
+            "ruleId": "rushing_td",
+            "points": 0.8
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.16
+          },
+          {
+            "ruleId": "passing_yards",
+            "points": 10
+          },
+          {
+            "ruleId": "passing_yards_bonus",
+            "points": 0.402,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "interception_thrown",
+            "points": -1.08
+          },
+          {
+            "ruleId": "completion_pct",
+            "points": -1.2431209438121509,
+            "note": "variance-aware (sd=8)"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "17071",
         "name": "Tetairoa McMillan",
         "position": "WR",
@@ -6527,51 +6531,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "17462",
-        "name": "Fernando Mendoza",
-        "position": "QB",
-        "team": "LV",
-        "projected": 16.089,
-        "outlook": {
-          "expected": 1.57,
-          "bust": 0.208,
-          "spike": 0.465
-        },
-        "breakdown": [
-          {
-            "ruleId": "passing_td",
-            "points": 7.05
-          },
-          {
-            "ruleId": "rushing_td",
-            "points": 0.8
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.16
-          },
-          {
-            "ruleId": "passing_yards",
-            "points": 10
-          },
-          {
-            "ruleId": "passing_yards_bonus",
-            "points": 0.402,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "interception_thrown",
-            "points": -1.08
-          },
-          {
-            "ruleId": "completion_pct",
-            "points": -1.2431209438121509,
-            "note": "variance-aware (sd=8)"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "17497",
         "name": "Carnell Tate",
         "position": "WR",
@@ -6598,6 +6557,46 @@
           {
             "ruleId": "receiving_yards_bonus",
             "points": 1.205,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 5
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "16641",
+        "name": "Brock Bowers",
+        "position": "TE",
+        "team": "LV",
+        "projected": 15.79,
+        "outlook": {
+          "expected": 0.63,
+          "bust": 0.533,
+          "spike": 0.132
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 0.05
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 3.1
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.06
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 7
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.58,
             "note": "from tier_hits"
           },
           {
@@ -6638,46 +6637,6 @@
           {
             "ruleId": "receiving_yards_bonus",
             "points": 1.1199999999999999,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 5
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "16641",
-        "name": "Brock Bowers",
-        "position": "TE",
-        "team": "LV",
-        "projected": 15.69,
-        "outlook": {
-          "expected": 0.61,
-          "bust": 0.543,
-          "spike": 0.125
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 0.05
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 3
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.06
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 7
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.58,
             "note": "from tier_hits"
           },
           {
@@ -7134,16 +7093,16 @@
         "name": "George Pickens",
         "position": "WR",
         "team": "DAL",
-        "projected": 13.462,
+        "projected": 13.509,
         "outlook": {
-          "expected": 0.36,
-          "bust": 0.698,
-          "spike": 0.051
+          "expected": 0.37,
+          "bust": 0.691,
+          "spike": 0.054
         },
         "breakdown": [
           {
             "ruleId": "receiving_td",
-            "points": 1.7999999999999998
+            "points": 1.85
           },
           {
             "ruleId": "two_point_conversion",
@@ -7155,7 +7114,7 @@
           },
           {
             "ruleId": "receiving_yards_bonus",
-            "points": 0.6020000000000001,
+            "points": 0.599,
             "note": "from tier_hits"
           },
           {
@@ -7367,6 +7326,55 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "15256",
+        "name": "Javonte Williams",
+        "position": "RB",
+        "team": "DAL",
+        "projected": 12.959,
+        "outlook": {
+          "expected": 0.89,
+          "bust": 0.411,
+          "spike": 0.224
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 3.75
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 0.7000000000000001
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.13999999999999999
+          },
+          {
+            "ruleId": "rushing_yards",
+            "points": 5
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 1
+          },
+          {
+            "ruleId": "rushing_yards_bonus",
+            "points": 0.366,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.003,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 2
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "16809",
         "name": "Jalen Coker",
         "position": "WR",
@@ -7478,55 +7486,6 @@
           {
             "ruleId": "receiving_yards_bonus",
             "points": 0.009000000000000001,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 2
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "15256",
-        "name": "Javonte Williams",
-        "position": "RB",
-        "team": "DAL",
-        "projected": 12.812,
-        "outlook": {
-          "expected": 0.86,
-          "bust": 0.423,
-          "spike": 0.213
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 3.65
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 0.65
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.13999999999999999
-          },
-          {
-            "ruleId": "rushing_yards",
-            "points": 5
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 1
-          },
-          {
-            "ruleId": "rushing_yards_bonus",
-            "points": 0.369,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.003,
             "note": "from tier_hits"
           },
           {
@@ -7724,11 +7683,11 @@
         "name": "Ashton Jeanty",
         "position": "RB",
         "team": "LV",
-        "projected": 12.137,
+        "projected": 12.187,
         "outlook": {
-          "expected": 0.37,
-          "bust": 0.691,
-          "spike": 0.054
+          "expected": 0.38,
+          "bust": 0.684,
+          "spike": 0.056
         },
         "breakdown": [
           {
@@ -7737,7 +7696,7 @@
           },
           {
             "ruleId": "receiving_td",
-            "points": 1.2
+            "points": 1.25
           },
           {
             "ruleId": "two_point_conversion",
@@ -7809,16 +7768,16 @@
         "name": "Rhamondre Stevenson",
         "position": "RB",
         "team": "NE",
-        "projected": 12.022,
+        "projected": 11.957,
         "outlook": {
-          "expected": 0.49,
-          "bust": 0.613,
-          "spike": 0.087
+          "expected": 0.48,
+          "bust": 0.619,
+          "spike": 0.084
         },
         "breakdown": [
           {
             "ruleId": "rushing_td",
-            "points": 2.05
+            "points": 2
           },
           {
             "ruleId": "receiving_td",
@@ -7838,7 +7797,7 @@
           },
           {
             "ruleId": "rushing_yards_bonus",
-            "points": 0.48599999999999993,
+            "points": 0.4709999999999999,
             "note": "from tier_hits"
           },
           {
@@ -8051,7 +8010,7 @@
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 304.81"
+            "note": "naive per-game avg = 304.58"
           }
         ],
         "source": "Sleeper Projections"
@@ -8061,16 +8020,16 @@
         "name": "Kyren Williams",
         "position": "RB",
         "team": "LAR",
-        "projected": 11.564,
+        "projected": 11.617,
         "outlook": {
-          "expected": 0.63,
-          "bust": 0.533,
-          "spike": 0.132
+          "expected": 0.64,
+          "bust": 0.527,
+          "spike": 0.135
         },
         "breakdown": [
           {
             "ruleId": "rushing_td",
-            "points": 2.6500000000000004
+            "points": 2.7
           },
           {
             "ruleId": "receiving_td",
@@ -8090,7 +8049,7 @@
           },
           {
             "ruleId": "rushing_yards_bonus",
-            "points": 0.32800000000000007,
+            "points": 0.331,
             "note": "from tier_hits"
           },
           {
@@ -8278,6 +8237,46 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "15756",
+        "name": "Jameson Williams",
+        "position": "WR",
+        "team": "DET",
+        "projected": 11.369,
+        "outlook": {
+          "expected": 0.37,
+          "bust": 0.691,
+          "spike": 0.054
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 0.1
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 1.75
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.06
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 6
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.45899999999999996,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 3
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "0510",
         "name": "Pittsburgh Steelers",
         "position": "DEF",
@@ -8396,46 +8395,6 @@
           {
             "ruleId": "reception",
             "points": 2
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "15756",
-        "name": "Jameson Williams",
-        "position": "WR",
-        "team": "DET",
-        "projected": 11.301,
-        "outlook": {
-          "expected": 0.36,
-          "bust": 0.698,
-          "spike": 0.051
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 0.1
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 1.7000000000000002
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.06
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 6
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.44100000000000006,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 3
           }
         ],
         "source": "Sleeper Projections"
@@ -8766,6 +8725,30 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "16681",
+        "name": "Will Reichard",
+        "position": "K",
+        "team": "MIN",
+        "projected": 10.585,
+        "outlook": {
+          "expected": 0,
+          "bust": 1,
+          "spike": 0
+        },
+        "breakdown": [
+          {
+            "ruleId": "extra_point",
+            "points": 2.73
+          },
+          {
+            "ruleId": "field_goal_distance",
+            "points": 7.855400000000001,
+            "note": "expected over made-FG distance mix"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "12860",
         "name": "Ka'imi Fairbairn",
         "position": "K",
@@ -8834,30 +8817,6 @@
           {
             "ruleId": "reception",
             "points": 1
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "16681",
-        "name": "Will Reichard",
-        "position": "K",
-        "team": "MIN",
-        "projected": 10.437,
-        "outlook": {
-          "expected": 0,
-          "bust": 1,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "extra_point",
-            "points": 2.69
-          },
-          {
-            "ruleId": "field_goal_distance",
-            "points": 7.746800000000001,
-            "note": "expected over made-FG distance mix"
           }
         ],
         "source": "Sleeper Projections"
@@ -9016,16 +8975,16 @@
         "name": "T.J. Hockenson",
         "position": "TE",
         "team": "MIN",
-        "projected": 9.995,
+        "projected": 10.095,
         "outlook": {
-          "expected": 0.37,
-          "bust": 0.691,
-          "spike": 0.054
+          "expected": 0.39,
+          "bust": 0.677,
+          "spike": 0.059
         },
         "breakdown": [
           {
             "ruleId": "receiving_td",
-            "points": 1.85
+            "points": 1.9500000000000002
           },
           {
             "ruleId": "two_point_conversion",
@@ -9213,30 +9172,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "16414",
-        "name": "Brandon Aubrey",
-        "position": "K",
-        "team": "DAL",
-        "projected": 9.585,
-        "outlook": {
-          "expected": 0,
-          "bust": 1,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "extra_point",
-            "points": 2.49
-          },
-          {
-            "ruleId": "field_goal_distance",
-            "points": 7.095200000000001,
-            "note": "expected over made-FG distance mix"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "17599",
         "name": "Caleb Douglas",
         "position": "WR",
@@ -9268,6 +9203,30 @@
           {
             "ruleId": "reception",
             "points": 3
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "16414",
+        "name": "Brandon Aubrey",
+        "position": "K",
+        "team": "DAL",
+        "projected": 9.539,
+        "outlook": {
+          "expected": 0,
+          "bust": 1,
+          "spike": 0
+        },
+        "breakdown": [
+          {
+            "ruleId": "extra_point",
+            "points": 2.48
+          },
+          {
+            "ruleId": "field_goal_distance",
+            "points": 7.059000000000001,
+            "note": "expected over made-FG distance mix"
           }
         ],
         "source": "Sleeper Projections"
@@ -9316,6 +9275,55 @@
             "ruleId": "field_goal_distance",
             "points": 6.878000000000001,
             "note": "expected over made-FG distance mix"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "13319",
+        "name": "Aaron Jones Sr.",
+        "position": "RB",
+        "team": "MIN",
+        "projected": 9.488,
+        "outlook": {
+          "expected": 0.45,
+          "bust": 0.638,
+          "spike": 0.075
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 1.55
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 0.7000000000000001
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.06
+          },
+          {
+            "ruleId": "rushing_yards",
+            "points": 4
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 1
+          },
+          {
+            "ruleId": "rushing_yards_bonus",
+            "points": 0.17200000000000001,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.006,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 2
           }
         ],
         "source": "Sleeper Projections"
@@ -9487,55 +9495,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "13319",
-        "name": "Aaron Jones Sr.",
-        "position": "RB",
-        "team": "MIN",
-        "projected": 9.388,
-        "outlook": {
-          "expected": 0.43,
-          "bust": 0.651,
-          "spike": 0.07
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 1.5
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 0.65
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.06
-          },
-          {
-            "ruleId": "rushing_yards",
-            "points": 4
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 1
-          },
-          {
-            "ruleId": "rushing_yards_bonus",
-            "points": 0.17200000000000001,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.006,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 2
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "14600",
         "name": "Joey Slye",
         "position": "K",
@@ -9560,11 +9519,35 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "12437",
+        "name": "Jason Myers",
+        "position": "K",
+        "team": "SEA",
+        "projected": 9.263,
+        "outlook": {
+          "expected": 0,
+          "bust": 1,
+          "spike": 0
+        },
+        "breakdown": [
+          {
+            "ruleId": "extra_point",
+            "points": 2.53
+          },
+          {
+            "ruleId": "field_goal_distance",
+            "points": 6.733200000000001,
+            "note": "expected over made-FG distance mix"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "16441",
         "name": "Tommy DeVito",
         "position": "QB",
         "team": "NE",
-        "projected": 9.264,
+        "projected": 9.258,
         "outlook": {
           "expected": 0.66,
           "bust": 0.517,
@@ -9589,7 +9572,7 @@
           },
           {
             "ruleId": "passing_yards_bonus",
-            "points": 0.07500000000000001,
+            "points": 0.069,
             "note": "from tier_hits"
           },
           {
@@ -9600,30 +9583,6 @@
             "ruleId": "completion_pct",
             "points": 0.10924876004888398,
             "note": "variance-aware (sd=8)"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "12437",
-        "name": "Jason Myers",
-        "position": "K",
-        "team": "SEA",
-        "projected": 9.263,
-        "outlook": {
-          "expected": 0,
-          "bust": 1,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "extra_point",
-            "points": 2.53
-          },
-          {
-            "ruleId": "field_goal_distance",
-            "points": 6.733200000000001,
-            "note": "expected over made-FG distance mix"
           }
         ],
         "source": "Sleeper Projections"
@@ -9793,6 +9752,30 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "11947",
+        "name": "Brandon McManus",
+        "position": "K",
+        "team": "LAR",
+        "projected": 9.003,
+        "outlook": {
+          "expected": 0,
+          "bust": 1,
+          "spike": 0
+        },
+        "breakdown": [
+          {
+            "ruleId": "extra_point",
+            "points": 3.03
+          },
+          {
+            "ruleId": "field_goal_distance",
+            "points": 5.973000000000001,
+            "note": "expected over made-FG distance mix"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "13604",
         "name": "Saquon Barkley",
         "position": "RB",
@@ -9856,30 +9839,6 @@
           {
             "ruleId": "field_goal_distance",
             "points": 6.298800000000001,
-            "note": "expected over made-FG distance mix"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "11947",
-        "name": "Brandon McManus",
-        "position": "K",
-        "team": "LAR",
-        "projected": 8.957,
-        "outlook": {
-          "expected": 0,
-          "bust": 1,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "extra_point",
-            "points": 3.02
-          },
-          {
-            "ruleId": "field_goal_distance",
-            "points": 5.936800000000001,
             "note": "expected over made-FG distance mix"
           }
         ],
@@ -10091,11 +10050,56 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "15972",
+        "name": "Jordan Mason",
+        "position": "RB",
+        "team": "MIN",
+        "projected": 8.83,
+        "outlook": {
+          "expected": 0.5,
+          "bust": 0.607,
+          "spike": 0.09
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 2.1
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 0.4
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.04
+          },
+          {
+            "ruleId": "rushing_yards",
+            "points": 5
+          },
+          {
+            "ruleId": "rushing_yards_bonus",
+            "points": 0.28700000000000003,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.003,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 1
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "16846",
         "name": "Jake Bates",
         "position": "K",
         "team": "DET",
-        "projected": 8.738,
+        "projected": 8.794,
         "outlook": {
           "expected": 0,
           "bust": 1,
@@ -10104,11 +10108,11 @@
         "breakdown": [
           {
             "ruleId": "extra_point",
-            "points": 2.62
+            "points": 2.64
           },
           {
             "ruleId": "field_goal_distance",
-            "points": 6.117800000000001,
+            "points": 6.154000000000001,
             "note": "expected over made-FG distance mix"
           }
         ],
@@ -10139,51 +10143,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "15972",
-        "name": "Jordan Mason",
-        "position": "RB",
-        "team": "MIN",
-        "projected": 8.683,
-        "outlook": {
-          "expected": 0.47,
-          "bust": 0.625,
-          "spike": 0.081
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 2
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 0.35000000000000003
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.04
-          },
-          {
-            "ruleId": "rushing_yards",
-            "points": 5
-          },
-          {
-            "ruleId": "rushing_yards_bonus",
-            "points": 0.29000000000000004,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.003,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 1
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "15979",
         "name": "Cameron Dicker",
         "position": "K",
@@ -10203,6 +10162,46 @@
             "ruleId": "field_goal_distance",
             "points": 6.660800000000001,
             "note": "expected over made-FG distance mix"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "16186",
+        "name": "Jordan Addison",
+        "position": "WR",
+        "team": "MIN",
+        "projected": 8.614,
+        "outlook": {
+          "expected": 0.28,
+          "bust": 0.756,
+          "spike": 0.033
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 0.05
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 1.35
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.02
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 4
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.194,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 3
           }
         ],
         "source": "Sleeper Projections"
@@ -10293,51 +10292,11 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "16186",
-        "name": "Jordan Addison",
-        "position": "WR",
-        "team": "MIN",
-        "projected": 8.561,
-        "outlook": {
-          "expected": 0.27,
-          "bust": 0.763,
-          "spike": 0.031
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 0.05
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 1.3
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.02
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 4
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.191,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 3
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "0524",
         "name": "Minnesota Vikings",
         "position": "DEF",
         "team": "MIN",
-        "projected": 8.43,
+        "projected": 8.47,
         "outlook": {
           "expected": 0,
           "bust": 1,
@@ -10346,11 +10305,11 @@
         "breakdown": [
           {
             "ruleId": "defensive_fumble_recovery",
-            "points": 1.12
+            "points": 1.14
           },
           {
             "ruleId": "defensive_interception",
-            "points": 1.46
+            "points": 1.48
           },
           {
             "ruleId": "defensive_st_td",
@@ -10359,12 +10318,12 @@
           {
             "ruleId": "points_allowed",
             "points": 1,
-            "note": "naive per-game avg = 21.00"
+            "note": "naive per-game avg = 21.50"
           },
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 376.58"
+            "note": "naive per-game avg = 380.18"
           }
         ],
         "source": "Sleeper Projections"
@@ -10495,6 +10454,42 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "16214",
+        "name": "Sam LaPorta",
+        "position": "TE",
+        "team": "DET",
+        "projected": 8.28,
+        "outlook": {
+          "expected": 0.23,
+          "bust": 0.795,
+          "spike": 0.023
+        },
+        "breakdown": [
+          {
+            "ruleId": "receiving_td",
+            "points": 1.1500000000000001
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.04
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 4
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.09,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 3
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "14823",
         "name": "Rico Dowdle",
         "position": "RB",
@@ -10544,42 +10539,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "16214",
-        "name": "Sam LaPorta",
-        "position": "TE",
-        "team": "DET",
-        "projected": 8.227,
-        "outlook": {
-          "expected": 0.22,
-          "bust": 0.803,
-          "spike": 0.021
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 1.1
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.04
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 4
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.08700000000000001,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 3
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "16213",
         "name": "Dalton Kincaid",
         "position": "TE",
@@ -10616,55 +10575,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "17068",
-        "name": "RJ Harvey",
-        "position": "RB",
-        "team": "DEN",
-        "projected": 8.2,
-        "outlook": {
-          "expected": 0.41,
-          "bust": 0.664,
-          "spike": 0.064
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 1.3
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 0.75
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.06
-          },
-          {
-            "ruleId": "rushing_yards",
-            "points": 2
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 2
-          },
-          {
-            "ruleId": "rushing_yards_bonus",
-            "points": 0.078,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.012,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 2
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "0528",
         "name": "Los Angeles Rams",
         "position": "DEF",
@@ -10695,12 +10605,61 @@
           {
             "ruleId": "points_allowed",
             "points": 1,
-            "note": "naive per-game avg = 24.00"
+            "note": "naive per-game avg = 23.75"
           },
           {
             "ruleId": "yards_allowed",
             "points": 4,
-            "note": "naive per-game avg = 340.66"
+            "note": "naive per-game avg = 340.32"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "17068",
+        "name": "RJ Harvey",
+        "position": "RB",
+        "team": "DEN",
+        "projected": 8.15,
+        "outlook": {
+          "expected": 0.4,
+          "bust": 0.67,
+          "spike": 0.062
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 1.25
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 0.75
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.06
+          },
+          {
+            "ruleId": "rushing_yards",
+            "points": 2
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 2
+          },
+          {
+            "ruleId": "rushing_yards_bonus",
+            "points": 0.078,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.012,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 2
           }
         ],
         "source": "Sleeper Projections"
@@ -10798,6 +10757,43 @@
             "ruleId": "field_goal_distance",
             "points": 5.755800000000002,
             "note": "expected over made-FG distance mix"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "0522",
+        "name": "Detroit Lions",
+        "position": "DEF",
+        "team": "DET",
+        "projected": 8.05,
+        "outlook": {
+          "expected": 0,
+          "bust": 1,
+          "spike": 0
+        },
+        "breakdown": [
+          {
+            "ruleId": "defensive_fumble_recovery",
+            "points": 1.06
+          },
+          {
+            "ruleId": "defensive_interception",
+            "points": 1.24
+          },
+          {
+            "ruleId": "defensive_st_td",
+            "points": 0.7500000000000001
+          },
+          {
+            "ruleId": "points_allowed",
+            "points": 1,
+            "note": "naive per-game avg = 25.50"
+          },
+          {
+            "ruleId": "yards_allowed",
+            "points": 4,
+            "note": "naive per-game avg = 350.44"
           }
         ],
         "source": "Sleeper Projections"
@@ -11001,43 +10997,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "0522",
-        "name": "Detroit Lions",
-        "position": "DEF",
-        "team": "DET",
-        "projected": 7.98,
-        "outlook": {
-          "expected": 0,
-          "bust": 1,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "defensive_fumble_recovery",
-            "points": 1.04
-          },
-          {
-            "ruleId": "defensive_interception",
-            "points": 1.24
-          },
-          {
-            "ruleId": "defensive_st_td",
-            "points": 0.7000000000000001
-          },
-          {
-            "ruleId": "points_allowed",
-            "points": 1,
-            "note": "naive per-game avg = 24.50"
-          },
-          {
-            "ruleId": "yards_allowed",
-            "points": 4,
-            "note": "naive per-game avg = 349.67"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "17500",
         "name": "Denzel Boston",
         "position": "WR",
@@ -11167,6 +11126,46 @@
             "ruleId": "yards_allowed",
             "points": 4,
             "note": "naive per-game avg = 355.89"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "16287",
+        "name": "Tre Tucker",
+        "position": "WR",
+        "team": "LV",
+        "projected": 7.778,
+        "outlook": {
+          "expected": 0.31,
+          "bust": 0.733,
+          "spike": 0.039
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 0.05
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 1.5
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.04
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 4
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.188,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 2
           }
         ],
         "source": "Sleeper Projections"
@@ -11389,46 +11388,6 @@
           {
             "ruleId": "reception",
             "points": 3
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "16287",
-        "name": "Tre Tucker",
-        "position": "WR",
-        "team": "LV",
-        "projected": 7.666,
-        "outlook": {
-          "expected": 0.29,
-          "bust": 0.748,
-          "spike": 0.035
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 0.05
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 1.4000000000000001
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.04
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 4
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.17600000000000002,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 2
           }
         ],
         "source": "Sleeper Projections"
@@ -12635,6 +12594,42 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "16778",
+        "name": "Ryan Flournoy",
+        "position": "WR",
+        "team": "DAL",
+        "projected": 6.036,
+        "outlook": {
+          "expected": 0.19,
+          "bust": 0.827,
+          "spike": 0.016
+        },
+        "breakdown": [
+          {
+            "ruleId": "receiving_td",
+            "points": 0.95
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.02
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 3
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.066,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 2
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "17359",
         "name": "Josh Williams",
         "position": "RB",
@@ -12725,47 +12720,11 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "16778",
-        "name": "Ryan Flournoy",
-        "position": "WR",
-        "team": "DAL",
-        "projected": 5.986,
-        "outlook": {
-          "expected": 0.18,
-          "bust": 0.835,
-          "spike": 0.014
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 0.8999999999999999
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.02
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 3
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.066,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 2
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "15779",
         "name": "Romeo Doubs",
         "position": "WR",
         "team": "NE",
-        "projected": 5.986,
+        "projected": 5.983,
         "outlook": {
           "expected": 0.18,
           "bust": 0.835,
@@ -12786,7 +12745,7 @@
           },
           {
             "ruleId": "receiving_yards_bonus",
-            "points": 0.066,
+            "points": 0.063,
             "note": "from tier_hits"
           },
           {
@@ -12977,42 +12936,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "16342",
-        "name": "DeMario Douglas",
-        "position": "WR",
-        "team": "NE",
-        "projected": 5.73,
-        "outlook": {
-          "expected": 0.13,
-          "bust": 0.878,
-          "spike": 0.008
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 0.65
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.02
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 3
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.06,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 2
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "17506",
         "name": "Chris Bell",
         "position": "WR",
@@ -13053,7 +12976,7 @@
         "name": "Mack Hollins",
         "position": "WR",
         "team": "NE",
-        "projected": 5.642,
+        "projected": 5.639,
         "outlook": {
           "expected": 0.11,
           "bust": 0.896,
@@ -13074,7 +12997,7 @@
           },
           {
             "ruleId": "receiving_yards_bonus",
-            "points": 0.07200000000000001,
+            "points": 0.069,
             "note": "from tier_hits"
           },
           {
@@ -13111,6 +13034,42 @@
           {
             "ruleId": "receiving_yards_bonus",
             "points": 0.018000000000000002,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 2
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "16212",
+        "name": "Michael Mayer",
+        "position": "TE",
+        "team": "LV",
+        "projected": 5.594,
+        "outlook": {
+          "expected": 0.11,
+          "bust": 0.896,
+          "spike": 0.006
+        },
+        "breakdown": [
+          {
+            "ruleId": "receiving_td",
+            "points": 0.55
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.02
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 3
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.024,
             "note": "from tier_hits"
           },
           {
@@ -13161,42 +13120,6 @@
         "name": "Greg Dulcich",
         "position": "TE",
         "team": "MIA",
-        "projected": 5.544,
-        "outlook": {
-          "expected": 0.1,
-          "bust": 0.905,
-          "spike": 0.005
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 0.5
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.02
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 3
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.024,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 2
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "16212",
-        "name": "Michael Mayer",
-        "position": "TE",
-        "team": "LV",
         "projected": 5.544,
         "outlook": {
           "expected": 0.1,
@@ -13810,6 +13733,42 @@
           {
             "ruleId": "receiving_yards_bonus",
             "points": 0.015,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 2
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "16342",
+        "name": "DeMario Douglas",
+        "position": "WR",
+        "team": "NE",
+        "projected": 4.727,
+        "outlook": {
+          "expected": 0.13,
+          "bust": 0.878,
+          "spike": 0.008
+        },
+        "breakdown": [
+          {
+            "ruleId": "receiving_td",
+            "points": 0.65
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.02
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 2
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.056999999999999995,
             "note": "from tier_hits"
           },
           {
@@ -14459,6 +14418,42 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "15301",
+        "name": "Tutu Atwell",
+        "position": "WR",
+        "team": "LAR",
+        "projected": 3.771,
+        "outlook": {
+          "expected": 0.14,
+          "bust": 0.869,
+          "spike": 0.009
+        },
+        "breakdown": [
+          {
+            "ruleId": "receiving_td",
+            "points": 0.7000000000000001
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.02
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 2
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.051000000000000004,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 1
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "0506",
         "name": "Cincinnati Bengals",
         "position": "DEF",
@@ -14576,42 +14571,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "15301",
-        "name": "Tutu Atwell",
-        "position": "WR",
-        "team": "LAR",
-        "projected": 3.721,
-        "outlook": {
-          "expected": 0.13,
-          "bust": 0.878,
-          "spike": 0.008
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 0.65
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.02
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 2
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.051000000000000004,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 1
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "0521",
         "name": "Chicago Bears",
         "position": "DEF",
@@ -14716,42 +14675,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "17607",
-        "name": "Eli Raridon",
-        "position": "TE",
-        "team": "NE",
-        "projected": 3.579,
-        "outlook": {
-          "expected": 0.11,
-          "bust": 0.896,
-          "spike": 0.006
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 0.55
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.02
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 2
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.009000000000000001,
-            "note": "from tier_hits"
-          },
-          {
-            "ruleId": "reception",
-            "points": 1
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "16432",
         "name": "Emanuel Wilson",
         "position": "RB",
@@ -14829,6 +14752,42 @@
             "ruleId": "receiving_yards_bonus",
             "points": 0.003,
             "note": "from tier_hits"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "16647",
+        "name": "Brevyn Spann-Ford",
+        "position": "TE",
+        "team": "DAL",
+        "projected": 3.429,
+        "outlook": {
+          "expected": 0.08,
+          "bust": 0.923,
+          "spike": 0.003
+        },
+        "breakdown": [
+          {
+            "ruleId": "receiving_td",
+            "points": 0.4
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.02
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 1
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.009000000000000001,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 2
           }
         ],
         "source": "Sleeper Projections"
@@ -14946,7 +14905,7 @@
           {
             "ruleId": "points_allowed",
             "points": 1,
-            "note": "naive per-game avg = 27.50"
+            "note": "naive per-game avg = 27.75"
           }
         ],
         "source": "Sleeper Projections"
@@ -15450,6 +15409,46 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "15786",
+        "name": "Jalen Nailor",
+        "position": "WR",
+        "team": "LV",
+        "projected": 2.688,
+        "outlook": {
+          "expected": 0.13,
+          "bust": 0.878,
+          "spike": 0.008
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 0.05
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 0.6
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.02
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 1
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.018000000000000002,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 1
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "0503",
         "name": "Miami Dolphins",
         "position": "DEF",
@@ -15508,6 +15507,42 @@
           {
             "ruleId": "receiving_yards_bonus",
             "points": 0.021,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 1
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "17607",
+        "name": "Eli Raridon",
+        "position": "TE",
+        "team": "NE",
+        "projected": 2.579,
+        "outlook": {
+          "expected": 0.11,
+          "bust": 0.896,
+          "spike": 0.006
+        },
+        "breakdown": [
+          {
+            "ruleId": "receiving_td",
+            "points": 0.55
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.02
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 1
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.009000000000000001,
             "note": "from tier_hits"
           },
           {
@@ -15879,6 +15914,42 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "16221",
+        "name": "Luke Schoonmaker",
+        "position": "TE",
+        "team": "DAL",
+        "projected": 2.426,
+        "outlook": {
+          "expected": 0.08,
+          "bust": 0.923,
+          "spike": 0.003
+        },
+        "breakdown": [
+          {
+            "ruleId": "receiving_td",
+            "points": 0.4
+          },
+          {
+            "ruleId": "two_point_conversion",
+            "points": 0.02
+          },
+          {
+            "ruleId": "receiving_yards",
+            "points": 1
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.006,
+            "note": "from tier_hits"
+          },
+          {
+            "ruleId": "reception",
+            "points": 1
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "14870",
         "name": "Adam Trautman",
         "position": "TE",
@@ -16194,42 +16265,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "15786",
-        "name": "Jalen Nailor",
-        "position": "WR",
-        "team": "LV",
-        "projected": 1.585,
-        "outlook": {
-          "expected": 0.11,
-          "bust": 0.896,
-          "spike": 0.006
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 0.05
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 0.5
-          },
-          {
-            "ruleId": "two_point_conversion",
-            "points": 0.02
-          },
-          {
-            "ruleId": "receiving_yards",
-            "points": 1
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.015,
-            "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "17098",
         "name": "Tory Horton",
         "position": "WR",
@@ -16530,16 +16565,16 @@
         "name": "Corey Kiner",
         "position": "RB",
         "team": "NE",
-        "projected": 1.233,
+        "projected": 1.289,
         "outlook": {
-          "expected": 0.04,
-          "bust": 0.961,
+          "expected": 0.05,
+          "bust": 0.951,
           "spike": 0.001
         },
         "breakdown": [
           {
             "ruleId": "rushing_td",
-            "points": 0.15
+            "points": 0.2
           },
           {
             "ruleId": "receiving_td",
@@ -16551,7 +16586,7 @@
           },
           {
             "ruleId": "rushing_yards_bonus",
-            "points": 0.033,
+            "points": 0.039,
             "note": "from tier_hits"
           }
         ],
@@ -17281,6 +17316,30 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "16619",
+        "name": "Troy Franklin",
+        "position": "WR",
+        "team": "DEN",
+        "projected": 0.262,
+        "outlook": {
+          "expected": 0.05,
+          "bust": 0.951,
+          "spike": 0.001
+        },
+        "breakdown": [
+          {
+            "ruleId": "receiving_td",
+            "points": 0.25
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.012,
+            "note": "from tier_hits"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "14815",
         "name": "DeeJay Dallas",
         "position": "RB",
@@ -17327,6 +17386,30 @@
           {
             "ruleId": "receiving_yards_bonus",
             "points": 0.012,
+            "note": "from tier_hits"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "17706",
+        "name": "Malik Benson",
+        "position": "WR",
+        "team": "LV",
+        "projected": 0.259,
+        "outlook": {
+          "expected": 0.05,
+          "bust": 0.951,
+          "spike": 0.001
+        },
+        "breakdown": [
+          {
+            "ruleId": "receiving_td",
+            "points": 0.25
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.009000000000000001,
             "note": "from tier_hits"
           }
         ],
@@ -17553,11 +17636,11 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "16183",
-        "name": "Jalin Hyatt",
-        "position": "WR",
-        "team": "NYG",
-        "projected": 0.209,
+        "playerId": "17267",
+        "name": "Lan Larison",
+        "position": "RB",
+        "team": "NE",
+        "projected": 0.212,
         "outlook": {
           "expected": 0.04,
           "bust": 0.961,
@@ -17565,22 +17648,26 @@
         },
         "breakdown": [
           {
-            "ruleId": "receiving_td",
-            "points": 0.2
+            "ruleId": "rushing_td",
+            "points": 0.1
           },
           {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.009000000000000001,
+            "ruleId": "receiving_td",
+            "points": 0.1
+          },
+          {
+            "ruleId": "rushing_yards_bonus",
+            "points": 0.012,
             "note": "from tier_hits"
           }
         ],
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "17321",
-        "name": "Brennan Presley",
+        "playerId": "16183",
+        "name": "Jalin Hyatt",
         "position": "WR",
-        "team": "LAR",
+        "team": "NYG",
         "projected": 0.209,
         "outlook": {
           "expected": 0.04,
@@ -17768,10 +17855,90 @@
         "source": "Sleeper Projections"
       },
       {
+        "playerId": "15726",
+        "name": "Ronnie Rivers",
+        "position": "RB",
+        "team": "LAR",
+        "projected": 0.162,
+        "outlook": {
+          "expected": 0.03,
+          "bust": 0.97,
+          "spike": 0
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 0.1
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 0.05
+          },
+          {
+            "ruleId": "rushing_yards_bonus",
+            "points": 0.012,
+            "note": "from tier_hits"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "16613",
+        "name": "Dylan Laube",
+        "position": "RB",
+        "team": "LV",
+        "projected": 0.162,
+        "outlook": {
+          "expected": 0.03,
+          "bust": 0.97,
+          "spike": 0
+        },
+        "breakdown": [
+          {
+            "ruleId": "rushing_td",
+            "points": 0.1
+          },
+          {
+            "ruleId": "receiving_td",
+            "points": 0.05
+          },
+          {
+            "ruleId": "rushing_yards_bonus",
+            "points": 0.012,
+            "note": "from tier_hits"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
         "playerId": "12785",
         "name": "Demarcus Robinson",
         "position": "WR",
         "team": "SF",
+        "projected": 0.159,
+        "outlook": {
+          "expected": 0.03,
+          "bust": 0.97,
+          "spike": 0
+        },
+        "breakdown": [
+          {
+            "ruleId": "receiving_td",
+            "points": 0.15
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.009000000000000001,
+            "note": "from tier_hits"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "15941",
+        "name": "Dareke Young",
+        "position": "WR",
+        "team": "LV",
         "projected": 0.159,
         "outlook": {
           "expected": 0.03,
@@ -17868,6 +18035,30 @@
         "name": "Brock Wright",
         "position": "TE",
         "team": "DET",
+        "projected": 0.153,
+        "outlook": {
+          "expected": 0.03,
+          "bust": 0.97,
+          "spike": 0
+        },
+        "breakdown": [
+          {
+            "ruleId": "receiving_td",
+            "points": 0.15
+          },
+          {
+            "ruleId": "receiving_yards_bonus",
+            "points": 0.003,
+            "note": "from tier_hits"
+          }
+        ],
+        "source": "Sleeper Projections"
+      },
+      {
+        "playerId": "15909",
+        "name": "James Mitchell",
+        "position": "TE",
+        "team": "DAL",
         "projected": 0.153,
         "outlook": {
           "expected": 0.03,
@@ -17997,34 +18188,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "15726",
-        "name": "Ronnie Rivers",
-        "position": "RB",
-        "team": "LAR",
-        "projected": 0.112,
-        "outlook": {
-          "expected": 0.02,
-          "bust": 0.98,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 0.05
-          },
-          {
-            "ruleId": "receiving_td",
-            "points": 0.05
-          },
-          {
-            "ruleId": "rushing_yards_bonus",
-            "points": 0.012,
-            "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "16752",
         "name": "Isaiah Davis",
         "position": "RB",
@@ -18081,30 +18244,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "16613",
-        "name": "Dylan Laube",
-        "position": "RB",
-        "team": "LV",
-        "projected": 0.112,
-        "outlook": {
-          "expected": 0.02,
-          "bust": 0.98,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 0.1
-          },
-          {
-            "ruleId": "rushing_yards_bonus",
-            "points": 0.012,
-            "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "16191",
         "name": "Cedric Tillman",
         "position": "WR",
@@ -18129,58 +18268,10 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "17043",
-        "name": "TreVeyon Henderson",
-        "position": "RB",
-        "team": "NE",
-        "projected": 0.109,
-        "outlook": {
-          "expected": 0.02,
-          "bust": 0.98,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 0.1
-          },
-          {
-            "ruleId": "rushing_yards_bonus",
-            "points": 0.009000000000000001,
-            "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "15772",
         "name": "Britain Covey",
         "position": "WR",
         "team": "PHI",
-        "projected": 0.106,
-        "outlook": {
-          "expected": 0.02,
-          "bust": 0.98,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 0.1
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.006,
-            "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "16619",
-        "name": "Troy Franklin",
-        "position": "WR",
-        "team": "DEN",
         "projected": 0.106,
         "outlook": {
           "expected": 0.02,
@@ -18325,58 +18416,10 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "16647",
-        "name": "Brevyn Spann-Ford",
-        "position": "TE",
-        "team": "DAL",
-        "projected": 0.103,
-        "outlook": {
-          "expected": 0.02,
-          "bust": 0.98,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 0.1
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.003,
-            "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "17644",
         "name": "Tanner Koziol",
         "position": "TE",
         "team": "JAX",
-        "projected": 0.103,
-        "outlook": {
-          "expected": 0.02,
-          "bust": 0.98,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 0.1
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.003,
-            "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "16221",
-        "name": "Luke Schoonmaker",
-        "position": "TE",
-        "team": "DAL",
         "projected": 0.103,
         "outlook": {
           "expected": 0.02,
@@ -18645,30 +18688,6 @@
         "source": "Sleeper Projections"
       },
       {
-        "playerId": "17267",
-        "name": "Lan Larison",
-        "position": "RB",
-        "team": "NE",
-        "projected": 0.062,
-        "outlook": {
-          "expected": 0.01,
-          "bust": 0.99,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "rushing_td",
-            "points": 0.05
-          },
-          {
-            "ruleId": "rushing_yards_bonus",
-            "points": 0.012,
-            "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
         "playerId": "14108",
         "name": "Greg Dortch",
         "position": "WR",
@@ -18697,54 +18716,6 @@
         "name": "Jalen Reagor",
         "position": "WR",
         "team": "MIA",
-        "projected": 0.056,
-        "outlook": {
-          "expected": 0.01,
-          "bust": 0.99,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 0.05
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.006,
-            "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "15941",
-        "name": "Dareke Young",
-        "position": "WR",
-        "team": "LV",
-        "projected": 0.056,
-        "outlook": {
-          "expected": 0.01,
-          "bust": 0.99,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 0.05
-          },
-          {
-            "ruleId": "receiving_yards_bonus",
-            "points": 0.006,
-            "note": "from tier_hits"
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "17706",
-        "name": "Malik Benson",
-        "position": "WR",
-        "team": "LV",
         "projected": 0.056,
         "outlook": {
           "expected": 0.01,
@@ -19089,25 +19060,6 @@
         "name": "Devin Culp",
         "position": "TE",
         "team": "MIN",
-        "projected": 0.05,
-        "outlook": {
-          "expected": 0.01,
-          "bust": 0.99,
-          "spike": 0
-        },
-        "breakdown": [
-          {
-            "ruleId": "receiving_td",
-            "points": 0.05
-          }
-        ],
-        "source": "Sleeper Projections"
-      },
-      {
-        "playerId": "15909",
-        "name": "James Mitchell",
-        "position": "TE",
-        "team": "DAL",
         "projected": 0.05,
         "outlook": {
           "expected": 0.01,
@@ -19748,12 +19700,6 @@
       {
         "name": "Jaden Bradley",
         "team": "WAS",
-        "pos": "wr",
-        "position": "WR"
-      },
-      {
-        "name": "Jeshaun Jones",
-        "team": "MIN",
         "pos": "wr",
         "position": "WR"
       },
@@ -20639,9 +20585,9 @@
         "17736",
         "15604"
       ],
-      "currentTotal": 127.297,
+      "currentTotal": 127.437,
       "unfilled": [],
-      "considered": 274,
+      "considered": 271,
       "poolSize": 847,
       "closeBand": 2,
       "board": [
@@ -20651,21 +20597,21 @@
           "position": "DEF",
           "team": "WAS",
           "projected": 11.18,
-          "gain": 2.75,
+          "gain": 2.71,
           "starts": true,
           "fillsEmptySlot": false,
-          "margin": 2.75,
+          "margin": 2.71,
           "wouldBeat": {
             "name": "Minnesota Vikings",
             "slot": "DEF",
-            "projected": 8.43
+            "projected": 8.47
           },
           "verdict": "upgrade",
           "article": null,
           "displaces": {
             "name": "Minnesota Vikings",
             "position": "DEF",
-            "projected": 8.43
+            "projected": 8.47
           },
           "coversBye": [],
           "claim": {
@@ -20687,11 +20633,11 @@
           "gain": 0,
           "starts": false,
           "fillsEmptySlot": false,
-          "margin": -0.13,
+          "margin": -0.17,
           "wouldBeat": {
             "name": "Minnesota Vikings",
             "slot": "DEF",
-            "projected": 8.43
+            "projected": 8.47
           },
           "verdict": "close",
           "article": null,
@@ -20715,11 +20661,11 @@
           "gain": 0,
           "starts": false,
           "fillsEmptySlot": false,
-          "margin": -0.43,
+          "margin": -0.47,
           "wouldBeat": {
             "name": "Minnesota Vikings",
             "slot": "DEF",
-            "projected": 8.43
+            "projected": 8.47
           },
           "verdict": "close",
           "article": null,
@@ -20743,11 +20689,11 @@
           "gain": 0,
           "starts": false,
           "fillsEmptySlot": false,
-          "margin": -0.52,
+          "margin": -0.56,
           "wouldBeat": {
             "name": "Minnesota Vikings",
             "slot": "DEF",
-            "projected": 8.43
+            "projected": 8.47
           },
           "verdict": "close",
           "article": null,
@@ -20771,11 +20717,11 @@
           "gain": 0,
           "starts": false,
           "fillsEmptySlot": false,
-          "margin": -0.6,
+          "margin": -0.64,
           "wouldBeat": {
             "name": "Minnesota Vikings",
             "slot": "DEF",
-            "projected": 8.43
+            "projected": 8.47
           },
           "verdict": "close",
           "article": null,
@@ -20903,6 +20849,34 @@
           }
         },
         {
+          "playerId": "11947",
+          "name": "Brandon McManus",
+          "position": "K",
+          "team": "LAR",
+          "projected": 9.003,
+          "gain": 0,
+          "starts": false,
+          "fillsEmptySlot": false,
+          "margin": -1.515,
+          "wouldBeat": {
+            "name": "Ka'imi Fairbairn",
+            "slot": "K",
+            "projected": 10.518
+          },
+          "verdict": "close",
+          "article": null,
+          "displaces": null,
+          "coversBye": [],
+          "claim": {
+            "verdict": "hold",
+            "reasons": [
+              "does not improve this week's lineup"
+            ],
+            "bar": 2,
+            "fillsGap": false
+          }
+        },
+        {
           "playerId": "17668",
           "name": "Trey Smack",
           "position": "K",
@@ -20931,43 +20905,15 @@
           }
         },
         {
-          "playerId": "11947",
-          "name": "Brandon McManus",
-          "position": "K",
-          "team": "LAR",
-          "projected": 8.957,
-          "gain": 0,
-          "starts": false,
-          "fillsEmptySlot": false,
-          "margin": -1.561,
-          "wouldBeat": {
-            "name": "Ka'imi Fairbairn",
-            "slot": "K",
-            "projected": 10.518
-          },
-          "verdict": "close",
-          "article": null,
-          "displaces": null,
-          "coversBye": [],
-          "claim": {
-            "verdict": "hold",
-            "reasons": [
-              "does not improve this week's lineup"
-            ],
-            "bar": 2,
-            "fillsGap": false
-          }
-        },
-        {
           "playerId": "16846",
           "name": "Jake Bates",
           "position": "K",
           "team": "DET",
-          "projected": 8.738,
+          "projected": 8.794,
           "gain": 0,
           "starts": false,
           "fillsEmptySlot": false,
-          "margin": -1.78,
+          "margin": -1.724,
           "wouldBeat": {
             "name": "Ka'imi Fairbairn",
             "slot": "K",
@@ -20992,12 +20938,12 @@
           "playerId": "16186",
           "name": "Jordan Addison",
           "position": "WR",
-          "projected": 8.561,
+          "projected": 8.614,
           "depth": 6,
           "slots": 3,
           "surplus": 3,
-          "behind": 4.408,
-          "ceiling": 0.031,
+          "behind": 4.355,
+          "ceiling": 0.033,
           "article": null,
           "dropAdvised": false,
           "reason": [
@@ -21076,12 +21022,12 @@
           "playerId": "12611",
           "name": "Jared Goff",
           "position": "QB",
-          "projected": 21.525,
+          "projected": 21.78,
           "depth": 2,
           "slots": 1,
           "surplus": 1,
-          "behind": 11.207,
-          "ceiling": 0.355,
+          "behind": 10.952,
+          "ceiling": 0.37,
           "article": null,
           "dropAdvised": false,
           "reason": [
@@ -21096,7 +21042,7 @@
           "depth": 2,
           "slots": 2,
           "surplus": 0,
-          "behind": 2.563,
+          "behind": 2.663,
           "ceiling": 0.031,
           "article": null,
           "dropAdvised": false,
@@ -21244,11 +21190,11 @@
             "name": "Washington Commanders",
             "team": "WAS",
             "projected": 11.18,
-            "gain": 2.75,
+            "gain": 2.71,
             "starts": true,
             "displaces": {
               "name": "Minnesota Vikings",
-              "projected": 8.43
+              "projected": 8.47
             }
           },
           {
@@ -21417,21 +21363,21 @@
             "position": "DEF",
             "team": "WAS",
             "projected": 11.18,
-            "gain": 2.75,
+            "gain": 2.71,
             "starts": true,
             "fillsEmptySlot": false,
-            "margin": 2.75,
+            "margin": 2.71,
             "wouldBeat": {
               "name": "Minnesota Vikings",
               "slot": "DEF",
-              "projected": 8.43
+              "projected": 8.47
             },
             "verdict": "upgrade",
             "article": null,
             "displaces": {
               "name": "Minnesota Vikings",
               "position": "DEF",
-              "projected": 8.43
+              "projected": 8.47
             },
             "coversBye": [],
             "claim": {
@@ -21453,9 +21399,9 @@
         "dropFloor": 3.206,
         "positionFloor": {
           "RB": 3.206,
-          "WR": 8.561,
-          "QB": 21.525,
-          "DEF": 8.43,
+          "WR": 8.614,
+          "QB": 21.78,
+          "DEF": 8.47,
           "K": 10.518,
           "TE": 7.432
         },
@@ -21503,58 +21449,18 @@
     },
     "projectionDir": "data/current_season/weeks/wk15/projections/",
     "scheduleLoaded": true,
-    "lineSource": "ESPN / Draft Kings",
+    "lineSource": "ESPN / DraftKings",
     "lineTotals": true,
     "lines": [
       {
-        "team": "ARI",
-        "spread": 4.5,
-        "total": 43.5
-      },
-      {
-        "team": "DAL",
-        "spread": 3.5,
-        "total": 51.5
-      },
-      {
-        "team": "DEN",
-        "spread": -6.5,
-        "total": 44.5
-      },
-      {
-        "team": "DET",
-        "spread": 3.5,
-        "total": 45.5
-      },
-      {
         "team": "KC",
         "spread": -10.5,
-        "total": 36.5
-      },
-      {
-        "team": "LAR",
-        "spread": -3.5,
-        "total": 51.5
-      },
-      {
-        "team": "LV",
-        "spread": 6.5,
-        "total": 44.5
-      },
-      {
-        "team": "MIN",
-        "spread": -3.5,
-        "total": 45.5
+        "total": 37.5
       },
       {
         "team": "NE",
         "spread": 10.5,
-        "total": 36.5
-      },
-      {
-        "team": "NYJ",
-        "spread": -4.5,
-        "total": 43.5
+        "total": 37.5
       }
     ],
     "unpricedPositions": [],
@@ -21641,8 +21547,8 @@
         "position": "QB",
         "team": "DET",
         "onBye": false,
-        "spread": 3.5,
-        "gameTotal": 45.5,
+        "spread": null,
+        "gameTotal": null,
         "matchup": {
           "opponent": "MIN",
           "isHome": false,
@@ -21698,8 +21604,8 @@
         "position": "DEF",
         "team": "MIN",
         "onBye": false,
-        "spread": -3.5,
-        "gameTotal": 45.5,
+        "spread": null,
+        "gameTotal": null,
         "matchup": {
           "opponent": "DET",
           "isHome": true,
@@ -21812,8 +21718,8 @@
         "position": "TE",
         "team": "MIN",
         "onBye": false,
-        "spread": -3.5,
-        "gameTotal": 45.5,
+        "spread": null,
+        "gameTotal": null,
         "matchup": {
           "opponent": "DET",
           "isHome": true,
@@ -21850,8 +21756,8 @@
         "position": "WR",
         "team": "MIN",
         "onBye": false,
-        "spread": -3.5,
-        "gameTotal": 45.5,
+        "spread": null,
+        "gameTotal": null,
         "matchup": {
           "opponent": "DET",
           "isHome": true,
@@ -21866,7 +21772,7 @@
     ]
   },
   "warnings": [
-    "Not yet priced: MIA at GB; IND at TEN; CLE at NYG; BAL at PIT; NO at TB; ATL at WAS; CIN at CAR; JAX at HOU; SF at LAC; SEA at PHI; CHI at BUF.",
+    "Not yet priced: SF at LAC; SEA at PHI; CHI at BUF; MIA at GB; IND at TEN; CLE at NYG; BAL at PIT; NO at TB; ATL at WAS; CIN at CAR; JAX at HOU; NYJ at ARI; DEN at LV; DAL at LAR; DET at MIN.",
     "Override for Bucky Irving (week 15): not found in projections",
     "Override for Sean Tucker (week 15): copyFrom Bucky Irving not found"
   ],

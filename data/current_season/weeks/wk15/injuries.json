@@ -1,6 +1,6 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-20T20:13:49.735Z",
+ "fetchedAt": "2026-12-21T11:01:52.350Z",
  "week": 15,
  "players": [
   {
@@ -84,6 +84,38 @@
    "bodyPart": "Ankle"
   },
   {
+   "sleeperId": "5995",
+   "name": "Justice Hill",
+   "pos": "rb",
+   "team": "BAL",
+   "status": "Questionable",
+   "bodyPart": "Concussion"
+  },
+  {
+   "sleeperId": "6798",
+   "name": "Jalen Reagor",
+   "pos": "wr",
+   "team": "MIA",
+   "status": "Questionable",
+   "bodyPart": "Groin"
+  },
+  {
+   "sleeperId": "7547",
+   "name": "Amon-Ra St. Brown",
+   "pos": "wr",
+   "team": "DET",
+   "status": "Out",
+   "bodyPart": "Ribs"
+  },
+  {
+   "sleeperId": "9509",
+   "name": "Bijan Robinson",
+   "pos": "rb",
+   "team": "ATL",
+   "status": "Questionable",
+   "bodyPart": "Knee"
+  },
+  {
    "sleeperId": "12533",
    "name": "Jacory Croskey-Merritt",
    "pos": "rb",
@@ -100,12 +132,28 @@
    "bodyPart": "Ankle"
   },
   {
+   "sleeperId": "4972",
+   "name": "Mason Rudolph",
+   "pos": "qb",
+   "team": "PIT",
+   "status": "Questionable",
+   "bodyPart": "Hamstring"
+  },
+  {
    "sleeperId": "8112",
    "name": "Drake London",
    "pos": "wr",
    "team": "ATL",
    "status": "Out",
    "bodyPart": "Concussion"
+  },
+  {
+   "sleeperId": "11994",
+   "name": "Kameron Johnson",
+   "pos": "wr",
+   "team": "TB",
+   "status": "Questionable",
+   "bodyPart": "Leg"
   },
   {
    "sleeperId": "12544",
@@ -116,12 +164,28 @@
    "bodyPart": "Shoulder"
   },
   {
+   "sleeperId": "9224",
+   "name": "Chase Brown",
+   "pos": "rb",
+   "team": "CIN",
+   "status": "Questionable",
+   "bodyPart": "Ankle"
+  },
+  {
    "sleeperId": "11643",
    "name": "Jaylen Wright",
    "pos": "rb",
    "team": "MIA",
    "status": "Questionable",
    "bodyPart": "Shoulder"
+  },
+  {
+   "sleeperId": "5850",
+   "name": "Josh Jacobs",
+   "pos": "rb",
+   "team": "GB",
+   "status": "Questionable",
+   "bodyPart": "Illness"
   },
   {
    "sleeperId": "11566",
@@ -132,12 +196,12 @@
    "bodyPart": "Arm"
   },
   {
-   "sleeperId": "5844",
-   "name": "T.J. Hockenson",
+   "sleeperId": "12518",
+   "name": "Tyler Warren",
    "pos": "te",
-   "team": "MIN",
+   "team": "IND",
    "status": "Questionable",
-   "bodyPart": "Illness"
+   "bodyPart": "Concussion"
   },
   {
    "sleeperId": "11292",
@@ -1004,6 +1068,14 @@
    "bodyPart": "Undisclosed"
   },
   {
+   "sleeperId": "11648",
+   "name": "Kedon Slovis",
+   "pos": "qb",
+   "team": "ARI",
+   "status": "Out",
+   "bodyPart": "Abdomen"
+  },
+  {
    "sleeperId": "7523",
    "name": "Trevor Lawrence",
    "pos": "qb",
@@ -1106,6 +1178,14 @@
    "team": null,
    "status": "Questionable",
    "bodyPart": "Foot"
+  },
+  {
+   "sleeperId": "12775",
+   "name": "Max Brosmer",
+   "pos": "qb",
+   "team": "MIN",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "9226",
@@ -1322,6 +1402,14 @@
    "team": null,
    "status": "Questionable",
    "bodyPart": "Undisclosed"
+  },
+  {
+   "sleeperId": "13275",
+   "name": "Ty Simpson",
+   "pos": "qb",
+   "team": "LAR",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "8423",
@@ -1668,6 +1756,14 @@
    "bodyPart": "Undisclosed"
   },
   {
+   "sleeperId": "3161",
+   "name": "Carson Wentz",
+   "pos": "qb",
+   "team": "MIN",
+   "status": "Out",
+   "bodyPart": "Back"
+  },
+  {
    "sleeperId": "12705",
    "name": "Graham Mertz",
    "pos": "qb",
@@ -2012,6 +2108,14 @@
    "bodyPart": "Coach's Decision"
   },
   {
+   "sleeperId": "13011",
+   "name": "Brennan Presley",
+   "pos": "wr",
+   "team": "LAR",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "2505",
    "name": "Darren Waller",
    "pos": "te",
@@ -2056,6 +2160,14 @@
    "name": "Taylen Green",
    "pos": "qb",
    "team": "CLE",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
+   "sleeperId": "11911",
+   "name": "Jeshaun Jones",
+   "pos": "wr",
+   "team": "MIN",
    "status": "Out",
    "bodyPart": "Coach's Decision"
   },
