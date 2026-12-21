@@ -62,7 +62,6 @@ jobs:
         env:
           PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
           PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: node scripts/send_alerts.mjs
 
       - name: Save the new data back to the repository
