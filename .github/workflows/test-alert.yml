@@ -1,0 +1,24 @@
+name: test-alert
+on:
+  push:
+    paths: ['.github/workflows/test-alert.yml']
+  workflow_dispatch:
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send Pushover test
+        env:
+          PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
+          PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
+        run: |
+          test -n "$PUSHOVER_TOKEN" || { echo "PUSHOVER_TOKEN missing"; exit 1; }
+          test -n "$PUSHOVER_USER" || { echo "PUSHOVER_USER missing"; exit 1; }
+          curl -sS --fail-with-body https://api.pushover.net/1/messages.json \
+            --form-string "token=$PUSHOVER_TOKEN" \
+            --form-string "user=$PUSHOVER_USER" \
+            --form-string "title=Gonculators: lineup needs a change" \
+            --form-string "message=TEST. Malik Nabers is ruled out but is in your MFL lineup. Start Rashid Shaheed instead (about +6.8). Kickoff Sunday 1:00 pm." \
+            --form-string "priority=1" \
+            --form-string "url=https://havenhill15024.github.io/gonculators/" \
+            --form-string "url_title=Open the Gonculators page"
