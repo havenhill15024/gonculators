@@ -324,7 +324,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "3622",
             "fullName": "Arrowhead Stadium",
@@ -996,8 +996,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $124",
-              "numberAvailable": 2104,
+              "summary": "Tickets as low as $138",
+              "numberAvailable": 1375,
               "links": [
                 {
                   "href": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-5-2026/production/6491112?wsUser=717"
@@ -1069,7 +1069,7 @@
                 "displayName": "DraftKings"
               },
               "details": "KC -10.5",
-              "overUnder": 37.5,
+              "overUnder": 36.5,
               "spread": -10.5,
               "awayTeamOdds": {
                 "favorite": false,
@@ -1102,7 +1102,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-598",
+                    "odds": "-640",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1134,7 +1134,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+445",
+                    "odds": "+469",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1242,8 +1242,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o37.5",
-                    "odds": "-101",
+                    "line": "o36.5",
+                    "odds": "-124",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1251,7 +1251,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0OU84695700O3750_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0OU84695700O3650_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -1264,7 +1264,7 @@
                           "gameId": 401873139,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:37.5"
+                          "betDetails": "Over:36.5"
                         }
                       }
                     }
@@ -1276,8 +1276,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u37.5",
-                    "odds": "-119",
+                    "line": "u36.5",
+                    "odds": "+103",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1285,7 +1285,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0OU84695700U3750_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0OU84695700U3650_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -1298,7 +1298,7 @@
                           "gameId": 401873139,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:37.5"
+                          "betDetails": "Under:36.5"
                         }
                       }
                     }
@@ -1367,8 +1367,8 @@
       ],
       "weather": {
         "displayValue": "Cloudy",
-        "temperature": 54,
-        "highTemperature": 54,
+        "temperature": 56,
+        "highTemperature": 56,
         "conditionId": "7",
         "link": {
           "language": "en-US",
