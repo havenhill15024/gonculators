@@ -1540,8 +1540,26 @@ const lineupCheck = (() => {
   };
 })();
 
+// Kickoff per NFL team for the week ahead (epoch ms), so the page can show
+// each player's game day and time. Read from the same MFL schedule the
+// lineup check uses; empty if the schedule isn't posted yet.
+const kickoffByTeam = (() => {
+  const out = {};
+  try {
+    const sched = JSON.parse(readFileSync(join(weeksRoot, `wk${String(nextWeek).padStart(2, '0')}`, 'nflSchedule.json'), 'utf8'));
+    const ms = sched?.nflSchedule?.matchup;
+    for (const m of (Array.isArray(ms) ? ms : ms ? [ms] : [])) {
+      const k = Number(m.kickoff) * 1000;
+      if (!k) continue;
+      for (const t of (Array.isArray(m.team) ? m.team : [m.team])) if (t?.id) out[standardTeam(t.id)] = k;
+    }
+  } catch { /* no schedule yet */ }
+  return out;
+})();
+
 const thisWeek = {
   week: nextWeek,
+  kickoffs: kickoffByTeam,
   lineupCheck,
   playoffOutlook,
   overrides: overridesApplied.filter(a => a.ok && a.week === nextWeek).map(a => ({ name: a.name, note: a.note })),

@@ -378,8 +378,7 @@ export function parseWeeklyResultsJson(json) {
   const week = num(W.week);
   const byFranchise = new Map();
 
-  const matchups = asArray(W.matchup).map(m => {
-    const franchises = asArray(m.franchise).map(f => {
+  const toEntry = f => {
       const entry = {
         id: String(f.id ?? ''),
         result: String(f.result ?? '').toUpperCase() || null,
@@ -409,9 +408,22 @@ export function parseWeeklyResultsJson(json) {
         : null;
       byFranchise.set(entry.id, entry);
       return entry;
-    });
+  };
+
+  const matchups = asArray(W.matchup).map(m => {
+    const franchises = asArray(m.franchise).map(toEntry);
     return { franchises, regularSeason: m.regularSeason === '1' || m.regularSeason === 1 };
   });
+
+  // Teams with no game that week are listed flat under weeklyResults.franchise,
+  // outside any matchup. This happens in the playoff weeks to every team that
+  // is not in a playoff game. They still have scores, so they still count as a
+  // scored week for that team. Missing this kept the Gonculators' page on week
+  // 15 after week 15 was over (2026-12-25), because the page decides which
+  // week comes next from the last week it sees as scored for its own team.
+  for (const f of asArray(W.franchise)) {
+    if (!byFranchise.has(String(f.id ?? ''))) toEntry(f);
+  }
 
   return { week, matchups, byFranchise };
 }

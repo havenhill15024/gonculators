@@ -123,12 +123,27 @@ function injTag(inj) {
   return `<span class="tag ${cls}" title="${esc(title)}">${esc(inj.label)}</span>`;
 }
 
+// Kickoffs for the week ahead, keyed by team; set once the data loads.
+let KICKOFFS = {};
+
+// "Sat 4:30 pm ET" in Eastern time, whatever time zone the phone is in.
+function kickoffText(team) {
+  const ms = KICKOFFS[team];
+  if (!ms) return '';
+  const d = new Date(ms);
+  const day = d.toLocaleDateString('en-US', { weekday: 'short', timeZone: 'America/New_York' });
+  const time = d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' })
+    .replace(' AM', ' am').replace(' PM', ' pm');
+  return `${day} ${time} ET`;
+}
+
 function gameLine(r) {
   if (!r) return '';
   const m = r.matchup;
   const parts = [r.team];
   if (m?.opponent) parts.push(`${m.isHome ? 'vs' : 'at'} ${m.opponent}`);
-  return parts.join(' ');
+  const ko = kickoffText(r.team);
+  return parts.join(' ') + (ko ? ` · ${ko}` : '');
 }
 
 // The spending dial. Each phone remembers its own setting, so Will and his
@@ -146,6 +161,7 @@ let DATA = null;
 function render(d) {
   DATA = d;
   const tw = d.thisWeek;
+  KICKOFFS = tw?.kickoffs ?? {};
   const rec = d.season?.record;
   const last = d.weeks?.filter(w => w.scored).at(-1);
   $('#team').textContent = d.league.franchiseName;
