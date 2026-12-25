@@ -297,1087 +297,6 @@
   },
   "events": [
     {
-      "id": "401873141",
-      "uid": "s:20~l:28~e:401873141",
-      "date": "2026-12-25T18:00Z",
-      "name": "Green Bay Packers at Chicago Bears",
-      "shortName": "GB @ CHI",
-      "season": {
-        "year": 2026,
-        "type": 2,
-        "slug": "regular-season"
-      },
-      "week": {
-        "number": 16
-      },
-      "competitions": [
-        {
-          "id": "401873141",
-          "uid": "s:20~l:28~e:401873141~c:401873141",
-          "date": "2026-12-25T18:00Z",
-          "attendance": 0,
-          "type": {
-            "id": "1",
-            "abbreviation": "STD"
-          },
-          "timeValid": true,
-          "neutralSite": false,
-          "conferenceCompetition": false,
-          "playByPlayAvailable": false,
-          "recent": false,
-          "venue": {
-            "id": "3933",
-            "fullName": "Soldier Field",
-            "address": {
-              "city": "Chicago",
-              "state": "IL",
-              "country": "USA"
-            },
-            "indoor": false
-          },
-          "competitors": [
-            {
-              "id": "3",
-              "uid": "s:20~l:28~t:3",
-              "type": "team",
-              "order": 0,
-              "homeAway": "home",
-              "team": {
-                "id": "3",
-                "uid": "s:20~l:28~t:3",
-                "location": "Chicago",
-                "name": "Bears",
-                "abbreviation": "CHI",
-                "displayName": "Chicago Bears",
-                "shortDisplayName": "Bears",
-                "color": "0b1c3a",
-                "alternateColor": "e64100",
-                "isActive": true,
-                "venue": {
-                  "id": "3933"
-                },
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/_/name/chi/chicago-bears",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "roster",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/roster/_/name/chi/chicago-bears",
-                    "text": "Roster",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "roster",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:3&section=roster",
-                    "text": "Roster",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/stats/_/name/chi/chicago-bears",
-                    "text": "Statistics",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:3&section=stats",
-                    "text": "Statistics",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/schedule/_/name/chi",
-                    "text": "Schedule",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:3&section=scores",
-                    "text": "Schedule",
-                    "isExternal": false,
-                    "isPremium": false
-                  }
-                ],
-                "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-                "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/chi.png"
-              },
-              "score": "0",
-              "curatedRank": {
-                "current": 99
-              },
-              "statistics": [],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "11-3"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "6-1"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "5-2"
-                }
-              ],
-              "leaders": [
-                {
-                  "name": "passingLeader",
-                  "displayName": "Passing Leader",
-                  "shortDisplayName": "PASS",
-                  "abbreviation": "PYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "235/357, 2919 YDS, 18 TD, 7 INT",
-                      "value": 2919,
-                      "athlete": {
-                        "id": "4431611",
-                        "fullName": "Caleb Williams",
-                        "displayName": "Caleb Williams",
-                        "shortName": "C. Williams",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4431611/caleb-williams"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
-                        "jersey": "18",
-                        "position": {
-                          "abbreviation": "QB"
-                        },
-                        "team": {
-                          "id": "3"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "3"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "rushingLeader",
-                  "displayName": "Rushing Leader",
-                  "shortDisplayName": "RUSH",
-                  "abbreviation": "RYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "198 CAR, 752 YDS, 12 TD",
-                      "value": 752,
-                      "athlete": {
-                        "id": "4259545",
-                        "fullName": "D'Andre Swift",
-                        "displayName": "D'Andre Swift",
-                        "shortName": "D. Swift",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4259545/dandre-swift"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259545.png",
-                        "jersey": "4",
-                        "position": {
-                          "abbreviation": "RB"
-                        },
-                        "team": {
-                          "id": "3"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "3"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "receivingLeader",
-                  "displayName": "Receiving Leader",
-                  "shortDisplayName": "REC",
-                  "abbreviation": "RECYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "56 REC, 954 YDS, 5 TD",
-                      "value": 954,
-                      "athlete": {
-                        "id": "4431299",
-                        "fullName": "Rome Odunze",
-                        "displayName": "Rome Odunze",
-                        "shortName": "R. Odunze",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4431299/rome-odunze"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431299.png",
-                        "jersey": "15",
-                        "position": {
-                          "abbreviation": "WR"
-                        },
-                        "team": {
-                          "id": "3"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "3"
-                      }
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "9",
-              "uid": "s:20~l:28~t:9",
-              "type": "team",
-              "order": 1,
-              "homeAway": "away",
-              "team": {
-                "id": "9",
-                "uid": "s:20~l:28~t:9",
-                "location": "Green Bay",
-                "name": "Packers",
-                "abbreviation": "GB",
-                "displayName": "Green Bay Packers",
-                "shortDisplayName": "Packers",
-                "color": "204e32",
-                "alternateColor": "ffb612",
-                "isActive": true,
-                "venue": {
-                  "id": "3798"
-                },
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "roster",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/roster/_/name/gb/green-bay-packers",
-                    "text": "Roster",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "roster",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:9&section=roster",
-                    "text": "Roster",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/stats/_/name/gb/green-bay-packers",
-                    "text": "Statistics",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:9&section=stats",
-                    "text": "Statistics",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/schedule/_/name/gb",
-                    "text": "Schedule",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:9&section=scores",
-                    "text": "Schedule",
-                    "isExternal": false,
-                    "isPremium": false
-                  }
-                ],
-                "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-                "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/gb.png"
-              },
-              "score": "0",
-              "curatedRank": {
-                "current": 99
-              },
-              "statistics": [],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "8-6"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "4-3"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "4-3"
-                }
-              ],
-              "leaders": [
-                {
-                  "name": "passingLeader",
-                  "displayName": "Passing Leader",
-                  "shortDisplayName": "PASS",
-                  "abbreviation": "PYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "314/494, 3877 YDS, 29 TD, 10 INT",
-                      "value": 3877,
-                      "athlete": {
-                        "id": "4036378",
-                        "fullName": "Jordan Love",
-                        "displayName": "Jordan Love",
-                        "shortName": "J. Love",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4036378/jordan-love"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036378.png",
-                        "jersey": "10",
-                        "position": {
-                          "abbreviation": "QB"
-                        },
-                        "team": {
-                          "id": "9"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "9"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "rushingLeader",
-                  "displayName": "Rushing Leader",
-                  "shortDisplayName": "RUSH",
-                  "abbreviation": "RYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "95 CAR, 307 YDS, 3 TD",
-                      "value": 307,
-                      "athlete": {
-                        "id": "4047365",
-                        "fullName": "Josh Jacobs",
-                        "displayName": "Josh Jacobs",
-                        "shortName": "J. Jacobs",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4047365/josh-jacobs"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4047365.png",
-                        "jersey": "8",
-                        "position": {
-                          "abbreviation": "RB"
-                        },
-                        "team": {
-                          "id": "9"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "9"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "receivingLeader",
-                  "displayName": "Receiving Leader",
-                  "shortDisplayName": "REC",
-                  "abbreviation": "RECYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "72 REC, 1188 YDS, 11 TD",
-                      "value": 1188,
-                      "athlete": {
-                        "id": "4248528",
-                        "fullName": "Christian Watson",
-                        "displayName": "Christian Watson",
-                        "shortName": "C. Watson",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4248528/christian-watson"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248528.png",
-                        "jersey": "9",
-                        "position": {
-                          "abbreviation": "WR"
-                        },
-                        "team": {
-                          "id": "9"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "9"
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "notes": [],
-          "status": {
-            "clock": 0,
-            "displayClock": "0:00",
-            "period": 0,
-            "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Fri, December 25th at 1:00 PM EST",
-              "shortDetail": "12/25 - 1:00 PM EST"
-            },
-            "isTBDFlex": false
-          },
-          "broadcasts": [
-            {
-              "market": "national",
-              "names": [
-                "Netflix"
-              ]
-            }
-          ],
-          "leaders": [
-            {
-              "name": "passingYards",
-              "displayName": "Passing Leader",
-              "shortDisplayName": "PASS",
-              "abbreviation": "PYDS",
-              "leaders": [
-                {
-                  "displayValue": "3877 YDS, 29 TD, 10 INT",
-                  "value": 3877,
-                  "athlete": {
-                    "id": "4036378",
-                    "fullName": "Jordan Love",
-                    "displayName": "Jordan Love",
-                    "shortName": "J. Love",
-                    "links": [
-                      {
-                        "rel": [
-                          "playercard",
-                          "desktop",
-                          "athlete"
-                        ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4036378/jordan-love"
-                      }
-                    ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036378.png",
-                    "jersey": "10",
-                    "position": {
-                      "abbreviation": "QB"
-                    },
-                    "team": {
-                      "id": "9"
-                    },
-                    "active": true
-                  },
-                  "team": {
-                    "id": "9"
-                  }
-                }
-              ]
-            },
-            {
-              "name": "rushingYards",
-              "displayName": "Rushing Leader",
-              "shortDisplayName": "RUSH",
-              "abbreviation": "RYDS",
-              "leaders": [
-                {
-                  "displayValue": "198 CAR, 752 YDS, 12 TD",
-                  "value": 752,
-                  "athlete": {
-                    "id": "4259545",
-                    "fullName": "D'Andre Swift",
-                    "displayName": "D'Andre Swift",
-                    "shortName": "D. Swift",
-                    "links": [
-                      {
-                        "rel": [
-                          "playercard",
-                          "desktop",
-                          "athlete"
-                        ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4259545/dandre-swift"
-                      }
-                    ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259545.png",
-                    "jersey": "4",
-                    "position": {
-                      "abbreviation": "RB"
-                    },
-                    "team": {
-                      "id": "3"
-                    },
-                    "active": true
-                  },
-                  "team": {
-                    "id": "3"
-                  }
-                }
-              ]
-            },
-            {
-              "name": "receivingYards",
-              "displayName": "Receiving Leader",
-              "shortDisplayName": "REC",
-              "abbreviation": "RECYDS",
-              "leaders": [
-                {
-                  "displayValue": "72 REC, 1188 YDS, 11 TD",
-                  "value": 1188,
-                  "athlete": {
-                    "id": "4248528",
-                    "fullName": "Christian Watson",
-                    "displayName": "Christian Watson",
-                    "shortName": "C. Watson",
-                    "links": [
-                      {
-                        "rel": [
-                          "playercard",
-                          "desktop",
-                          "athlete"
-                        ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4248528/christian-watson"
-                      }
-                    ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248528.png",
-                    "jersey": "9",
-                    "position": {
-                      "abbreviation": "WR"
-                    },
-                    "team": {
-                      "id": "9"
-                    },
-                    "active": true
-                  },
-                  "team": {
-                    "id": "9"
-                  }
-                }
-              ]
-            }
-          ],
-          "format": {
-            "regulation": {
-              "periods": 4
-            },
-            "overtime": {
-              "periods": 1
-            }
-          },
-          "tickets": [
-            {
-              "summary": "Tickets as low as $496",
-              "numberAvailable": 1333,
-              "links": [
-                {
-                  "href": "https://www.vividseats.com/chicago-bears-tickets-chicago-soldier-field-3-2-2026/production/6488762?wsUser=717"
-                },
-                {
-                  "href": "https://www.vividseats.com/soldier-field-tickets/venue/1567?wsUser=717"
-                }
-              ]
-            }
-          ],
-          "startDate": "2026-12-25T18:00Z",
-          "broadcast": "Netflix",
-          "geoBroadcasts": [
-            {
-              "type": {
-                "id": "4",
-                "shortName": "Streaming"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "Netflix"
-              },
-              "lang": "en",
-              "region": "us"
-            }
-          ],
-          "odds": [
-            {
-              "provider": {
-                "id": "100",
-                "name": "Draft Kings",
-                "priority": 1,
-                "logos": [
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
-                    "rel": [
-                      "light"
-                    ]
-                  },
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
-                    "rel": [
-                      "dark"
-                    ]
-                  }
-                ],
-                "displayName": "Draft Kings"
-              },
-              "details": "CHI -3.5",
-              "overUnder": 47.5,
-              "spread": -3.5,
-              "awayTeamOdds": {
-                "favorite": false,
-                "underdog": true,
-                "team": {
-                  "id": "9",
-                  "uid": "s:20~l:28~t:9",
-                  "abbreviation": "GB",
-                  "name": "Packers",
-                  "displayName": "Green Bay Packers",
-                  "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
-                },
-                "favoriteAtOpen": false
-              },
-              "homeTeamOdds": {
-                "favorite": true,
-                "underdog": false,
-                "team": {
-                  "id": "3",
-                  "uid": "s:20~l:28~t:3",
-                  "abbreviation": "CHI",
-                  "name": "Bears",
-                  "displayName": "Chicago Bears",
-                  "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
-                },
-                "favoriteAtOpen": true
-              },
-              "moneyline": {
-                "displayName": "Moneyline",
-                "shortDisplayName": "ML",
-                "home": {
-                  "close": {
-                    "odds": "-177",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "home",
-                        "desktop",
-                        "bets",
-                        "draft-kings"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0ML84695452_1",
-                      "text": "Home Bet",
-                      "shortText": "Home Bet",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873141,
-                          "betSide": "home",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "odds": "-120"
-                  }
-                },
-                "away": {
-                  "close": {
-                    "odds": "+149",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "away",
-                        "desktop",
-                        "bets",
-                        "draft-kings"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0ML84695452_3",
-                      "text": "Away Bet",
-                      "shortText": "Away Bet",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873141,
-                          "betSide": "away",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "odds": "-102"
-                  }
-                }
-              },
-              "pointSpread": {
-                "displayName": "Spread",
-                "shortDisplayName": "Spread",
-                "home": {
-                  "close": {
-                    "line": "-3.5",
-                    "odds": "-101",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "homeSpread",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0HC84695452N350_1",
-                      "text": "Home Point Spread",
-                      "shortText": "Home Point Spread",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873141,
-                          "betSide": "none",
-                          "betType": "straight",
-                          "betDetails": "Spread:CHI-3.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "-1.5",
-                    "odds": "-105"
-                  }
-                },
-                "away": {
-                  "close": {
-                    "line": "+3.5",
-                    "odds": "-119",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "awaySpread",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0HC84695452P350_3",
-                      "text": "Away Point Spread",
-                      "shortText": "Away Point Spread",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873141,
-                          "betSide": "none",
-                          "betType": "straight",
-                          "betDetails": "Spread:GB+3.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "+1.5",
-                    "odds": "-115"
-                  }
-                }
-              },
-              "total": {
-                "displayName": "Total",
-                "shortDisplayName": "Total",
-                "over": {
-                  "close": {
-                    "line": "o47.5",
-                    "odds": "-114",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "over",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0OU84695452O4750_1",
-                      "text": "Over Odds",
-                      "shortText": "Over Odds",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873141,
-                          "betSide": "over",
-                          "betType": "straight",
-                          "betDetails": "Over:47.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "o47.5",
-                    "odds": "-110"
-                  }
-                },
-                "under": {
-                  "close": {
-                    "line": "u47.5",
-                    "odds": "-105",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "under",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0OU84695452U4750_3",
-                      "text": "Under Odds",
-                      "shortText": "Under Odds",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873141,
-                          "betSide": "under",
-                          "betType": "straight",
-                          "betDetails": "Under:47.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "u47.5",
-                    "odds": "-110"
-                  }
-                }
-              },
-              "link": {
-                "language": "en-US",
-                "rel": [
-                  "game",
-                  "desktop",
-                  "bets"
-                ],
-                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019",
-                "text": "See More Odds",
-                "shortText": "Game",
-                "isExternal": true,
-                "isPremium": false,
-                "tracking": {
-                  "campaign": "betting-integrations",
-                  "tags": {
-                    "league": "nfl",
-                    "sport": "football",
-                    "gameId": 401873141,
-                    "betSide": "none",
-                    "betType": "straight"
-                  }
-                }
-              },
-              "header": {
-                "logo": {
-                  "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
-                  "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
-                  "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
-                  "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
-                },
-                "text": "Game Odds"
-              },
-              "showTeamLogos": true,
-              "footer": {
-                "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
-              }
-            }
-          ],
-          "highlights": []
-        }
-      ],
-      "links": [
-        {
-          "language": "en-US",
-          "rel": [
-            "summary",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears",
-          "text": "Gamecast",
-          "shortText": "Gamecast",
-          "isExternal": false,
-          "isPremium": false
-        }
-      ],
-      "weather": {
-        "displayValue": "Mostly sunny",
-        "temperature": 30,
-        "highTemperature": 30,
-        "conditionId": "2",
-        "link": {
-          "language": "en-US",
-          "rel": [
-            "60605"
-          ],
-          "href": "http://www.accuweather.com/en/us/soldier-field-il/60608/hourly-weather-forecast/18170_poi?day=1&hbhhour=12&lang=en-us",
-          "text": "Weather",
-          "shortText": "Weather",
-          "isExternal": true,
-          "isPremium": false
-        }
-      },
-      "status": {
-        "clock": 0,
-        "displayClock": "0:00",
-        "period": 0,
-        "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Fri, December 25th at 1:00 PM EST",
-          "shortDetail": "12/25 - 1:00 PM EST"
-        }
-      }
-    },
-    {
       "id": "401873142",
       "uid": "s:20~l:28~e:401873142",
       "date": "2026-12-25T21:30Z",
@@ -1404,8 +323,8 @@
           "timeValid": true,
           "neutralSite": false,
           "conferenceCompetition": false,
-          "playByPlayAvailable": false,
-          "recent": false,
+          "playByPlayAvailable": true,
+          "recent": true,
           "venue": {
             "id": "3937",
             "fullName": "Empower Field at Mile High",
@@ -1522,11 +441,28 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
                 "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/den.png"
               },
-              "score": "0",
+              "score": "6",
+              "linescores": [
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 1
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 2
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 3
+                }
+              ],
+              "statistics": [],
               "curatedRank": {
                 "current": 99
               },
-              "statistics": [],
               "records": [
                 {
                   "name": "overall",
@@ -1543,128 +479,6 @@
                   "name": "Road",
                   "type": "road",
                   "summary": "5-3"
-                }
-              ],
-              "leaders": [
-                {
-                  "name": "passingLeader",
-                  "displayName": "Passing Leader",
-                  "shortDisplayName": "PASS",
-                  "abbreviation": "PYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "292/468, 3022 YDS, 19 TD, 10 INT",
-                      "value": 3022,
-                      "athlete": {
-                        "id": "4426338",
-                        "fullName": "Bo Nix",
-                        "displayName": "Bo Nix",
-                        "shortName": "B. Nix",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4426338/bo-nix"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426338.png",
-                        "jersey": "10",
-                        "position": {
-                          "abbreviation": "QB"
-                        },
-                        "team": {
-                          "id": "7"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "7"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "rushingLeader",
-                  "displayName": "Rushing Leader",
-                  "shortDisplayName": "RUSH",
-                  "abbreviation": "RYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "128 CAR, 505 YDS, 9 TD",
-                      "value": 505,
-                      "athlete": {
-                        "id": "4702555",
-                        "fullName": "Jonah Coleman",
-                        "displayName": "Jonah Coleman",
-                        "shortName": "J. Coleman",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4702555/jonah-coleman"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4702555.png",
-                        "jersey": "20",
-                        "position": {
-                          "abbreviation": "RB"
-                        },
-                        "team": {
-                          "id": "7"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "7"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "receivingLeader",
-                  "displayName": "Receiving Leader",
-                  "shortDisplayName": "REC",
-                  "abbreviation": "RECYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "50 REC, 566 YDS, 3 TD",
-                      "value": 566,
-                      "athlete": {
-                        "id": "4372016",
-                        "fullName": "Jaylen Waddle",
-                        "displayName": "Jaylen Waddle",
-                        "shortName": "J. Waddle",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4372016/jaylen-waddle"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372016.png",
-                        "jersey": "17",
-                        "position": {
-                          "abbreviation": "WR"
-                        },
-                        "team": {
-                          "id": "7"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "7"
-                      }
-                    }
-                  ]
                 }
               ]
             },
@@ -1773,11 +587,28 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
                 "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/buf.png"
               },
-              "score": "0",
+              "score": "10",
+              "linescores": [
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 1
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 2
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 3
+                }
+              ],
+              "statistics": [],
               "curatedRank": {
                 "current": 99
               },
-              "statistics": [],
               "records": [
                 {
                   "name": "overall",
@@ -1795,144 +626,81 @@
                   "type": "road",
                   "summary": "6-1"
                 }
-              ],
-              "leaders": [
-                {
-                  "name": "passingLeader",
-                  "displayName": "Passing Leader",
-                  "shortDisplayName": "PASS",
-                  "abbreviation": "PYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "267/416, 3377 YDS, 24 TD, 14 INT",
-                      "value": 3377,
-                      "athlete": {
-                        "id": "3918298",
-                        "fullName": "Josh Allen",
-                        "displayName": "Josh Allen",
-                        "shortName": "J. Allen",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/3918298/josh-allen"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png",
-                        "jersey": "17",
-                        "position": {
-                          "abbreviation": "QB"
-                        },
-                        "team": {
-                          "id": "2"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "2"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "rushingLeader",
-                  "displayName": "Rushing Leader",
-                  "shortDisplayName": "RUSH",
-                  "abbreviation": "RYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "290 CAR, 1441 YDS, 13 TD",
-                      "value": 1441,
-                      "athlete": {
-                        "id": "4379399",
-                        "fullName": "James Cook III",
-                        "displayName": "James Cook III",
-                        "shortName": "J. Cook III",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4379399/james-cook-iii"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4379399.png",
-                        "jersey": "4",
-                        "position": {
-                          "abbreviation": "RB"
-                        },
-                        "team": {
-                          "id": "2"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "2"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "receivingLeader",
-                  "displayName": "Receiving Leader",
-                  "shortDisplayName": "REC",
-                  "abbreviation": "RECYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "60 REC, 860 YDS, 4 TD",
-                      "value": 860,
-                      "athlete": {
-                        "id": "4373678",
-                        "fullName": "Khalil Shakir",
-                        "displayName": "Khalil Shakir",
-                        "shortName": "K. Shakir",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4373678/khalil-shakir"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4373678.png",
-                        "jersey": "10",
-                        "position": {
-                          "abbreviation": "WR"
-                        },
-                        "team": {
-                          "id": "2"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "2"
-                      }
-                    }
-                  ]
-                }
               ]
             }
           ],
           "notes": [],
+          "situation": {
+            "lastPlay": {
+              "id": "4018731422516",
+              "type": {
+                "id": "74",
+                "text": "Official Timeout",
+                "abbreviation": "Off TO"
+              },
+              "text": "Official Timeout at 11:20.",
+              "scoreValue": 0,
+              "team": {
+                "id": "7"
+              },
+              "probability": {
+                "tiePercentage": 0,
+                "homeWinPercentage": 0.3282,
+                "awayWinPercentage": 0.6718,
+                "secondsLeft": 0
+              },
+              "statYardage": 0,
+              "drive": {
+                "description": "7 plays, 57 yards, 3:40",
+                "start": {
+                  "yardLine": 74,
+                  "text": "BUF 26"
+                },
+                "end": {
+                  "yardLine": 29,
+                  "text": "DEN 29"
+                },
+                "timeElapsed": {
+                  "displayValue": "3:40"
+                },
+                "result": "FUMBLE"
+              },
+              "start": {
+                "yardLine": 26,
+                "team": {
+                  "id": "7"
+                }
+              },
+              "end": {
+                "yardLine": 26,
+                "team": {
+                  "id": "7"
+                }
+              }
+            },
+            "down": 1,
+            "yardLine": 26,
+            "distance": 10,
+            "downDistanceText": "1st & 10 at DEN 26",
+            "shortDownDistanceText": "1st & 10",
+            "possessionText": "DEN 26",
+            "isRedZone": false,
+            "homeTimeouts": 3,
+            "awayTimeouts": 3,
+            "possession": "7"
+          },
           "status": {
-            "clock": 0,
-            "displayClock": "0:00",
-            "period": 0,
+            "clock": 680,
+            "displayClock": "11:20",
+            "period": 3,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
+              "id": "2",
+              "name": "STATUS_IN_PROGRESS",
+              "state": "in",
               "completed": false,
-              "description": "Scheduled",
-              "detail": "Fri, December 25th at 4:30 PM EST",
-              "shortDetail": "12/25 - 4:30 PM EST"
+              "description": "In Progress",
+              "detail": "11:20 - 3rd Quarter",
+              "shortDetail": "11:20 - 3rd"
             },
             "isTBDFlex": false
           },
@@ -1952,13 +720,13 @@
               "abbreviation": "PYDS",
               "leaders": [
                 {
-                  "displayValue": "3377 YDS, 24 TD, 14 INT",
-                  "value": 3377,
+                  "displayValue": "15/26, 175 YDS",
+                  "value": 175,
                   "athlete": {
-                    "id": "3918298",
-                    "fullName": "Josh Allen",
-                    "displayName": "Josh Allen",
-                    "shortName": "J. Allen",
+                    "id": "4426338",
+                    "fullName": "Bo Nix",
+                    "displayName": "Bo Nix",
+                    "shortName": "B. Nix",
                     "links": [
                       {
                         "rel": [
@@ -1966,21 +734,21 @@
                           "desktop",
                           "athlete"
                         ],
-                        "href": "https://www.espn.com/nfl/player/_/id/3918298/josh-allen"
+                        "href": "https://www.espn.com/nfl/player/_/id/4426338/bo-nix"
                       }
                     ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png",
-                    "jersey": "17",
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426338.png",
+                    "jersey": "10",
                     "position": {
                       "abbreviation": "QB"
                     },
                     "team": {
-                      "id": "2"
+                      "id": "7"
                     },
                     "active": true
                   },
                   "team": {
-                    "id": "2"
+                    "id": "7"
                   }
                 }
               ]
@@ -1992,8 +760,8 @@
               "abbreviation": "RYDS",
               "leaders": [
                 {
-                  "displayValue": "290 CAR, 1441 YDS, 13 TD",
-                  "value": 1441,
+                  "displayValue": "9 CAR, 41 YDS",
+                  "value": 41,
                   "athlete": {
                     "id": "4379399",
                     "fullName": "James Cook III",
@@ -2032,8 +800,8 @@
               "abbreviation": "RECYDS",
               "leaders": [
                 {
-                  "displayValue": "60 REC, 860 YDS, 4 TD",
-                  "value": 860,
+                  "displayValue": "3 REC, 56 YDS",
+                  "value": 56,
                   "athlete": {
                     "id": "4373678",
                     "fullName": "Khalil Shakir",
@@ -2074,20 +842,6 @@
               "periods": 1
             }
           },
-          "tickets": [
-            {
-              "summary": "Tickets as low as $363",
-              "numberAvailable": 1362,
-              "links": [
-                {
-                  "href": "https://www.vividseats.com/denver-broncos-tickets-denver-empower-field-at-mile-high-3-4-2026/production/6489674?wsUser=717"
-                },
-                {
-                  "href": "https://www.vividseats.com/empower-field-at-mile-high-tickets/venue/1092?wsUser=717"
-                }
-              ]
-            }
-          ],
           "startDate": "2026-12-25T21:30Z",
           "broadcast": "Netflix",
           "geoBroadcasts": [
@@ -2107,307 +861,825 @@
               "region": "us"
             }
           ],
-          "odds": [
+          "highlights": []
+        }
+      ],
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "live",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/game?gameId=401873142",
+          "text": "Gamecast",
+          "shortText": "Gamecast",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "boxscore",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873142",
+          "text": "Box Score",
+          "shortText": "Box Score",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "pbp",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873142",
+          "text": "Play-by-Play",
+          "shortText": "Play-by-Play",
+          "isExternal": false,
+          "isPremium": false
+        }
+      ],
+      "weather": {
+        "displayValue": "6",
+        "temperature": 52,
+        "highTemperature": 52,
+        "conditionId": "Mostly cloudy",
+        "link": {
+          "language": "en-US",
+          "rel": [
+            "80204"
+          ],
+          "href": "http://www.accuweather.com/en/us/empower-field-at-mile-high-co/80203/current-weather/45295_poi?lang=en-us",
+          "text": "Weather",
+          "shortText": "Weather",
+          "isExternal": true,
+          "isPremium": false
+        }
+      },
+      "status": {
+        "clock": 680,
+        "displayClock": "11:20",
+        "period": 3,
+        "type": {
+          "id": "2",
+          "name": "STATUS_IN_PROGRESS",
+          "state": "in",
+          "completed": false,
+          "description": "In Progress",
+          "detail": "11:20 - 3rd Quarter",
+          "shortDetail": "11:20 - 3rd"
+        }
+      }
+    },
+    {
+      "id": "401873141",
+      "uid": "s:20~l:28~e:401873141",
+      "date": "2026-12-25T18:00Z",
+      "name": "Green Bay Packers at Chicago Bears",
+      "shortName": "GB @ CHI",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "week": {
+        "number": 16
+      },
+      "competitions": [
+        {
+          "id": "401873141",
+          "uid": "s:20~l:28~e:401873141~c:401873141",
+          "date": "2026-12-25T18:00Z",
+          "attendance": 60188,
+          "type": {
+            "id": "1",
+            "abbreviation": "STD"
+          },
+          "timeValid": true,
+          "neutralSite": false,
+          "conferenceCompetition": false,
+          "playByPlayAvailable": true,
+          "recent": true,
+          "venue": {
+            "id": "3933",
+            "fullName": "Soldier Field",
+            "address": {
+              "city": "Chicago",
+              "state": "IL",
+              "country": "USA"
+            },
+            "indoor": false
+          },
+          "competitors": [
             {
-              "provider": {
-                "id": "100",
-                "name": "Draft Kings",
-                "priority": 1,
-                "logos": [
+              "id": "3",
+              "uid": "s:20~l:28~t:3",
+              "type": "team",
+              "order": 0,
+              "homeAway": "home",
+              "winner": true,
+              "team": {
+                "id": "3",
+                "uid": "s:20~l:28~t:3",
+                "location": "Chicago",
+                "name": "Bears",
+                "abbreviation": "CHI",
+                "displayName": "Chicago Bears",
+                "shortDisplayName": "Bears",
+                "color": "0b1c3a",
+                "alternateColor": "e64100",
+                "isActive": true,
+                "venue": {
+                  "id": "3933"
+                },
+                "links": [
                   {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
                     "rel": [
-                      "light"
-                    ]
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/_/name/chi/chicago-bears",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false
                   },
                   {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
                     "rel": [
-                      "dark"
-                    ]
-                  }
-                ]
-              },
-              "details": "BUF -3",
-              "overUnder": 52.5,
-              "spread": 3,
-              "awayTeamOdds": {
-                "favorite": true,
-                "underdog": false,
-                "team": {
-                  "id": "2",
-                  "uid": "s:20~l:28~t:2",
-                  "abbreviation": "BUF",
-                  "name": "Bills",
-                  "displayName": "Buffalo Bills",
-                  "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
-                },
-                "favoriteAtOpen": true
-              },
-              "homeTeamOdds": {
-                "favorite": false,
-                "underdog": true,
-                "team": {
-                  "id": "7",
-                  "uid": "s:20~l:28~t:7",
-                  "abbreviation": "DEN",
-                  "name": "Broncos",
-                  "displayName": "Denver Broncos",
-                  "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
-                },
-                "favoriteAtOpen": false
-              },
-              "moneyline": {
-                "displayName": "Moneyline",
-                "shortDisplayName": "ML",
-                "home": {
-                  "close": {
-                    "odds": "+149",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "home",
-                        "desktop",
-                        "bets",
-                        "draft-kings"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0ML84695716_1",
-                      "text": "Home Bet",
-                      "shortText": "Home Bet",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873142,
-                          "betSide": "home",
-                          "betType": "straight"
-                        }
-                      }
-                    }
+                      "roster",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/roster/_/name/chi/chicago-bears",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
                   },
-                  "open": {
-                    "odds": "+105"
-                  }
-                },
-                "away": {
-                  "close": {
-                    "odds": "-177",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "away",
-                        "desktop",
-                        "bets",
-                        "draft-kings"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0ML84695716_3",
-                      "text": "Away Bet",
-                      "shortText": "Away Bet",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873142,
-                          "betSide": "away",
-                          "betType": "straight"
-                        }
-                      }
-                    }
+                  {
+                    "rel": [
+                      "roster",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:3&section=roster",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
                   },
-                  "open": {
-                    "odds": "-125"
-                  }
-                }
-              },
-              "pointSpread": {
-                "displayName": "Spread",
-                "shortDisplayName": "Spread",
-                "home": {
-                  "close": {
-                    "line": "+3",
-                    "odds": "-104",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "homeSpread",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0HC84695716P300_1",
-                      "text": "Home Point Spread",
-                      "shortText": "Home Point Spread",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873142,
-                          "betSide": "none",
-                          "betType": "straight",
-                          "betDetails": "Spread:DEN+3"
-                        }
-                      }
-                    }
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/stats/_/name/chi/chicago-bears",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
                   },
-                  "open": {
-                    "line": "+1.5",
-                    "odds": "-110"
-                  }
-                },
-                "away": {
-                  "close": {
-                    "line": "-3",
-                    "odds": "-115",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "awaySpread",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0HC84695716N300_3",
-                      "text": "Away Point Spread",
-                      "shortText": "Away Point Spread",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873142,
-                          "betSide": "none",
-                          "betType": "straight",
-                          "betDetails": "Spread:BUF-3"
-                        }
-                      }
-                    }
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:3&section=stats",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
                   },
-                  "open": {
-                    "line": "-1.5",
-                    "odds": "-110"
-                  }
-                }
-              },
-              "total": {
-                "displayName": "Total",
-                "shortDisplayName": "Total",
-                "over": {
-                  "close": {
-                    "line": "o52.5",
-                    "odds": "-108",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "over",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0OU84695716O5250_1",
-                      "text": "Over Odds",
-                      "shortText": "Over Odds",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873142,
-                          "betSide": "over",
-                          "betType": "straight",
-                          "betDetails": "Over:52.5"
-                        }
-                      }
-                    }
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/schedule/_/name/chi",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
                   },
-                  "open": {
-                    "line": "o46.5",
-                    "odds": "-110"
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:3&section=scores",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
                   }
-                },
-                "under": {
-                  "close": {
-                    "line": "u52.5",
-                    "odds": "-111",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "under",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0OU84695716U5250_3",
-                      "text": "Under Odds",
-                      "shortText": "Under Odds",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873142,
-                          "betSide": "under",
-                          "betType": "straight",
-                          "betDetails": "Under:52.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "u46.5",
-                    "odds": "-110"
-                  }
-                }
-              },
-              "link": {
-                "language": "en-US",
-                "rel": [
-                  "game",
-                  "desktop",
-                  "bets"
                 ],
-                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273",
-                "text": "See More Odds",
-                "shortText": "Game",
-                "isExternal": true,
-                "isPremium": false,
-                "tracking": {
-                  "campaign": "betting-integrations",
-                  "tags": {
-                    "league": "nfl",
-                    "sport": "football",
-                    "gameId": 401873142,
-                    "betSide": "none",
-                    "betType": "straight"
+                "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+                "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/chi.png"
+              },
+              "score": "21",
+              "linescores": [
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 1
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 2
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 3
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 4
+                }
+              ],
+              "statistics": [],
+              "curatedRank": {
+                "current": 99
+              },
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Game",
+                  "type": "total",
+                  "summary": "12-3"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "7-1"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "5-2"
+                }
+              ]
+            },
+            {
+              "id": "9",
+              "uid": "s:20~l:28~t:9",
+              "type": "team",
+              "order": 1,
+              "homeAway": "away",
+              "winner": false,
+              "team": {
+                "id": "9",
+                "uid": "s:20~l:28~t:9",
+                "location": "Green Bay",
+                "name": "Packers",
+                "abbreviation": "GB",
+                "displayName": "Green Bay Packers",
+                "shortDisplayName": "Packers",
+                "color": "204e32",
+                "alternateColor": "ffb612",
+                "isActive": true,
+                "venue": {
+                  "id": "3798"
+                },
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "roster",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/roster/_/name/gb/green-bay-packers",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "roster",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:9&section=roster",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/stats/_/name/gb/green-bay-packers",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:9&section=stats",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/schedule/_/name/gb",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:9&section=scores",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
+                  }
+                ],
+                "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+                "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/gb.png"
+              },
+              "score": "19",
+              "linescores": [
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 1
+                },
+                {
+                  "value": 10,
+                  "displayValue": "10",
+                  "period": 2
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 3
+                },
+                {
+                  "value": 9,
+                  "displayValue": "9",
+                  "period": 4
+                }
+              ],
+              "statistics": [],
+              "curatedRank": {
+                "current": 99
+              },
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Game",
+                  "type": "total",
+                  "summary": "8-7"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "4-3"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "4-4"
+                }
+              ]
+            }
+          ],
+          "notes": [],
+          "status": {
+            "clock": 0,
+            "displayClock": "0:00",
+            "period": 4,
+            "type": {
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
+            },
+            "isTBDFlex": false
+          },
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Netflix"
+              ]
+            }
+          ],
+          "leaders": [
+            {
+              "name": "passingYards",
+              "displayName": "Passing Leader",
+              "shortDisplayName": "PASS",
+              "abbreviation": "PYDS",
+              "leaders": [
+                {
+                  "displayValue": "21/37, 270 YDS, 2 TD, 2 INT",
+                  "value": 270,
+                  "athlete": {
+                    "id": "4036378",
+                    "fullName": "Jordan Love",
+                    "displayName": "Jordan Love",
+                    "shortName": "J. Love",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nfl/player/_/id/4036378/jordan-love"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036378.png",
+                    "jersey": "10",
+                    "position": {
+                      "abbreviation": "QB"
+                    },
+                    "team": {
+                      "id": "9"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "9"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "rushingYards",
+              "displayName": "Rushing Leader",
+              "shortDisplayName": "RUSH",
+              "abbreviation": "RYDS",
+              "leaders": [
+                {
+                  "displayValue": "19 CAR, 63 YDS, 2 TD",
+                  "value": 63,
+                  "athlete": {
+                    "id": "4259545",
+                    "fullName": "D'Andre Swift",
+                    "displayName": "D'Andre Swift",
+                    "shortName": "D. Swift",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nfl/player/_/id/4259545/dandre-swift"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259545.png",
+                    "jersey": "4",
+                    "position": {
+                      "abbreviation": "RB"
+                    },
+                    "team": {
+                      "id": "3"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "3"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "receivingYards",
+              "displayName": "Receiving Leader",
+              "shortDisplayName": "REC",
+              "abbreviation": "RECYDS",
+              "leaders": [
+                {
+                  "displayValue": "6 REC, 105 YDS, 1 TD",
+                  "value": 105,
+                  "athlete": {
+                    "id": "4431487",
+                    "fullName": "Savion Williams",
+                    "displayName": "Savion Williams",
+                    "shortName": "S. Williams",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nfl/player/_/id/4431487/savion-williams"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431487.png",
+                    "jersey": "83",
+                    "position": {
+                      "abbreviation": "WR"
+                    },
+                    "team": {
+                      "id": "9"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "9"
+                  }
+                }
+              ]
+            }
+          ],
+          "format": {
+            "regulation": {
+              "periods": 4
+            },
+            "overtime": {
+              "periods": 1
+            }
+          },
+          "startDate": "2026-12-25T18:00Z",
+          "broadcast": "Netflix",
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "Streaming"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Netflix"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "highlights": [
+            {
+              "id": 50879793,
+              "cerebroId": "6b2edd98140ad91568c9fcc8",
+              "source": "espn",
+              "headline": "Green Bay Packers vs. Chicago Bears Game Highlights",
+              "description": "Green Bay Packers vs. Chicago Bears Game Highlights",
+              "lastModified": "2026-12-25T21:20:19Z",
+              "originalPublishDate": "2026-12-25T21:18:16Z",
+              "duration": 83,
+              "timeRestrictions": {
+                "embargoDate": "2026-12-25T21:18:13Z",
+                "expirationDate": "2026-12-27T21:18:13Z"
+              },
+              "deviceRestrictions": {
+                "devices": [
+                  "settop",
+                  "tablet",
+                  "handset",
+                  "ipad",
+                  "desktop"
+                ],
+                "type": "whitelist"
+              },
+              "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.jpg",
+              "links": {
+                "api": {
+                  "artwork": {
+                    "href": "https://artwork.api.espn.com/artwork/collections/media/90b98f0e-2b04-47d6-88f3-c6380310bbc6"
+                  },
+                  "self": {
+                    "href": "https://content.core.api.espn.com/v1/video/clips/50879793"
+                  }
+                },
+                "mobile": {
+                  "href": "https://watch.auth.api.espn.com/video/auth/brightcove/90b98f0e-2b04-47d6-88f3-c6380310bbc6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights",
+                  "alert": {
+                    "href": "https://m.espn.com/general/video/videoAlert?vid=50879793"
+                  },
+                  "progressiveDownload": {
+                    "href": "https://watch.auth.api.espn.com/video/auth/brightcove/90b98f0e-2b04-47d6-88f3-c6380310bbc6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights"
+                  },
+                  "source": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.mp4"
+                  },
+                  "streaming": {
+                    "href": "https://watch.auth.api.espn.com/video/auth/brightcove/90b98f0e-2b04-47d6-88f3-c6380310bbc6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights"
+                  }
+                },
+                "source": {
+                  "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.mp4",
+                  "HD": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.mp4"
+                  },
+                  "HLS": {
+                    "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947/playlist.m3u8",
+                    "9x16": {
+                      "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947/playlist.m3u8"
+                    },
+                    "HD": {
+                      "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947/playlist.m3u8"
+                    },
+                    "cmaf": {
+                      "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947/playlist.m3u8",
+                      "9x16": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947/playlist.m3u8"
+                      },
+                      "cmb": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947/playlist.m3u8"
+                      }
+                    },
+                    "cmb": {
+                      "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947/playlist.m3u8"
+                    },
+                    "shield": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/media/90b98f0e-2b04-47d6-88f3-c6380310bbc6/asset"
+                    }
+                  },
+                  "flash": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.mp4"
+                  },
+                  "full": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.mp4"
+                  },
+                  "mezzanine": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.mp4"
+                  }
+                },
+                "sportscenter": {
+                  "href": "sportscenter://x-callback-url/showVideo?videoID=50879793&videoDSI=3b5092686d35f"
+                },
+                "web": {
+                  "href": "https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights",
+                  "self": {
+                    "href": "https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights",
+                    "dsi": {
+                      "href": "https://www.espn.com/video/clip?id=3b5092686d35f"
+                    }
                   }
                 }
               },
-              "header": {
-                "logo": {
-                  "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
-                  "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
-                  "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
-                  "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
-                },
-                "text": "Game Odds"
+              "ad": {
+                "bundle": "sportscenter",
+                "sport": "nfl"
               },
-              "showTeamLogos": true,
-              "footer": {
-                "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+              "tracking": {
+                "coverageType": "Final Game Highlight",
+                "leagueName": "NFL",
+                "program": "espnnfl",
+                "sportName": "football",
+                "trackingId": "dm_20261225_NFL_green_bay_packers_vs_chicago_bears_game_highlights",
+                "trackingName": "NFL_One-Play (Green Bay Packers vs. Chicago Bears Game Highlights) 2026/12/25 ESHEET"
               }
             }
           ],
-          "highlights": []
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— D’Andre Swift rushed for two touchdowns in the second half, and Chicago held off Jordan Love and the Green Bay Packers for a 21-19 victory on Friday that clinched a playoff spot for the Bears for the second straight season.",
+              "shortLinkText": "Swift scores 2 TDs as the Bears beat the Packers 21-19 to clinch playoff spot",
+              "video": [
+                {
+                  "id": 50879793,
+                  "source": "espn",
+                  "headline": "Green Bay Packers vs. Chicago Bears Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.jpg",
+                  "duration": 83,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NFL",
+                    "program": "espnnfl",
+                    "sportName": "football",
+                    "trackingId": "dm_20261225_NFL_green_bay_packers_vs_chicago_bears_game_highlights",
+                    "trackingName": "NFL_One-Play (Green Bay Packers vs. Chicago Bears Game Highlights) 2026/12/25 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/90b98f0e-2b04-47d6-88f3-c6380310bbc6"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50879793"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/90b98f0e-2b04-47d6-88f3-c6380310bbc6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50879793"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/90b98f0e-2b04-47d6-88f3-c6380310bbc6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/90b98f0e-2b04-47d6-88f3-c6380310bbc6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/90b98f0e-2b04-47d6-88f3-c6380310bbc6/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50879793&videoDSI=3b5092686d35f"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=3b5092686d35f"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
         }
       ],
       "links": [
@@ -2418,42 +1690,76 @@
             "desktop",
             "event"
           ],
-          "href": "https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos",
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears",
           "text": "Gamecast",
           "shortText": "Gamecast",
           "isExternal": false,
           "isPremium": false
-        }
-      ],
-      "weather": {
-        "displayValue": "Partly sunny",
-        "temperature": 51,
-        "highTemperature": 51,
-        "conditionId": "3",
-        "link": {
+        },
+        {
           "language": "en-US",
           "rel": [
-            "80204"
+            "boxscore",
+            "desktop",
+            "event"
           ],
-          "href": "http://www.accuweather.com/en/us/empower-field-at-mile-high-co/80203/hourly-weather-forecast/45295_poi?day=1&hbhhour=14&lang=en-us",
-          "text": "Weather",
-          "shortText": "Weather",
-          "isExternal": true,
+          "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873141",
+          "text": "Box Score",
+          "shortText": "Box Score",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "highlights",
+            "desktop"
+          ],
+          "href": "https://www.espn.com/nfl/video?gameId=401873141",
+          "text": "Highlights",
+          "shortText": "Highlights",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "pbp",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873141",
+          "text": "Play-by-Play",
+          "shortText": "Play-by-Play",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "recap",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/recap?gameId=401873141",
+          "text": "Recap",
+          "shortText": "Recap",
+          "isExternal": false,
           "isPremium": false
         }
-      },
+      ],
       "status": {
         "clock": 0,
         "displayClock": "0:00",
-        "period": 0,
+        "period": 4,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Fri, December 25th at 4:30 PM EST",
-          "shortDetail": "12/25 - 4:30 PM EST"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
       }
     },
@@ -2485,7 +1791,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "3673",
             "fullName": "Lumen Field",
@@ -3156,8 +2462,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $294",
-              "numberAvailable": 1392,
+              "summary": "Tickets as low as $370",
+              "numberAvailable": 389,
               "links": [
                 {
                   "href": "https://www.vividseats.com/seattle-seahawks-tickets-seattle-lumen-field-3-2-2027/production/6492955?wsUser=717"
@@ -3206,7 +2512,8 @@
                       "dark"
                     ]
                   }
-                ]
+                ],
+                "displayName": "Draft Kings"
               },
               "details": "SEA -3.5",
               "overUnder": 38.5,
@@ -3242,7 +2549,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-208",
+                    "odds": "-202",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3274,7 +2581,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+173",
+                    "odds": "+169",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3311,7 +2618,7 @@
                 "home": {
                   "close": {
                     "line": "-3.5",
-                    "odds": "-110",
+                    "odds": "-117",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3345,7 +2652,7 @@
                 "away": {
                   "close": {
                     "line": "+3.5",
-                    "odds": "-109",
+                    "odds": "-102",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3383,7 +2690,7 @@
                 "over": {
                   "close": {
                     "line": "o38.5",
-                    "odds": "-114",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3417,7 +2724,7 @@
                 "under": {
                   "close": {
                     "line": "u38.5",
-                    "odds": "-105",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3506,10 +2813,10 @@
         }
       ],
       "weather": {
-        "displayValue": "Partly cloudy",
+        "displayValue": "Intermittent clouds",
         "temperature": 45,
         "highTemperature": 45,
-        "conditionId": "35",
+        "conditionId": "36",
         "link": {
           "language": "en-US",
           "rel": [
@@ -5065,8 +4372,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $153",
-              "numberAvailable": 1727,
+              "summary": "Tickets as low as $170",
+              "numberAvailable": 1416,
               "links": [
                 {
                   "href": "https://www.vividseats.com/indianapolis-colts-tickets-indianapolis-lucas-oil-stadium-3-5-2026/production/6490117?wsUser=717"
@@ -5119,9 +4426,9 @@
                   }
                 ]
               },
-              "details": "CIN -7.5",
+              "details": "CIN -8.5",
               "overUnder": 53.5,
-              "spread": 7.5,
+              "spread": 8.5,
               "awayTeamOdds": {
                 "favorite": true,
                 "underdog": false,
@@ -5153,7 +4460,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+306",
+                    "odds": "+335",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -5185,7 +4492,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-385",
+                    "odds": "-428",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -5221,8 +4528,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "+7.5",
-                    "odds": "-104",
+                    "line": "+8.5",
+                    "odds": "-110",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -5230,7 +4537,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118268%3Foutcomes%3D0HC84695711P750_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118268%3Foutcomes%3D0HC84695711P850_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -5243,7 +4550,7 @@
                           "gameId": 401873145,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:IND+7.5"
+                          "betDetails": "Spread:IND+8.5"
                         }
                       }
                     }
@@ -5255,8 +4562,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "-7.5",
-                    "odds": "-115",
+                    "line": "-8.5",
+                    "odds": "-109",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -5264,7 +4571,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118268%3Foutcomes%3D0HC84695711N750_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118268%3Foutcomes%3D0HC84695711N850_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -5277,7 +4584,7 @@
                           "gameId": 401873145,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:CIN-7.5"
+                          "betDetails": "Spread:CIN-8.5"
                         }
                       }
                     }
@@ -6147,8 +5454,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $102",
-              "numberAvailable": 2365,
+              "summary": "Tickets as low as $120",
+              "numberAvailable": 1822,
               "links": [
                 {
                   "href": "https://www.vividseats.com/minnesota-vikings-tickets-minneapolis-us-bank-stadium-3-9-2027/production/6492318?wsUser=717"
@@ -6235,7 +5542,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-328",
+                    "odds": "-331",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -6267,7 +5574,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+265",
+                    "odds": "+267",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -6500,8 +5807,8 @@
       ],
       "weather": {
         "displayValue": "Mostly clear",
-        "temperature": 21,
-        "highTemperature": 21,
+        "temperature": 23,
+        "highTemperature": 23,
         "conditionId": "34",
         "link": {
           "language": "en-US",
@@ -6746,13 +6053,13 @@
                   "abbreviation": "RYDS",
                   "leaders": [
                     {
-                      "displayValue": "258 CAR, 1219 YDS, 7 TD",
-                      "value": 1219,
+                      "displayValue": "64 CAR, 247 YDS, 4 TD",
+                      "value": 247,
                       "athlete": {
-                        "id": "4430807",
-                        "fullName": "Bijan Robinson",
-                        "displayName": "Bijan Robinson",
-                        "shortName": "B. Robinson",
+                        "id": "4241474",
+                        "fullName": "Brian Robinson Jr.",
+                        "displayName": "Brian Robinson Jr.",
+                        "shortName": "B. Robinson Jr.",
                         "links": [
                           {
                             "rel": [
@@ -6760,11 +6067,11 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4430807/bijan-robinson"
+                            "href": "https://www.espn.com/nfl/player/_/id/4241474/brian-robinson-jr"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430807.png",
-                        "jersey": "7",
+                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241474.png",
+                        "jersey": "15",
                         "position": {
                           "abbreviation": "RB"
                         },
@@ -6786,13 +6093,13 @@
                   "abbreviation": "RECYDS",
                   "leaders": [
                     {
-                      "displayValue": "72 REC, 1123 YDS, 3 TD",
-                      "value": 1123,
+                      "displayValue": "24 REC, 503 YDS, 3 TD",
+                      "value": 503,
                       "athlete": {
-                        "id": "4426502",
-                        "fullName": "Drake London",
-                        "displayName": "Drake London",
-                        "shortName": "D. London",
+                        "id": "4361409",
+                        "fullName": "Jahan Dotson",
+                        "displayName": "Jahan Dotson",
+                        "shortName": "J. Dotson",
                         "links": [
                           {
                             "rel": [
@@ -6800,11 +6107,11 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4426502/drake-london"
+                            "href": "https://www.espn.com/nfl/player/_/id/4361409/jahan-dotson"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426502.png",
-                        "jersey": "5",
+                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361409.png",
+                        "jersey": "4",
                         "position": {
                           "abbreviation": "WR"
                         },
@@ -7145,13 +6452,13 @@
               "abbreviation": "RYDS",
               "leaders": [
                 {
-                  "displayValue": "258 CAR, 1219 YDS, 7 TD",
-                  "value": 1219,
+                  "displayValue": "64 CAR, 247 YDS, 4 TD",
+                  "value": 247,
                   "athlete": {
-                    "id": "4430807",
-                    "fullName": "Bijan Robinson",
-                    "displayName": "Bijan Robinson",
-                    "shortName": "B. Robinson",
+                    "id": "4241474",
+                    "fullName": "Brian Robinson Jr.",
+                    "displayName": "Brian Robinson Jr.",
+                    "shortName": "B. Robinson Jr.",
                     "links": [
                       {
                         "rel": [
@@ -7159,11 +6466,11 @@
                           "desktop",
                           "athlete"
                         ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4430807/bijan-robinson"
+                        "href": "https://www.espn.com/nfl/player/_/id/4241474/brian-robinson-jr"
                       }
                     ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430807.png",
-                    "jersey": "7",
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241474.png",
+                    "jersey": "15",
                     "position": {
                       "abbreviation": "RB"
                     },
@@ -7185,13 +6492,13 @@
               "abbreviation": "RECYDS",
               "leaders": [
                 {
-                  "displayValue": "72 REC, 1123 YDS, 3 TD",
-                  "value": 1123,
+                  "displayValue": "24 REC, 503 YDS, 3 TD",
+                  "value": 503,
                   "athlete": {
-                    "id": "4426502",
-                    "fullName": "Drake London",
-                    "displayName": "Drake London",
-                    "shortName": "D. London",
+                    "id": "4361409",
+                    "fullName": "Jahan Dotson",
+                    "displayName": "Jahan Dotson",
+                    "shortName": "J. Dotson",
                     "links": [
                       {
                         "rel": [
@@ -7199,11 +6506,11 @@
                           "desktop",
                           "athlete"
                         ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4426502/drake-london"
+                        "href": "https://www.espn.com/nfl/player/_/id/4361409/jahan-dotson"
                       }
                     ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426502.png",
-                    "jersey": "5",
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361409.png",
+                    "jersey": "4",
                     "position": {
                       "abbreviation": "WR"
                     },
@@ -7230,7 +6537,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $27",
-              "numberAvailable": 3694,
+              "numberAvailable": 3359,
               "links": [
                 {
                   "href": "https://www.vividseats.com/atlanta-falcons-tickets-atlanta-mercedes-benz-stadium-3-3-2026/production/6487139?wsUser=717"
@@ -7282,7 +6589,7 @@
                 ]
               },
               "details": "TB -3",
-              "overUnder": 42.5,
+              "overUnder": 41.5,
               "spread": 3,
               "awayTeamOdds": {
                 "favorite": true,
@@ -7315,7 +6622,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+129",
+                    "odds": "+144",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -7347,7 +6654,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-152",
+                    "odds": "-171",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -7384,7 +6691,7 @@
                 "home": {
                   "close": {
                     "line": "+3",
-                    "odds": "-118",
+                    "odds": "-102",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -7418,7 +6725,7 @@
                 "away": {
                   "close": {
                     "line": "-3",
-                    "odds": "-101",
+                    "odds": "-117",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -7455,8 +6762,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o42.5",
-                    "odds": "-115",
+                    "line": "o41.5",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -7464,7 +6771,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118066%3Foutcomes%3D0OU84695499O4250_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118066%3Foutcomes%3D0OU84695499O4150_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -7477,7 +6784,7 @@
                           "gameId": 401873146,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:42.5"
+                          "betDetails": "Over:41.5"
                         }
                       }
                     }
@@ -7489,8 +6796,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u42.5",
-                    "odds": "-104",
+                    "line": "u41.5",
+                    "odds": "-115",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -7498,7 +6805,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118066%3Foutcomes%3D0OU84695499U4250_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118066%3Foutcomes%3D0OU84695499U4150_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -7511,7 +6818,7 @@
                           "gameId": 401873146,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:42.5"
+                          "betDetails": "Under:41.5"
                         }
                       }
                     }
@@ -7579,10 +6886,10 @@
         }
       ],
       "weather": {
-        "displayValue": "Mostly cloudy",
-        "temperature": 46,
-        "highTemperature": 46,
-        "conditionId": "6",
+        "displayValue": "Showers",
+        "temperature": 43,
+        "highTemperature": 43,
+        "conditionId": "12",
         "link": {
           "language": "en-US",
           "rel": [
@@ -8309,8 +7616,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $52",
-              "numberAvailable": 3507,
+              "summary": "Tickets as low as $48",
+              "numberAvailable": 3095,
               "links": [
                 {
                   "href": "https://www.vividseats.com/miami-dolphins-tickets-miami-gardens-hard-rock-stadium-3-5-2026/production/6492070?wsUser=717"
@@ -8395,7 +7702,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+174",
+                    "odds": "+178",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -8427,7 +7734,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-209",
+                    "odds": "-213",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -8659,10 +7966,10 @@
         }
       ],
       "weather": {
-        "displayValue": "Cloudy",
+        "displayValue": "Intermittent clouds",
         "temperature": 76,
         "highTemperature": 76,
-        "conditionId": "7",
+        "conditionId": "4",
         "link": {
           "language": "en-US",
           "rel": [
@@ -9117,13 +8424,13 @@
                   "abbreviation": "PYDS",
                   "leaders": [
                     {
-                      "displayValue": "32/51, 524 YDS, 4 TD, 3 INT",
-                      "value": 524,
+                      "displayValue": "24/40, 259 YDS, 2 TD, 3 INT",
+                      "value": 259,
                       "athlete": {
-                        "id": "4428512",
-                        "fullName": "Kedon Slovis",
-                        "displayName": "Kedon Slovis",
-                        "shortName": "K. Slovis",
+                        "id": "4430841",
+                        "fullName": "Carson Beck",
+                        "displayName": "Carson Beck",
+                        "shortName": "C. Beck",
                         "links": [
                           {
                             "rel": [
@@ -9131,11 +8438,11 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4428512/kedon-slovis"
+                            "href": "https://www.espn.com/nfl/player/_/id/4430841/carson-beck"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428512.png",
-                        "jersey": "15",
+                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430841.png",
+                        "jersey": "19",
                         "position": {
                           "abbreviation": "QB"
                         },
@@ -9389,8 +8696,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $18",
-              "numberAvailable": 1967,
+              "summary": "Tickets as low as $23",
+              "numberAvailable": 1860,
               "links": [
                 {
                   "href": "https://www.vividseats.com/new-orleans-saints-tickets-new-orleans-caesars-superdome-3-2-2027/production/6493121?wsUser=717"
@@ -9475,7 +8782,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-285",
+                    "odds": "-271",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -9507,7 +8814,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+233",
+                    "odds": "+222",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -10171,6 +9478,24 @@
                 "current": 99
               },
               "statistics": [],
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Any",
+                  "type": "total",
+                  "summary": "8-6"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "4-2"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "4-4"
+                }
+              ],
               "leaders": [
                 {
                   "name": "passingLeader",
@@ -10291,24 +9616,6 @@
                       }
                     }
                   ]
-                }
-              ],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "8-6"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "4-2"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "4-4"
                 }
               ]
             }
@@ -10469,8 +9776,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $75",
-              "numberAvailable": 3214,
+              "summary": "Tickets as low as $70",
+              "numberAvailable": 3125,
               "links": [
                 {
                   "href": "https://www.vividseats.com/new-york-jets-tickets-east-rutherford-metlife-stadium-3-8-2027/production/6494617?wsUser=717"
@@ -10555,7 +9862,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-149",
+                    "odds": "-152",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -10587,7 +9894,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+126",
+                    "odds": "+128",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -11549,8 +10856,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $72",
-              "numberAvailable": 1319,
+              "summary": "Tickets as low as $74",
+              "numberAvailable": 1138,
               "links": [
                 {
                   "href": "https://www.vividseats.com/pittsburgh-steelers-tickets-pittsburgh-acrisure-stadium-3-5-2027/production/6495149?wsUser=717"
@@ -11635,7 +10942,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+126",
+                    "odds": "+128",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -11667,7 +10974,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-150",
+                    "odds": "-151",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -11900,8 +11207,8 @@
       ],
       "weather": {
         "displayValue": "Showers",
-        "temperature": 46,
-        "highTemperature": 46,
+        "temperature": 48,
+        "highTemperature": 48,
         "conditionId": "12",
         "link": {
           "language": "en-US",
@@ -12331,24 +11638,6 @@
                 "current": 99
               },
               "statistics": [],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "8-6"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "6-1"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "2-5"
-                }
-              ],
               "leaders": [
                 {
                   "name": "passingLeader",
@@ -12469,6 +11758,24 @@
                       }
                     }
                   ]
+                }
+              ],
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Any",
+                  "type": "total",
+                  "summary": "8-6"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "6-1"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "2-5"
                 }
               ]
             }
@@ -12629,8 +11936,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $31",
-              "numberAvailable": 5069,
+              "summary": "Tickets as low as $30",
+              "numberAvailable": 5220,
               "links": [
                 {
                   "href": "https://www.vividseats.com/baltimore-ravens-tickets-baltimore-mt-bank-stadium-3-2-2026/production/6487385?wsUser=717"
@@ -12715,7 +12022,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-160",
+                    "odds": "-162",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -12747,7 +12054,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+135",
+                    "odds": "+136",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -13517,13 +12824,13 @@
                   "abbreviation": "RECYDS",
                   "leaders": [
                     {
-                      "displayValue": "59 REC, 932 YDS, 4 TD",
-                      "value": 932,
+                      "displayValue": "35 REC, 477 YDS, 4 TD",
+                      "value": 477,
                       "athlete": {
-                        "id": "4871023",
-                        "fullName": "Carnell Tate",
-                        "displayName": "Carnell Tate",
-                        "shortName": "C. Tate",
+                        "id": "4883647",
+                        "fullName": "Elic Ayomanor",
+                        "displayName": "Elic Ayomanor",
+                        "shortName": "E. Ayomanor",
                         "links": [
                           {
                             "rel": [
@@ -13531,11 +12838,11 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4871023/carnell-tate"
+                            "href": "https://www.espn.com/nfl/player/_/id/4883647/elic-ayomanor"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4871023.png",
-                        "jersey": "14",
+                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4883647.png",
+                        "jersey": "5",
                         "position": {
                           "abbreviation": "WR"
                         },
@@ -13665,13 +12972,13 @@
               "abbreviation": "RECYDS",
               "leaders": [
                 {
-                  "displayValue": "59 REC, 932 YDS, 4 TD",
-                  "value": 932,
+                  "displayValue": "62 REC, 841 YDS, 6 TD",
+                  "value": 841,
                   "athlete": {
-                    "id": "4871023",
-                    "fullName": "Carnell Tate",
-                    "displayName": "Carnell Tate",
-                    "shortName": "C. Tate",
+                    "id": "4432665",
+                    "fullName": "Brock Bowers",
+                    "displayName": "Brock Bowers",
+                    "shortName": "B. Bowers",
                     "links": [
                       {
                         "rel": [
@@ -13679,21 +12986,21 @@
                           "desktop",
                           "athlete"
                         ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4871023/carnell-tate"
+                        "href": "https://www.espn.com/nfl/player/_/id/4432665/brock-bowers"
                       }
                     ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4871023.png",
-                    "jersey": "14",
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432665.png",
+                    "jersey": "89",
                     "position": {
-                      "abbreviation": "WR"
+                      "abbreviation": "TE"
                     },
                     "team": {
-                      "id": "10"
+                      "id": "13"
                     },
                     "active": true
                   },
                   "team": {
-                    "id": "10"
+                    "id": "13"
                   }
                 }
               ]
@@ -13709,8 +13016,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $116",
-              "numberAvailable": 2164,
+              "summary": "Tickets as low as $120",
+              "numberAvailable": 2003,
               "links": [
                 {
                   "href": "https://www.vividseats.com/las-vegas-raiders-tickets-las-vegas-allegiant-stadium-3-8-2026/production/6491260?wsUser=717"
@@ -13795,7 +13102,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-154",
+                    "odds": "-155",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -13864,7 +13171,7 @@
                 "home": {
                   "close": {
                     "line": "-3",
-                    "odds": "-104",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -13898,7 +13205,7 @@
                 "away": {
                   "close": {
                     "line": "+3",
-                    "odds": "-115",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14789,8 +14096,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $256",
-              "numberAvailable": 1327,
+              "summary": "Tickets as low as $263",
+              "numberAvailable": 1287,
               "links": [
                 {
                   "href": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-8-2026/production/6491132?wsUser=717"
@@ -14875,7 +14182,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+149",
+                    "odds": "+137",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14907,7 +14214,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-178",
+                    "odds": "-163",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14944,7 +14251,7 @@
                 "home": {
                   "close": {
                     "line": "+3",
-                    "odds": "-105",
+                    "odds": "-113",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14978,7 +14285,7 @@
                 "away": {
                   "close": {
                     "line": "-3",
-                    "odds": "-114",
+                    "odds": "-106",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -15869,8 +15176,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $26",
-              "numberAvailable": 3341,
+              "summary": "Tickets as low as $23",
+              "numberAvailable": 3104,
               "links": [
                 {
                   "href": "https://www.vividseats.com/dallas-cowboys-tickets-arlington-att-stadium-3-4-2026/production/6489520?wsUser=717"
@@ -15922,7 +15229,7 @@
                 ]
               },
               "details": "JAX -3.5",
-              "overUnder": 54.5,
+              "overUnder": 55.5,
               "spread": 3.5,
               "awayTeamOdds": {
                 "favorite": true,
@@ -15955,7 +15262,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+171",
+                    "odds": "+172",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -15987,7 +15294,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-204",
+                    "odds": "-206",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -16095,8 +15402,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o54.5",
-                    "odds": "-116",
+                    "line": "o55.5",
+                    "odds": "-102",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -16104,7 +15411,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0OU84695572O5450_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0OU84695572O5550_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -16117,7 +15424,7 @@
                           "gameId": 401873154,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:54.5"
+                          "betDetails": "Over:55.5"
                         }
                       }
                     }
@@ -16129,8 +15436,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u54.5",
-                    "odds": "-104",
+                    "line": "u55.5",
+                    "odds": "-118",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -16138,7 +15445,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0OU84695572U5450_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0OU84695572U5550_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -16151,7 +15458,7 @@
                           "gameId": 401873154,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:54.5"
+                          "betDetails": "Under:55.5"
                         }
                       }
                     }
@@ -16951,7 +16258,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $373",
-              "numberAvailable": 774,
+              "numberAvailable": 734,
               "links": [
                 {
                   "href": "https://www.vividseats.com/detroit-lions-tickets-detroit-ford-field-3-8-2026/production/6489904?wsUser=717"
@@ -17055,7 +16362,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-273",
+                    "odds": "-274",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -17087,7 +16394,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+224",
+                    "odds": "+225",
                     "link": {
                       "language": "en-US",
                       "rel": [

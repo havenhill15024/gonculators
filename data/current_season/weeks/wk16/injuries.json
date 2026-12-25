@@ -1,6 +1,6 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-25T10:56:33.647Z",
+ "fetchedAt": "2026-12-25T23:28:00.076Z",
  "week": 16,
  "players": [
   {
@@ -28,6 +28,14 @@
    "bodyPart": "Ribs"
   },
   {
+   "sleeperId": "12534",
+   "name": "Kyle Monangai",
+   "pos": "rb",
+   "team": "CHI",
+   "status": "Out",
+   "bodyPart": "Knee"
+  },
+  {
    "sleeperId": "9224",
    "name": "Chase Brown",
    "pos": "rb",
@@ -44,14 +52,6 @@
    "bodyPart": "Ribs"
   },
   {
-   "sleeperId": "12512",
-   "name": "Quinshon Judkins",
-   "pos": "rb",
-   "team": "CLE",
-   "status": "Questionable",
-   "bodyPart": "Concussion"
-  },
-  {
    "sleeperId": "13726",
    "name": "Camden Brown",
    "pos": "wr",
@@ -60,26 +60,10 @@
    "bodyPart": "Collarbone"
   },
   {
-   "sleeperId": "5872",
-   "name": "Deebo Samuel Sr.",
-   "pos": "wr",
-   "team": "SF",
-   "status": "Questionable",
-   "bodyPart": "Shoulder"
-  },
-  {
    "sleeperId": "9482",
    "name": "Michael Mayer",
    "pos": "te",
    "team": "LV",
-   "status": "Questionable",
-   "bodyPart": "Knee"
-  },
-  {
-   "sleeperId": "9509",
-   "name": "Bijan Robinson",
-   "pos": "rb",
-   "team": "ATL",
    "status": "Questionable",
    "bodyPart": "Knee"
   },
@@ -112,7 +96,7 @@
    "name": "Darren Waller",
    "pos": "te",
    "team": "CAR",
-   "status": "Questionable",
+   "status": "Doubtful",
    "bodyPart": "Knee"
   },
   {
@@ -122,30 +106,6 @@
    "team": "LAC",
    "status": "Questionable",
    "bodyPart": "Knee - MCL"
-  },
-  {
-   "sleeperId": "12495",
-   "name": "Ollie Gordon II",
-   "pos": "rb",
-   "team": "MIA",
-   "status": "Questionable",
-   "bodyPart": "Ankle"
-  },
-  {
-   "sleeperId": "12509",
-   "name": "Tre' Harris",
-   "pos": "wr",
-   "team": "LAC",
-   "status": "Questionable",
-   "bodyPart": "Back"
-  },
-  {
-   "sleeperId": "13298",
-   "name": "KC Concepcion Jr.",
-   "pos": "wr",
-   "team": "CLE",
-   "status": "Questionable",
-   "bodyPart": "Knee"
   },
   {
    "sleeperId": "7600",
@@ -164,36 +124,12 @@
    "bodyPart": "Shoulder"
   },
   {
-   "sleeperId": "13279",
-   "name": "Carnell Tate",
-   "pos": "wr",
-   "team": "TEN",
-   "status": "Questionable",
-   "bodyPart": "Ankle"
-  },
-  {
-   "sleeperId": "13287",
-   "name": "Jeremiyah Love",
-   "pos": "rb",
-   "team": "ARI",
-   "status": "Questionable",
-   "bodyPart": "Ankle"
-  },
-  {
    "sleeperId": "13417",
    "name": "De'Zhaun Stribling",
    "pos": "wr",
    "team": "SF",
    "status": "IR",
    "bodyPart": "Ankle"
-  },
-  {
-   "sleeperId": "7553",
-   "name": "Kyle Pitts Sr.",
-   "pos": "te",
-   "team": "ATL",
-   "status": "Questionable",
-   "bodyPart": "Foot"
   },
   {
    "sleeperId": "7611",
@@ -212,30 +148,6 @@
    "bodyPart": "Elbow"
   },
   {
-   "sleeperId": "11617",
-   "name": "Malachi Corley",
-   "pos": "wr",
-   "team": "CLE",
-   "status": "Questionable",
-   "bodyPart": "Quadriceps"
-  },
-  {
-   "sleeperId": "13273",
-   "name": "Josh Cuevas",
-   "pos": "te",
-   "team": "BAL",
-   "status": "Questionable",
-   "bodyPart": "Concussion"
-  },
-  {
-   "sleeperId": "11643",
-   "name": "Jaylen Wright",
-   "pos": "rb",
-   "team": "MIA",
-   "status": "Questionable",
-   "bodyPart": "Shoulder"
-  },
-  {
    "sleeperId": "11646",
    "name": "Jalen Coker",
    "pos": "wr",
@@ -252,20 +164,28 @@
    "bodyPart": "Pectoral"
   },
   {
-   "sleeperId": "2216",
-   "name": "Mike Evans",
-   "pos": "wr",
-   "team": "SF",
+   "sleeperId": "1945",
+   "name": "Chris Boswell",
+   "pos": "pk",
+   "team": "PIT",
    "status": "Questionable",
-   "bodyPart": "Achilles"
+   "bodyPart": "Back"
   },
   {
-   "sleeperId": "8112",
-   "name": "Drake London",
-   "pos": "wr",
-   "team": "ATL",
+   "sleeperId": "4033",
+   "name": "David Njoku",
+   "pos": "te",
+   "team": "LAC",
    "status": "Questionable",
-   "bodyPart": "Concussion"
+   "bodyPart": "Foot"
+  },
+  {
+   "sleeperId": "8207",
+   "name": "Tyler Goodson",
+   "pos": "rb",
+   "team": "DAL",
+   "status": "IR",
+   "bodyPart": "Knee - ACL + MCL"
   },
   {
    "sleeperId": "3048",
@@ -300,11 +220,19 @@
    "bodyPart": "Ribs"
   },
   {
+   "sleeperId": "6918",
+   "name": "Salvon Ahmed",
+   "pos": "rb",
+   "team": "CHI",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "11584",
    "name": "Bucky Irving",
    "pos": "rb",
    "team": "TB",
-   "status": "Doubtful",
+   "status": "Out",
    "bodyPart": "Personal"
   },
   {
@@ -492,6 +420,14 @@
    "bodyPart": "Knee"
   },
   {
+   "sleeperId": "7583",
+   "name": "Sam Ehlinger",
+   "pos": "qb",
+   "team": "DEN",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "10232",
    "name": "Michael Wilson",
    "pos": "wr",
@@ -636,6 +572,14 @@
    "bodyPart": "Undisclosed"
   },
   {
+   "sleeperId": "1737",
+   "name": "Case Keenum",
+   "pos": "qb",
+   "team": "CHI",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "9486",
    "name": "Dontayvion Wicks",
    "pos": "wr",
@@ -676,6 +620,14 @@
    "bodyPart": "Hamstring"
   },
   {
+   "sleeperId": "5872",
+   "name": "Deebo Samuel Sr.",
+   "pos": "wr",
+   "team": "SF",
+   "status": "Out",
+   "bodyPart": "Shoulder"
+  },
+  {
    "sleeperId": "12545",
    "name": "Tyler Shough",
    "pos": "qb",
@@ -698,6 +650,14 @@
    "team": null,
    "status": "NA",
    "bodyPart": null
+  },
+  {
+   "sleeperId": "12509",
+   "name": "Tre' Harris",
+   "pos": "wr",
+   "team": "LAC",
+   "status": "Out",
+   "bodyPart": "Back"
   },
   {
    "sleeperId": "12700",
@@ -788,6 +748,14 @@
    "bodyPart": "Undisclosed"
   },
   {
+   "sleeperId": "12504",
+   "name": "Kaleb Johnson",
+   "pos": "rb",
+   "team": "GB",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "8206",
    "name": "Skylar Thompson",
    "pos": "qb",
@@ -810,6 +778,14 @@
    "team": null,
    "status": "Sus",
    "bodyPart": "Suspension"
+  },
+  {
+   "sleeperId": "2216",
+   "name": "Mike Evans",
+   "pos": "wr",
+   "team": "SF",
+   "status": "Out",
+   "bodyPart": "Achilles"
   },
   {
    "sleeperId": "8107",
@@ -976,7 +952,7 @@
    "name": "Kedon Slovis",
    "pos": "qb",
    "team": "ARI",
-   "status": "Questionable",
+   "status": "Out",
    "bodyPart": "Abdomen"
   },
   {
@@ -1068,6 +1044,14 @@
    "bodyPart": "Shoulder"
   },
   {
+   "sleeperId": "13279",
+   "name": "Carnell Tate",
+   "pos": "wr",
+   "team": "TEN",
+   "status": "Out",
+   "bodyPart": "Ankle"
+  },
+  {
    "sleeperId": "12070",
    "name": "McCallan Castles",
    "pos": "te",
@@ -1084,12 +1068,12 @@
    "bodyPart": "Undisclosed"
   },
   {
-   "sleeperId": "8207",
-   "name": "Tyler Goodson",
+   "sleeperId": "9509",
+   "name": "Bijan Robinson",
    "pos": "rb",
-   "team": "DAL",
-   "status": "IR",
-   "bodyPart": "Knee - ACL + MCL"
+   "team": "ATL",
+   "status": "Out",
+   "bodyPart": "Knee"
   },
   {
    "sleeperId": "2028",
@@ -1106,6 +1090,14 @@
    "team": null,
    "status": "Questionable",
    "bodyPart": "Undisclosed"
+  },
+  {
+   "sleeperId": "8112",
+   "name": "Drake London",
+   "pos": "wr",
+   "team": "ATL",
+   "status": "Out",
+   "bodyPart": "Concussion"
   },
   {
    "sleeperId": "11371",
@@ -1192,7 +1184,7 @@
    "name": "Reggie Gilliam",
    "pos": "rb",
    "team": "NE",
-   "status": "Doubtful",
+   "status": "Out",
    "bodyPart": "Wrist"
   },
   {
@@ -1452,6 +1444,14 @@
    "bodyPart": "Undisclosed"
   },
   {
+   "sleeperId": "13577",
+   "name": "Dallen Bentley",
+   "pos": "te",
+   "team": "DEN",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "5927",
    "name": "Terry McLaurin",
    "pos": "wr",
@@ -1708,6 +1708,14 @@
    "bodyPart": "Undisclosed"
   },
   {
+   "sleeperId": "13402",
+   "name": "Skyler Bell",
+   "pos": "wr",
+   "team": "BUF",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "13725",
    "name": "Dominic Richardson",
    "pos": "rb",
@@ -1744,7 +1752,7 @@
    "name": "Jalen Reagor",
    "pos": "wr",
    "team": "MIA",
-   "status": "Doubtful",
+   "status": "Out",
    "bodyPart": "Groin"
   },
   {
