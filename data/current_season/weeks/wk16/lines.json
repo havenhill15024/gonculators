@@ -297,1087 +297,6 @@
   },
   "events": [
     {
-      "id": "401873140",
-      "uid": "s:20~l:28~e:401873140",
-      "date": "2026-12-25T01:15Z",
-      "name": "Houston Texans at Philadelphia Eagles",
-      "shortName": "HOU @ PHI",
-      "season": {
-        "year": 2026,
-        "type": 2,
-        "slug": "regular-season"
-      },
-      "week": {
-        "number": 16
-      },
-      "competitions": [
-        {
-          "id": "401873140",
-          "uid": "s:20~l:28~e:401873140~c:401873140",
-          "date": "2026-12-25T01:15Z",
-          "attendance": 0,
-          "type": {
-            "id": "1",
-            "abbreviation": "STD"
-          },
-          "timeValid": true,
-          "neutralSite": false,
-          "conferenceCompetition": false,
-          "playByPlayAvailable": false,
-          "recent": true,
-          "venue": {
-            "id": "3806",
-            "fullName": "Lincoln Financial Field",
-            "address": {
-              "city": "Philadelphia",
-              "state": "PA",
-              "country": "USA"
-            },
-            "indoor": false
-          },
-          "competitors": [
-            {
-              "id": "21",
-              "uid": "s:20~l:28~t:21",
-              "type": "team",
-              "order": 0,
-              "homeAway": "home",
-              "team": {
-                "id": "21",
-                "uid": "s:20~l:28~t:21",
-                "location": "Philadelphia",
-                "name": "Eagles",
-                "abbreviation": "PHI",
-                "displayName": "Philadelphia Eagles",
-                "shortDisplayName": "Eagles",
-                "color": "06424d",
-                "alternateColor": "000000",
-                "isActive": true,
-                "venue": {
-                  "id": "3806"
-                },
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "roster",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/roster/_/name/phi/philadelphia-eagles",
-                    "text": "Roster",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "roster",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:21&section=roster",
-                    "text": "Roster",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/stats/_/name/phi/philadelphia-eagles",
-                    "text": "Statistics",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:21&section=stats",
-                    "text": "Statistics",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/schedule/_/name/phi",
-                    "text": "Schedule",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:21&section=scores",
-                    "text": "Schedule",
-                    "isExternal": false,
-                    "isPremium": false
-                  }
-                ],
-                "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-                "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/phi.png"
-              },
-              "score": "0",
-              "curatedRank": {
-                "current": 99
-              },
-              "statistics": [],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "4-10"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "2-6"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "2-4"
-                }
-              ],
-              "leaders": [
-                {
-                  "name": "passingLeader",
-                  "displayName": "Passing Leader",
-                  "shortDisplayName": "PASS",
-                  "abbreviation": "PYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "81/128, 704 YDS, 2 TD, 3 INT",
-                      "value": 704,
-                      "athlete": {
-                        "id": "4685201",
-                        "fullName": "Tanner McKee",
-                        "displayName": "Tanner McKee",
-                        "shortName": "T. McKee",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4685201/tanner-mckee"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685201.png",
-                        "jersey": "16",
-                        "position": {
-                          "abbreviation": "QB"
-                        },
-                        "team": {
-                          "id": "21"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "21"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "rushingLeader",
-                  "displayName": "Rushing Leader",
-                  "shortDisplayName": "RUSH",
-                  "abbreviation": "RYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "34 CAR, 109 YDS, 1 TD",
-                      "value": 109,
-                      "athlete": {
-                        "id": "4429013",
-                        "fullName": "Tank Bigsby",
-                        "displayName": "Tank Bigsby",
-                        "shortName": "T. Bigsby",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4429013/tank-bigsby"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429013.png",
-                        "jersey": "8",
-                        "position": {
-                          "abbreviation": "RB"
-                        },
-                        "team": {
-                          "id": "21"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "21"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "receivingLeader",
-                  "displayName": "Receiving Leader",
-                  "shortDisplayName": "REC",
-                  "abbreviation": "RECYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "50 REC, 710 YDS, 6 TD",
-                      "value": 710,
-                      "athlete": {
-                        "id": "4241478",
-                        "fullName": "DeVonta Smith",
-                        "displayName": "DeVonta Smith",
-                        "shortName": "D. Smith",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4241478/devonta-smith"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241478.png",
-                        "jersey": "6",
-                        "position": {
-                          "abbreviation": "WR"
-                        },
-                        "team": {
-                          "id": "21"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "21"
-                      }
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "34",
-              "uid": "s:20~l:28~t:34",
-              "type": "team",
-              "order": 1,
-              "homeAway": "away",
-              "team": {
-                "id": "34",
-                "uid": "s:20~l:28~t:34",
-                "location": "Houston",
-                "name": "Texans",
-                "abbreviation": "HOU",
-                "displayName": "Houston Texans",
-                "shortDisplayName": "Texans",
-                "color": "021018",
-                "alternateColor": "eb0028",
-                "isActive": true,
-                "venue": {
-                  "id": "3891"
-                },
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "roster",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/roster/_/name/hou/houston-texans",
-                    "text": "Roster",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "roster",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:34&section=roster",
-                    "text": "Roster",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/stats/_/name/hou/houston-texans",
-                    "text": "Statistics",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:34&section=stats",
-                    "text": "Statistics",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/nfl/team/schedule/_/name/hou",
-                    "text": "Schedule",
-                    "isExternal": false,
-                    "isPremium": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:34&section=scores",
-                    "text": "Schedule",
-                    "isExternal": false,
-                    "isPremium": false
-                  }
-                ],
-                "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-                "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/hou.png"
-              },
-              "score": "0",
-              "curatedRank": {
-                "current": 99
-              },
-              "statistics": [],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "5-9"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "2-5"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "3-4"
-                }
-              ],
-              "leaders": [
-                {
-                  "name": "passingLeader",
-                  "displayName": "Passing Leader",
-                  "shortDisplayName": "PASS",
-                  "abbreviation": "PYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "332/523, 3729 YDS, 27 TD, 8 INT",
-                      "value": 3729,
-                      "athlete": {
-                        "id": "4432577",
-                        "fullName": "C.J. Stroud",
-                        "displayName": "C.J. Stroud",
-                        "shortName": "C.J. Stroud",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4432577/cj-stroud"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432577.png",
-                        "jersey": "7",
-                        "position": {
-                          "abbreviation": "QB"
-                        },
-                        "team": {
-                          "id": "34"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "34"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "rushingLeader",
-                  "displayName": "Rushing Leader",
-                  "shortDisplayName": "RUSH",
-                  "abbreviation": "RYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "141 CAR, 496 YDS, 2 TD",
-                      "value": 496,
-                      "athlete": {
-                        "id": "4429059",
-                        "fullName": "Woody Marks",
-                        "displayName": "Woody Marks",
-                        "shortName": "W. Marks",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4429059/woody-marks"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429059.png",
-                        "jersey": "4",
-                        "position": {
-                          "abbreviation": "RB"
-                        },
-                        "team": {
-                          "id": "34"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "34"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "receivingLeader",
-                  "displayName": "Receiving Leader",
-                  "shortDisplayName": "REC",
-                  "abbreviation": "RECYDS",
-                  "leaders": [
-                    {
-                      "displayValue": "61 REC, 773 YDS, 6 TD",
-                      "value": 773,
-                      "athlete": {
-                        "id": "4258173",
-                        "fullName": "Nico Collins",
-                        "displayName": "Nico Collins",
-                        "shortName": "N. Collins",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4258173/nico-collins"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258173.png",
-                        "jersey": "12",
-                        "position": {
-                          "abbreviation": "WR"
-                        },
-                        "team": {
-                          "id": "34"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "34"
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "notes": [],
-          "status": {
-            "clock": 0,
-            "displayClock": "0:00",
-            "period": 0,
-            "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Thu, December 24th at 8:15 PM EST",
-              "shortDetail": "12/24 - 8:15 PM EST"
-            },
-            "isTBDFlex": false
-          },
-          "broadcasts": [
-            {
-              "market": "national",
-              "names": [
-                "Prime Video"
-              ]
-            }
-          ],
-          "leaders": [
-            {
-              "name": "passingYards",
-              "displayName": "Passing Leader",
-              "shortDisplayName": "PASS",
-              "abbreviation": "PYDS",
-              "leaders": [
-                {
-                  "displayValue": "3729 YDS, 27 TD, 8 INT",
-                  "value": 3729,
-                  "athlete": {
-                    "id": "4432577",
-                    "fullName": "C.J. Stroud",
-                    "displayName": "C.J. Stroud",
-                    "shortName": "C.J. Stroud",
-                    "links": [
-                      {
-                        "rel": [
-                          "playercard",
-                          "desktop",
-                          "athlete"
-                        ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4432577/cj-stroud"
-                      }
-                    ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432577.png",
-                    "jersey": "7",
-                    "position": {
-                      "abbreviation": "QB"
-                    },
-                    "team": {
-                      "id": "34"
-                    },
-                    "active": true
-                  },
-                  "team": {
-                    "id": "34"
-                  }
-                }
-              ]
-            },
-            {
-              "name": "rushingYards",
-              "displayName": "Rushing Leader",
-              "shortDisplayName": "RUSH",
-              "abbreviation": "RYDS",
-              "leaders": [
-                {
-                  "displayValue": "141 CAR, 496 YDS, 2 TD",
-                  "value": 496,
-                  "athlete": {
-                    "id": "4429059",
-                    "fullName": "Woody Marks",
-                    "displayName": "Woody Marks",
-                    "shortName": "W. Marks",
-                    "links": [
-                      {
-                        "rel": [
-                          "playercard",
-                          "desktop",
-                          "athlete"
-                        ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4429059/woody-marks"
-                      }
-                    ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429059.png",
-                    "jersey": "4",
-                    "position": {
-                      "abbreviation": "RB"
-                    },
-                    "team": {
-                      "id": "34"
-                    },
-                    "active": true
-                  },
-                  "team": {
-                    "id": "34"
-                  }
-                }
-              ]
-            },
-            {
-              "name": "receivingYards",
-              "displayName": "Receiving Leader",
-              "shortDisplayName": "REC",
-              "abbreviation": "RECYDS",
-              "leaders": [
-                {
-                  "displayValue": "61 REC, 773 YDS, 6 TD",
-                  "value": 773,
-                  "athlete": {
-                    "id": "4258173",
-                    "fullName": "Nico Collins",
-                    "displayName": "Nico Collins",
-                    "shortName": "N. Collins",
-                    "links": [
-                      {
-                        "rel": [
-                          "playercard",
-                          "desktop",
-                          "athlete"
-                        ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4258173/nico-collins"
-                      }
-                    ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258173.png",
-                    "jersey": "12",
-                    "position": {
-                      "abbreviation": "WR"
-                    },
-                    "team": {
-                      "id": "34"
-                    },
-                    "active": true
-                  },
-                  "team": {
-                    "id": "34"
-                  }
-                }
-              ]
-            }
-          ],
-          "format": {
-            "regulation": {
-              "periods": 4
-            },
-            "overtime": {
-              "periods": 1
-            }
-          },
-          "tickets": [
-            {
-              "summary": "Tickets as low as $23",
-              "numberAvailable": 7289,
-              "links": [
-                {
-                  "href": "https://www.vividseats.com/philadelphia-eagles-tickets-philadelphia-lincoln-financial-field-3-6-2027/production/6495008?wsUser=717"
-                },
-                {
-                  "href": "https://www.vividseats.com/lincoln-financial-field-tickets/venue/2766?wsUser=717"
-                }
-              ]
-            }
-          ],
-          "startDate": "2026-12-25T01:15Z",
-          "broadcast": "Prime Video",
-          "geoBroadcasts": [
-            {
-              "type": {
-                "id": "4",
-                "shortName": "Streaming"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "Prime Video"
-              },
-              "lang": "en",
-              "region": "us"
-            }
-          ],
-          "odds": [
-            {
-              "provider": {
-                "id": "100",
-                "name": "DraftKings",
-                "priority": 1,
-                "logos": [
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
-                    "rel": [
-                      "light"
-                    ]
-                  },
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
-                    "rel": [
-                      "dark"
-                    ]
-                  }
-                ],
-                "displayName": "DraftKings"
-              },
-              "details": "HOU -6",
-              "overUnder": 35.5,
-              "spread": 6,
-              "awayTeamOdds": {
-                "favorite": true,
-                "underdog": false,
-                "team": {
-                  "id": "34",
-                  "uid": "s:20~l:28~t:34",
-                  "abbreviation": "HOU",
-                  "name": "Texans",
-                  "displayName": "Houston Texans",
-                  "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
-                },
-                "favoriteAtOpen": false
-              },
-              "homeTeamOdds": {
-                "favorite": false,
-                "underdog": true,
-                "team": {
-                  "id": "21",
-                  "uid": "s:20~l:28~t:21",
-                  "abbreviation": "PHI",
-                  "name": "Eagles",
-                  "displayName": "Philadelphia Eagles",
-                  "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
-                },
-                "favoriteAtOpen": true
-              },
-              "moneyline": {
-                "displayName": "Moneyline",
-                "shortDisplayName": "ML",
-                "home": {
-                  "close": {
-                    "odds": "+230",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "home",
-                        "desktop",
-                        "bets",
-                        "draftkings"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118084%3Foutcomes%3D0ML84695517_1",
-                      "text": "Home Bet",
-                      "shortText": "Home Bet",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873140,
-                          "betSide": "home",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "odds": "-135"
-                  }
-                },
-                "away": {
-                  "close": {
-                    "odds": "-281",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "away",
-                        "desktop",
-                        "bets",
-                        "draftkings"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118084%3Foutcomes%3D0ML84695517_3",
-                      "text": "Away Bet",
-                      "shortText": "Away Bet",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873140,
-                          "betSide": "away",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "odds": "+114"
-                  }
-                }
-              },
-              "pointSpread": {
-                "displayName": "Spread",
-                "shortDisplayName": "Spread",
-                "home": {
-                  "close": {
-                    "line": "+6",
-                    "odds": "-106",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "homeSpread",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118084%3Foutcomes%3D0HC84695517P600_1",
-                      "text": "Home Point Spread",
-                      "shortText": "Home Point Spread",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873140,
-                          "betSide": "none",
-                          "betType": "straight",
-                          "betDetails": "Spread:PHI+6"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "-2.5",
-                    "odds": "-110"
-                  }
-                },
-                "away": {
-                  "close": {
-                    "line": "-6",
-                    "odds": "-114",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "awaySpread",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118084%3Foutcomes%3D0HC84695517N600_3",
-                      "text": "Away Point Spread",
-                      "shortText": "Away Point Spread",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873140,
-                          "betSide": "none",
-                          "betType": "straight",
-                          "betDetails": "Spread:HOU-6"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "+2.5",
-                    "odds": "-110"
-                  }
-                }
-              },
-              "total": {
-                "displayName": "Total",
-                "shortDisplayName": "Total",
-                "over": {
-                  "close": {
-                    "line": "o35.5",
-                    "odds": "-115",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "over",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118084%3Foutcomes%3D0OU84695517O3550_1",
-                      "text": "Over Odds",
-                      "shortText": "Over Odds",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873140,
-                          "betSide": "over",
-                          "betType": "straight",
-                          "betDetails": "Over:35.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "o41.5",
-                    "odds": "-110"
-                  }
-                },
-                "under": {
-                  "close": {
-                    "line": "u35.5",
-                    "odds": "-104",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "under",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118084%3Foutcomes%3D0OU84695517U3550_3",
-                      "text": "Under Odds",
-                      "shortText": "Under Odds",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "nfl",
-                          "sport": "football",
-                          "gameId": 401873140,
-                          "betSide": "under",
-                          "betType": "straight",
-                          "betDetails": "Under:35.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "u41.5",
-                    "odds": "-110"
-                  }
-                }
-              },
-              "link": {
-                "language": "en-US",
-                "rel": [
-                  "game",
-                  "desktop",
-                  "bets"
-                ],
-                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118084",
-                "text": "See More Odds",
-                "shortText": "Game",
-                "isExternal": true,
-                "isPremium": false,
-                "tracking": {
-                  "campaign": "betting-integrations",
-                  "tags": {
-                    "league": "nfl",
-                    "sport": "football",
-                    "gameId": 401873140,
-                    "betSide": "none",
-                    "betType": "straight"
-                  }
-                }
-              },
-              "header": {
-                "logo": {
-                  "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
-                  "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
-                  "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
-                  "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
-                },
-                "text": "Game Odds"
-              },
-              "showTeamLogos": true,
-              "footer": {
-                "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
-              }
-            }
-          ],
-          "highlights": []
-        }
-      ],
-      "links": [
-        {
-          "language": "en-US",
-          "rel": [
-            "summary",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
-          "text": "Gamecast",
-          "shortText": "Gamecast",
-          "isExternal": false,
-          "isPremium": false
-        }
-      ],
-      "weather": {
-        "displayValue": "Rain",
-        "temperature": 57,
-        "highTemperature": 57,
-        "conditionId": "18",
-        "link": {
-          "language": "en-US",
-          "rel": [
-            "19103"
-          ],
-          "href": "http://www.accuweather.com/en/us/lincoln-financial-field-pa/19107/hourly-weather-forecast/43025_poi?day=1&hbhhour=20&lang=en-us",
-          "text": "Weather",
-          "shortText": "Weather",
-          "isExternal": true,
-          "isPremium": false
-        }
-      },
-      "status": {
-        "clock": 0,
-        "displayClock": "0:00",
-        "period": 0,
-        "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Thu, December 24th at 8:15 PM EST",
-          "shortDetail": "12/24 - 8:15 PM EST"
-        }
-      }
-    },
-    {
       "id": "401873141",
       "uid": "s:20~l:28~e:401873141",
       "date": "2026-12-25T18:00Z",
@@ -2076,8 +995,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $459",
-              "numberAvailable": 1361,
+              "summary": "Tickets as low as $496",
+              "numberAvailable": 1333,
               "links": [
                 {
                   "href": "https://www.vividseats.com/chicago-bears-tickets-chicago-soldier-field-3-2-2026/production/6488762?wsUser=717"
@@ -2111,7 +1030,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -2126,11 +1045,12 @@
                       "dark"
                     ]
                   }
-                ]
+                ],
+                "displayName": "Draft Kings"
               },
-              "details": "CHI -3",
-              "overUnder": 48.5,
-              "spread": -3,
+              "details": "CHI -3.5",
+              "overUnder": 47.5,
+              "spread": -3.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -2162,14 +1082,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-173",
+                    "odds": "-177",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0ML84695452_1",
                       "text": "Home Bet",
@@ -2194,14 +1114,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+146",
+                    "odds": "+149",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0ML84695452_3",
                       "text": "Away Bet",
@@ -2230,8 +1150,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-3",
-                    "odds": "-118",
+                    "line": "-3.5",
+                    "odds": "-101",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2239,7 +1159,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0HC84695452N300_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0HC84695452N350_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -2252,7 +1172,7 @@
                           "gameId": 401873141,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:CHI-3"
+                          "betDetails": "Spread:CHI-3.5"
                         }
                       }
                     }
@@ -2264,8 +1184,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+3",
-                    "odds": "-101",
+                    "line": "+3.5",
+                    "odds": "-119",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2273,7 +1193,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0HC84695452P300_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0HC84695452P350_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -2286,7 +1206,7 @@
                           "gameId": 401873141,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:GB+3"
+                          "betDetails": "Spread:GB+3.5"
                         }
                       }
                     }
@@ -2302,8 +1222,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o48.5",
-                    "odds": "-107",
+                    "line": "o47.5",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2311,7 +1231,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0OU84695452O4850_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0OU84695452O4750_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -2324,7 +1244,7 @@
                           "gameId": 401873141,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:48.5"
+                          "betDetails": "Over:47.5"
                         }
                       }
                     }
@@ -2336,8 +1256,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u48.5",
-                    "odds": "-113",
+                    "line": "u47.5",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2345,7 +1265,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0OU84695452U4850_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118019%3Foutcomes%3D0OU84695452U4750_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -2358,7 +1278,7 @@
                           "gameId": 401873141,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:48.5"
+                          "betDetails": "Under:47.5"
                         }
                       }
                     }
@@ -2435,7 +1355,7 @@
           "rel": [
             "60605"
           ],
-          "href": "http://www.accuweather.com/en/us/soldier-field-il/60608/hourly-weather-forecast/18170_poi?day=2&hbhhour=12&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/soldier-field-il/60608/hourly-weather-forecast/18170_poi?day=1&hbhhour=12&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -3156,8 +2076,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $352",
-              "numberAvailable": 873,
+              "summary": "Tickets as low as $363",
+              "numberAvailable": 1362,
               "links": [
                 {
                   "href": "https://www.vividseats.com/denver-broncos-tickets-denver-empower-field-at-mile-high-3-4-2026/production/6489674?wsUser=717"
@@ -3191,7 +2111,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -3242,14 +2162,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+148",
+                    "odds": "+149",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0ML84695716_1",
                       "text": "Home Bet",
@@ -3274,14 +2194,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-175",
+                    "odds": "-177",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0ML84695716_3",
                       "text": "Away Bet",
@@ -3311,7 +2231,7 @@
                 "home": {
                   "close": {
                     "line": "+3",
-                    "odds": "-105",
+                    "odds": "-104",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3507,15 +2427,15 @@
       ],
       "weather": {
         "displayValue": "Partly sunny",
-        "temperature": 52,
-        "highTemperature": 52,
+        "temperature": 51,
+        "highTemperature": 51,
         "conditionId": "3",
         "link": {
           "language": "en-US",
           "rel": [
             "80204"
           ],
-          "href": "http://www.accuweather.com/en/us/empower-field-at-mile-high-co/80203/hourly-weather-forecast/45295_poi?day=2&hbhhour=14&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/empower-field-at-mile-high-co/80203/hourly-weather-forecast/45295_poi?day=1&hbhhour=14&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -4236,8 +3156,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $216",
-              "numberAvailable": 2067,
+              "summary": "Tickets as low as $294",
+              "numberAvailable": 1392,
               "links": [
                 {
                   "href": "https://www.vividseats.com/seattle-seahawks-tickets-seattle-lumen-field-3-2-2027/production/6492955?wsUser=717"
@@ -4271,7 +3191,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -4322,14 +3242,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-209",
+                    "odds": "-208",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0ML84695443_1",
                       "text": "Home Bet",
@@ -4354,14 +3274,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+174",
+                    "odds": "+173",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0ML84695443_3",
                       "text": "Away Bet",
@@ -4586,16 +3506,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Showers",
-        "temperature": 46,
-        "highTemperature": 46,
-        "conditionId": "12",
+        "displayValue": "Partly cloudy",
+        "temperature": 45,
+        "highTemperature": 45,
+        "conditionId": "35",
         "link": {
           "language": "en-US",
           "rel": [
             "98134"
           ],
-          "href": "http://www.accuweather.com/en/us/lumen-field-wa/98104/hourly-weather-forecast/53660_poi?day=2&hbhhour=17&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/lumen-field-wa/98104/hourly-weather-forecast/53660_poi?day=1&hbhhour=17&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -4614,6 +3534,835 @@
           "description": "Scheduled",
           "detail": "Fri, December 25th at 8:15 PM EST",
           "shortDetail": "12/25 - 8:15 PM EST"
+        }
+      }
+    },
+    {
+      "id": "401873140",
+      "uid": "s:20~l:28~e:401873140",
+      "date": "2026-12-25T01:15Z",
+      "name": "Houston Texans at Philadelphia Eagles",
+      "shortName": "HOU @ PHI",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "week": {
+        "number": 16
+      },
+      "competitions": [
+        {
+          "id": "401873140",
+          "uid": "s:20~l:28~e:401873140~c:401873140",
+          "date": "2026-12-25T01:15Z",
+          "attendance": 69879,
+          "type": {
+            "id": "1",
+            "abbreviation": "STD"
+          },
+          "timeValid": true,
+          "neutralSite": false,
+          "conferenceCompetition": false,
+          "playByPlayAvailable": true,
+          "recent": false,
+          "venue": {
+            "id": "3806",
+            "fullName": "Lincoln Financial Field",
+            "address": {
+              "city": "Philadelphia",
+              "state": "PA",
+              "country": "USA"
+            },
+            "indoor": false
+          },
+          "competitors": [
+            {
+              "id": "21",
+              "uid": "s:20~l:28~t:21",
+              "type": "team",
+              "order": 0,
+              "homeAway": "home",
+              "winner": false,
+              "team": {
+                "id": "21",
+                "uid": "s:20~l:28~t:21",
+                "location": "Philadelphia",
+                "name": "Eagles",
+                "abbreviation": "PHI",
+                "displayName": "Philadelphia Eagles",
+                "shortDisplayName": "Eagles",
+                "color": "06424d",
+                "alternateColor": "000000",
+                "isActive": true,
+                "venue": {
+                  "id": "3806"
+                },
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "roster",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/roster/_/name/phi/philadelphia-eagles",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "roster",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:21&section=roster",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/stats/_/name/phi/philadelphia-eagles",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:21&section=stats",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/schedule/_/name/phi",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:21&section=scores",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
+                  }
+                ],
+                "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+                "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/phi.png"
+              },
+              "score": "13",
+              "linescores": [
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 1
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 2
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 3
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 4
+                }
+              ],
+              "statistics": [],
+              "curatedRank": {
+                "current": 99
+              },
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Game",
+                  "type": "total",
+                  "summary": "4-11"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "2-7"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "2-4"
+                }
+              ]
+            },
+            {
+              "id": "34",
+              "uid": "s:20~l:28~t:34",
+              "type": "team",
+              "order": 1,
+              "homeAway": "away",
+              "winner": true,
+              "team": {
+                "id": "34",
+                "uid": "s:20~l:28~t:34",
+                "location": "Houston",
+                "name": "Texans",
+                "abbreviation": "HOU",
+                "displayName": "Houston Texans",
+                "shortDisplayName": "Texans",
+                "color": "021018",
+                "alternateColor": "eb0028",
+                "isActive": true,
+                "venue": {
+                  "id": "3891"
+                },
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "roster",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/roster/_/name/hou/houston-texans",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "roster",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:34&section=roster",
+                    "text": "Roster",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/stats/_/name/hou/houston-texans",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:34&section=stats",
+                    "text": "Statistics",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/nfl/team/schedule/_/name/hou",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:34&section=scores",
+                    "text": "Schedule",
+                    "isExternal": false,
+                    "isPremium": false
+                  }
+                ],
+                "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+                "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/hou.png"
+              },
+              "score": "17",
+              "linescores": [
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 1
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 2
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 3
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 4
+                }
+              ],
+              "statistics": [],
+              "curatedRank": {
+                "current": 99
+              },
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Game",
+                  "type": "total",
+                  "summary": "6-9"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "2-5"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "4-4"
+                }
+              ]
+            }
+          ],
+          "notes": [],
+          "status": {
+            "clock": 0,
+            "displayClock": "0:00",
+            "period": 4,
+            "type": {
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
+            },
+            "isTBDFlex": false
+          },
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Prime Video"
+              ]
+            }
+          ],
+          "leaders": [
+            {
+              "name": "passingYards",
+              "displayName": "Passing Leader",
+              "shortDisplayName": "PASS",
+              "abbreviation": "PYDS",
+              "leaders": [
+                {
+                  "displayValue": "14/26, 119 YDS",
+                  "value": 119,
+                  "athlete": {
+                    "id": "4685201",
+                    "fullName": "Tanner McKee",
+                    "displayName": "Tanner McKee",
+                    "shortName": "T. McKee",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nfl/player/_/id/4685201/tanner-mckee"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685201.png",
+                    "jersey": "16",
+                    "position": {
+                      "abbreviation": "QB"
+                    },
+                    "team": {
+                      "id": "21"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "21"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "rushingYards",
+              "displayName": "Rushing Leader",
+              "shortDisplayName": "RUSH",
+              "abbreviation": "RYDS",
+              "leaders": [
+                {
+                  "displayValue": "12 CAR, 69 YDS, 1 TD",
+                  "value": 69,
+                  "athlete": {
+                    "id": "4429013",
+                    "fullName": "Tank Bigsby",
+                    "displayName": "Tank Bigsby",
+                    "shortName": "T. Bigsby",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nfl/player/_/id/4429013/tank-bigsby"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429013.png",
+                    "jersey": "8",
+                    "position": {
+                      "abbreviation": "RB"
+                    },
+                    "team": {
+                      "id": "21"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "21"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "receivingYards",
+              "displayName": "Receiving Leader",
+              "shortDisplayName": "REC",
+              "abbreviation": "RECYDS",
+              "leaders": [
+                {
+                  "displayValue": "6 REC, 66 YDS, 1 TD",
+                  "value": 66,
+                  "athlete": {
+                    "id": "4432708",
+                    "fullName": "Marvin Harrison Jr.",
+                    "displayName": "Marvin Harrison Jr.",
+                    "shortName": "M. Harrison Jr.",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nfl/player/_/id/4432708/marvin-harrison-jr"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432708.png",
+                    "jersey": "18",
+                    "position": {
+                      "abbreviation": "WR"
+                    },
+                    "team": {
+                      "id": "34"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "34"
+                  }
+                }
+              ]
+            }
+          ],
+          "format": {
+            "regulation": {
+              "periods": 4
+            },
+            "overtime": {
+              "periods": 1
+            }
+          },
+          "startDate": "2026-12-25T01:15Z",
+          "broadcast": "Prime Video",
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "Streaming"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Prime Video"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "highlights": [
+            {
+              "id": 50876954,
+              "cerebroId": "6b2df0c18d07663292d34a98",
+              "source": "espn",
+              "headline": "Houston Texans vs. Philadelphia Eagles: Game Highlights",
+              "description": "Houston Texans vs. Philadelphia Eagles: Game Highlights",
+              "lastModified": "2026-12-25T05:56:06Z",
+              "originalPublishDate": "2026-12-25T04:27:46Z",
+              "duration": 56,
+              "timeRestrictions": {
+                "embargoDate": "2026-12-25T04:27:44Z",
+                "expirationDate": "2026-12-27T04:27:44Z"
+              },
+              "deviceRestrictions": {
+                "devices": [
+                  "settop",
+                  "tablet",
+                  "handset",
+                  "ipad",
+                  "desktop"
+                ],
+                "type": "whitelist"
+              },
+              "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.jpg",
+              "links": {
+                "api": {
+                  "artwork": {
+                    "href": "https://artwork.api.espn.com/artwork/collections/media/c19f0e9f-db1d-459d-85d0-c7c9b02ced68"
+                  },
+                  "self": {
+                    "href": "https://content.core.api.espn.com/v1/video/clips/50876954"
+                  }
+                },
+                "mobile": {
+                  "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50876954/game-highlights",
+                  "alert": {
+                    "href": "https://m.espn.com/general/video/videoAlert?vid=50876954"
+                  },
+                  "progressiveDownload": {
+                    "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50876954/game-highlights"
+                  },
+                  "source": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                  },
+                  "streaming": {
+                    "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50876954/game-highlights"
+                  }
+                },
+                "source": {
+                  "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4",
+                  "HD": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                  },
+                  "HLS": {
+                    "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8",
+                    "9x16": {
+                      "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                    },
+                    "HD": {
+                      "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                    },
+                    "cmaf": {
+                      "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8",
+                      "9x16": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                      },
+                      "cmb": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                      }
+                    },
+                    "cmb": {
+                      "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                    },
+                    "shield": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/media/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset"
+                    }
+                  },
+                  "flash": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                  },
+                  "full": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                  },
+                  "mezzanine": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                  }
+                },
+                "sportscenter": {
+                  "href": "sportscenter://x-callback-url/showVideo?videoID=50876954&videoDSI=16ed6e3ce37ab"
+                },
+                "web": {
+                  "href": "https://www.espn.com/video/clip/_/id/50876954/game-highlights",
+                  "self": {
+                    "href": "https://www.espn.com/video/clip/_/id/50876954/game-highlights",
+                    "dsi": {
+                      "href": "https://www.espn.com/video/clip?id=16ed6e3ce37ab"
+                    }
+                  },
+                  "short": {
+                    "href": "https://www.espn.com/video/clip/_/id/50876954/game-highlights"
+                  }
+                }
+              },
+              "ad": {
+                "bundle": "nfl_one_plays",
+                "sport": "nfl"
+              },
+              "tracking": {
+                "coverageType": "Final Game Highlight",
+                "leagueName": "NFL",
+                "program": "espnnfl",
+                "sportName": "football",
+                "trackingId": "dm_20261225_NFL_houston_texans_vs_philadelphia_eagles_game_highlights",
+                "trackingName": "COM_NFL Highlight (Houston Texans vs. Philadelphia Eagles: Game Highlights) 2026/12/25 ESHEET SOTFULL"
+              }
+            }
+          ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— A chance to win on the road in a dreary, sloppy game in front of not much more than a few thousand fans was there for the Texans.",
+              "shortLinkText": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
+              "video": [
+                {
+                  "id": 50876954,
+                  "source": "espn",
+                  "headline": "Houston Texans vs. Philadelphia Eagles: Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.jpg",
+                  "duration": 56,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NFL",
+                    "program": "espnnfl",
+                    "sportName": "football",
+                    "trackingId": "dm_20261225_NFL_houston_texans_vs_philadelphia_eagles_game_highlights",
+                    "trackingName": "COM_NFL Highlight (Houston Texans vs. Philadelphia Eagles: Game Highlights) 2026/12/25 ESHEET SOTFULL"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/c19f0e9f-db1d-459d-85d0-c7c9b02ced68"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50876954"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50876954/game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50876954"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50876954/game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50876954/game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50876954&videoDSI=16ed6e3ce37ab"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50876954/game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50876954/game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=16ed6e3ce37ab"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "summary",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
+          "text": "Gamecast",
+          "shortText": "Gamecast",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "boxscore",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873140",
+          "text": "Box Score",
+          "shortText": "Box Score",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "highlights",
+            "desktop"
+          ],
+          "href": "https://www.espn.com/nfl/video?gameId=401873140",
+          "text": "Highlights",
+          "shortText": "Highlights",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "pbp",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873140",
+          "text": "Play-by-Play",
+          "shortText": "Play-by-Play",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "recap",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/nfl/recap?gameId=401873140",
+          "text": "Recap",
+          "shortText": "Recap",
+          "isExternal": false,
+          "isPremium": false
+        }
+      ],
+      "status": {
+        "clock": 0,
+        "displayClock": "0:00",
+        "period": 4,
+        "type": {
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
       }
     },
@@ -5316,8 +5065,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $149",
-              "numberAvailable": 1861,
+              "summary": "Tickets as low as $153",
+              "numberAvailable": 1727,
               "links": [
                 {
                   "href": "https://www.vividseats.com/indianapolis-colts-tickets-indianapolis-lucas-oil-stadium-3-5-2026/production/6490117?wsUser=717"
@@ -5353,7 +5102,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -5404,14 +5153,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+315",
+                    "odds": "+306",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118268%3Foutcomes%3D0ML84695711_1",
                       "text": "Home Bet",
@@ -5436,14 +5185,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-398",
+                    "odds": "-385",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118268%3Foutcomes%3D0ML84695711_3",
                       "text": "Away Bet",
@@ -5677,7 +5426,7 @@
           "rel": [
             "46225"
           ],
-          "href": "http://www.accuweather.com/en/us/lucas-oil-stadium-in/46204/hourly-weather-forecast/53571_poi?day=3&hbhhour=16&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/lucas-oil-stadium-in/46204/hourly-weather-forecast/53571_poi?day=2&hbhhour=16&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -6398,8 +6147,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $98",
-              "numberAvailable": 2624,
+              "summary": "Tickets as low as $102",
+              "numberAvailable": 2365,
               "links": [
                 {
                   "href": "https://www.vividseats.com/minnesota-vikings-tickets-minneapolis-us-bank-stadium-3-9-2027/production/6492318?wsUser=717"
@@ -6435,7 +6184,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -6493,7 +6242,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118166%3Foutcomes%3D0ML84695599_1",
                       "text": "Home Bet",
@@ -6525,7 +6274,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118166%3Foutcomes%3D0ML84695599_3",
                       "text": "Away Bet",
@@ -6750,16 +6499,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Clear",
+        "displayValue": "Mostly clear",
         "temperature": 21,
         "highTemperature": 21,
-        "conditionId": "33",
+        "conditionId": "34",
         "link": {
           "language": "en-US",
           "rel": [
             "55415"
           ],
-          "href": "http://www.accuweather.com/en/us/us-bank-stadium-mn/55415/hourly-weather-forecast/35911_poi?day=3&hbhhour=19&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/us-bank-stadium-mn/55415/hourly-weather-forecast/35911_poi?day=2&hbhhour=19&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -7480,8 +7229,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $24",
-              "numberAvailable": 3905,
+              "summary": "Tickets as low as $27",
+              "numberAvailable": 3694,
               "links": [
                 {
                   "href": "https://www.vividseats.com/atlanta-falcons-tickets-atlanta-mercedes-benz-stadium-3-3-2026/production/6487139?wsUser=717"
@@ -7515,7 +7264,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -7573,7 +7322,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118066%3Foutcomes%3D0ML84695499_1",
                       "text": "Home Bet",
@@ -7605,7 +7354,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118066%3Foutcomes%3D0ML84695499_3",
                       "text": "Away Bet",
@@ -7830,16 +7579,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Cloudy",
-        "temperature": 47,
-        "highTemperature": 47,
-        "conditionId": "7",
+        "displayValue": "Mostly cloudy",
+        "temperature": 46,
+        "highTemperature": 46,
+        "conditionId": "6",
         "link": {
           "language": "en-US",
           "rel": [
             "30313"
           ],
-          "href": "http://www.accuweather.com/en/us/mercedes-benz-stadium-ga/30303/hourly-weather-forecast/17252_poi?day=4&hbhhour=13&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/mercedes-benz-stadium-ga/30303/hourly-weather-forecast/17252_poi?day=3&hbhhour=13&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -8560,8 +8309,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $49",
-              "numberAvailable": 3599,
+              "summary": "Tickets as low as $52",
+              "numberAvailable": 3507,
               "links": [
                 {
                   "href": "https://www.vividseats.com/miami-dolphins-tickets-miami-gardens-hard-rock-stadium-3-5-2026/production/6492070?wsUser=717"
@@ -8595,7 +8344,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -8646,14 +8395,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+175",
+                    "odds": "+174",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118192%3Foutcomes%3D0ML84695625_1",
                       "text": "Home Bet",
@@ -8685,7 +8434,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118192%3Foutcomes%3D0ML84695625_3",
                       "text": "Away Bet",
@@ -8910,16 +8659,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Showers",
+        "displayValue": "Cloudy",
         "temperature": 76,
         "highTemperature": 76,
-        "conditionId": "12",
+        "conditionId": "7",
         "link": {
           "language": "en-US",
           "rel": [
             "33056"
           ],
-          "href": "http://www.accuweather.com/en/us/hard-rock-stadium-fl/33056/hourly-weather-forecast/53559_poi?day=4&hbhhour=13&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/hard-rock-stadium-fl/33056/hourly-weather-forecast/53559_poi?day=3&hbhhour=13&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -9091,6 +8840,24 @@
                 "current": 99
               },
               "statistics": [],
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Any",
+                  "type": "total",
+                  "summary": "4-10"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "1-6"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "3-4"
+                }
+              ],
               "leaders": [
                 {
                   "name": "passingLeader",
@@ -9211,24 +8978,6 @@
                       }
                     }
                   ]
-                }
-              ],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "4-10"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "1-6"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "3-4"
                 }
               ]
             },
@@ -9640,8 +9389,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $21",
-              "numberAvailable": 2056,
+              "summary": "Tickets as low as $18",
+              "numberAvailable": 1967,
               "links": [
                 {
                   "href": "https://www.vividseats.com/new-orleans-saints-tickets-new-orleans-caesars-superdome-3-2-2027/production/6493121?wsUser=717"
@@ -9675,7 +9424,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -9733,7 +9482,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118007%3Foutcomes%3D0ML84695440_1",
                       "text": "Home Bet",
@@ -9765,7 +9514,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118007%3Foutcomes%3D0ML84695440_3",
                       "text": "Away Bet",
@@ -9999,7 +9748,7 @@
           "rel": [
             "70112"
           ],
-          "href": "http://www.accuweather.com/en/us/caesars-superdome-la/70112/hourly-weather-forecast/19245_poi?day=4&hbhhour=12&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/caesars-superdome-la/70112/hourly-weather-forecast/19245_poi?day=3&hbhhour=12&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -10422,24 +10171,6 @@
                 "current": 99
               },
               "statistics": [],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "8-6"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "4-2"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "4-4"
-                }
-              ],
               "leaders": [
                 {
                   "name": "passingLeader",
@@ -10560,6 +10291,24 @@
                       }
                     }
                   ]
+                }
+              ],
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Any",
+                  "type": "total",
+                  "summary": "8-6"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "4-2"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "4-4"
                 }
               ]
             }
@@ -10720,8 +10469,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $69",
-              "numberAvailable": 3590,
+              "summary": "Tickets as low as $75",
+              "numberAvailable": 3214,
               "links": [
                 {
                   "href": "https://www.vividseats.com/new-york-jets-tickets-east-rutherford-metlife-stadium-3-8-2027/production/6494617?wsUser=717"
@@ -10755,7 +10504,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -10813,7 +10562,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0ML84695624_1",
                       "text": "Home Bet",
@@ -10845,7 +10594,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0ML84695624_3",
                       "text": "Away Bet",
@@ -11079,7 +10828,7 @@
           "rel": [
             "07073"
           ],
-          "href": "http://www.accuweather.com/en/us/metlife-stadium-nj/07073/hourly-weather-forecast/52866_poi?day=4&hbhhour=13&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/metlife-stadium-nj/07073/hourly-weather-forecast/52866_poi?day=3&hbhhour=13&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -11801,7 +11550,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $72",
-              "numberAvailable": 1440,
+              "numberAvailable": 1319,
               "links": [
                 {
                   "href": "https://www.vividseats.com/pittsburgh-steelers-tickets-pittsburgh-acrisure-stadium-3-5-2027/production/6495149?wsUser=717"
@@ -11835,7 +11584,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -11893,7 +11642,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118072%3Foutcomes%3D0ML84695505_1",
                       "text": "Home Bet",
@@ -11918,14 +11667,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-149",
+                    "odds": "-150",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118072%3Foutcomes%3D0ML84695505_3",
                       "text": "Away Bet",
@@ -12151,15 +11900,15 @@
       ],
       "weather": {
         "displayValue": "Showers",
-        "temperature": 45,
-        "highTemperature": 45,
+        "temperature": 46,
+        "highTemperature": 46,
         "conditionId": "12",
         "link": {
           "language": "en-US",
           "rel": [
             "15212"
           ],
-          "href": "http://www.accuweather.com/en/us/acrisure-stadium-pa/15219/hourly-weather-forecast/53633_poi?day=4&hbhhour=13&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/acrisure-stadium-pa/15219/hourly-weather-forecast/53633_poi?day=3&hbhhour=13&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -12881,7 +12630,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $31",
-              "numberAvailable": 5491,
+              "numberAvailable": 5069,
               "links": [
                 {
                   "href": "https://www.vividseats.com/baltimore-ravens-tickets-baltimore-mt-bank-stadium-3-2-2026/production/6487385?wsUser=717"
@@ -12915,7 +12664,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -12973,7 +12722,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118163%3Foutcomes%3D0ML84695596_1",
                       "text": "Home Bet",
@@ -13005,7 +12754,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118163%3Foutcomes%3D0ML84695596_3",
                       "text": "Away Bet",
@@ -13239,7 +12988,7 @@
           "rel": [
             "21230"
           ],
-          "href": "http://www.accuweather.com/en/us/m-t-bank-stadium-md/21202/hourly-weather-forecast/43035_poi?day=4&hbhhour=13&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/m-t-bank-stadium-md/21202/hourly-weather-forecast/43035_poi?day=3&hbhhour=13&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -13961,7 +13710,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $116",
-              "numberAvailable": 2198,
+              "numberAvailable": 2164,
               "links": [
                 {
                   "href": "https://www.vividseats.com/las-vegas-raiders-tickets-las-vegas-allegiant-stadium-3-8-2026/production/6491260?wsUser=717"
@@ -13995,7 +13744,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -14053,7 +13802,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118245%3Foutcomes%3D0ML84695688_1",
                       "text": "Home Bet",
@@ -14085,7 +13834,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118245%3Foutcomes%3D0ML84695688_3",
                       "text": "Away Bet",
@@ -14310,16 +14059,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Sunny",
+        "displayValue": "Mostly sunny",
         "temperature": 57,
         "highTemperature": 57,
-        "conditionId": "1",
+        "conditionId": "2",
         "link": {
           "language": "en-US",
           "rel": [
             "89118"
           ],
-          "href": "http://www.accuweather.com/en/us/allegiant-stadium-nv/89101/hourly-weather-forecast/209206_poi?day=4&hbhhour=13&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/allegiant-stadium-nv/89101/hourly-weather-forecast/209206_poi?day=3&hbhhour=13&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -15040,8 +14789,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $262",
-              "numberAvailable": 1400,
+              "summary": "Tickets as low as $256",
+              "numberAvailable": 1327,
               "links": [
                 {
                   "href": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-8-2026/production/6491132?wsUser=717"
@@ -15075,7 +14824,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -15133,7 +14882,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118262%3Foutcomes%3D0ML84695705_1",
                       "text": "Home Bet",
@@ -15165,7 +14914,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118262%3Foutcomes%3D0ML84695705_3",
                       "text": "Away Bet",
@@ -15391,15 +15140,15 @@
       ],
       "weather": {
         "displayValue": "Partly sunny",
-        "temperature": 50,
-        "highTemperature": 50,
+        "temperature": 47,
+        "highTemperature": 47,
         "conditionId": "3",
         "link": {
           "language": "en-US",
           "rel": [
             "64129"
           ],
-          "href": "http://www.accuweather.com/en/us/geha-field-at-arrowhead-stadium-mo/64106/hourly-weather-forecast/43032_poi?day=4&hbhhour=15&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/geha-field-at-arrowhead-stadium-mo/64106/hourly-weather-forecast/43032_poi?day=3&hbhhour=15&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -16120,8 +15869,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $31",
-              "numberAvailable": 3503,
+              "summary": "Tickets as low as $26",
+              "numberAvailable": 3341,
               "links": [
                 {
                   "href": "https://www.vividseats.com/dallas-cowboys-tickets-arlington-att-stadium-3-4-2026/production/6489520?wsUser=717"
@@ -16155,7 +15904,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -16213,7 +15962,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0ML84695572_1",
                       "text": "Home Bet",
@@ -16245,7 +15994,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0ML84695572_3",
                       "text": "Away Bet",
@@ -16479,7 +16228,7 @@
           "rel": [
             "76011"
           ],
-          "href": "http://www.accuweather.com/en/us/at-t-stadium-tx/76010/hourly-weather-forecast/53644_poi?day=4&hbhhour=19&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/at-t-stadium-tx/76010/hourly-weather-forecast/53644_poi?day=3&hbhhour=19&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -17202,7 +16951,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $373",
-              "numberAvailable": 858,
+              "numberAvailable": 774,
               "links": [
                 {
                   "href": "https://www.vividseats.com/detroit-lions-tickets-detroit-ford-field-3-8-2026/production/6489904?wsUser=717"
@@ -17255,7 +17004,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "DraftKings",
+                "name": "Draft Kings",
                 "priority": 1,
                 "logos": [
                   {
@@ -17313,7 +17062,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0ML84695649_1",
                       "text": "Home Bet",
@@ -17345,7 +17094,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draftkings"
+                        "draft-kings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0ML84695649_3",
                       "text": "Away Bet",
@@ -17570,16 +17319,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Cloudy",
-        "temperature": 28,
-        "highTemperature": 28,
-        "conditionId": "7",
+        "displayValue": "Intermittent clouds",
+        "temperature": 31,
+        "highTemperature": 31,
+        "conditionId": "36",
         "link": {
           "language": "en-US",
           "rel": [
             "48226"
           ],
-          "href": "http://www.accuweather.com/en/us/ford-field-mi/48226/hourly-weather-forecast/43021_poi?day=5&hbhhour=20&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/ford-field-mi/48226/hourly-weather-forecast/43021_poi?day=4&hbhhour=20&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -17604,7 +17353,7 @@
   ],
   "provider": {
     "id": "100",
-    "name": "DraftKings",
+    "name": "Draft Kings",
     "priority": 1,
     "logos": [
       {
@@ -17620,6 +17369,6 @@
         ]
       }
     ],
-    "displayName": "DraftKings"
+    "displayName": "Draft Kings"
   }
 }

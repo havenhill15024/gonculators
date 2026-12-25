@@ -1,8 +1,16 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-25T00:00:16.613Z",
+ "fetchedAt": "2026-12-25T10:56:33.647Z",
  "week": 16,
  "players": [
+  {
+   "sleeperId": "12474",
+   "name": "Woody Marks",
+   "pos": "rb",
+   "team": "HOU",
+   "status": "Questionable",
+   "bodyPart": "Ankle"
+  },
   {
    "sleeperId": "11299",
    "name": "Zavier Scott",
@@ -450,14 +458,6 @@
    "team": "LAC",
    "status": "IR",
    "bodyPart": "Hamstring"
-  },
-  {
-   "sleeperId": "13826",
-   "name": "Caullin Lacy",
-   "pos": "wr",
-   "team": null,
-   "status": "Questionable",
-   "bodyPart": "Undisclosed"
   },
   {
    "sleeperId": "6904",
