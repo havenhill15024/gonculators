@@ -1,0 +1,21 @@
+name: test-alert
+on:
+  push:
+    paths: ['.github/workflows/test-alert.yml']
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send Pushover test
+        env:
+          PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
+          PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
+        run: |
+          curl -sS --fail-with-body https://api.pushover.net/1/messages.json \
+            --form-string "token=$PUSHOVER_TOKEN" \
+            --form-string "user=$PUSHOVER_USER" \
+            --form-string "title=Merry Christmas from your analyst" \
+            --form-string "message=Your Gonculators alerts are live. You'll hear from me when your lineup needs a change or a good pickup shows up before a waiver run. Good luck in the playoffs!" \
+            --form-string "priority=0" \
+            --form-string "url=https://havenhill15024.github.io/gonculators/" \
+            --form-string "url_title=Open the Gonculators page"
