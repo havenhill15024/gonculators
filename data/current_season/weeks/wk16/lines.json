@@ -441,7 +441,7 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
                 "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/den.png"
               },
-              "score": "6",
+              "score": "9",
               "linescores": [
                 {
                   "value": 3,
@@ -454,8 +454,8 @@
                   "period": 2
                 },
                 {
-                  "value": 0,
-                  "displayValue": "0",
+                  "value": 3,
+                  "displayValue": "3",
                   "period": 3
                 }
               ],
@@ -632,66 +632,63 @@
           "notes": [],
           "situation": {
             "lastPlay": {
-              "id": "4018731422516",
+              "id": "4018731422915",
               "type": {
                 "id": "74",
                 "text": "Official Timeout",
                 "abbreviation": "Off TO"
               },
-              "text": "Official Timeout at 11:20.",
+              "text": "Official Timeout at 03:18.",
               "scoreValue": 0,
               "team": {
                 "id": "7"
               },
               "probability": {
                 "tiePercentage": 0,
-                "homeWinPercentage": 0.3282,
-                "awayWinPercentage": 0.6718,
+                "homeWinPercentage": 0.3822,
+                "awayWinPercentage": 0.6178,
                 "secondsLeft": 0
               },
               "statYardage": 0,
               "drive": {
-                "description": "7 plays, 57 yards, 3:40",
+                "description": "14 plays, 48 yards, 8:02",
                 "start": {
+                  "yardLine": 26,
+                  "text": "DEN 26"
+                },
+                "end": {
                   "yardLine": 74,
                   "text": "BUF 26"
                 },
-                "end": {
-                  "yardLine": 29,
-                  "text": "DEN 29"
-                },
                 "timeElapsed": {
-                  "displayValue": "3:40"
+                  "displayValue": "8:02"
                 },
-                "result": "FUMBLE"
+                "result": "FG"
               },
               "start": {
-                "yardLine": 26,
+                "yardLine": 35,
                 "team": {
                   "id": "7"
                 }
               },
               "end": {
-                "yardLine": 26,
+                "yardLine": 35,
                 "team": {
                   "id": "7"
                 }
               }
             },
-            "down": 1,
-            "yardLine": 26,
-            "distance": 10,
-            "downDistanceText": "1st & 10 at DEN 26",
-            "shortDownDistanceText": "1st & 10",
-            "possessionText": "DEN 26",
-            "isRedZone": false,
+            "down": -1,
+            "yardLine": 35,
+            "distance": 0,
+            "isRedZone": true,
             "homeTimeouts": 3,
             "awayTimeouts": 3,
             "possession": "7"
           },
           "status": {
-            "clock": 680,
-            "displayClock": "11:20",
+            "clock": 198,
+            "displayClock": "3:18",
             "period": 3,
             "type": {
               "id": "2",
@@ -699,8 +696,8 @@
               "state": "in",
               "completed": false,
               "description": "In Progress",
-              "detail": "11:20 - 3rd Quarter",
-              "shortDetail": "11:20 - 3rd"
+              "detail": "3:18 - 3rd Quarter",
+              "shortDetail": "3:18 - 3rd"
             },
             "isTBDFlex": false
           },
@@ -720,8 +717,8 @@
               "abbreviation": "PYDS",
               "leaders": [
                 {
-                  "displayValue": "15/26, 175 YDS",
-                  "value": 175,
+                  "displayValue": "21/33, 215 YDS",
+                  "value": 215,
                   "athlete": {
                     "id": "4426338",
                     "fullName": "Bo Nix",
@@ -906,10 +903,10 @@
         }
       ],
       "weather": {
-        "displayValue": "6",
-        "temperature": 52,
-        "highTemperature": 52,
-        "conditionId": "Mostly cloudy",
+        "displayValue": "1",
+        "temperature": 51,
+        "highTemperature": 51,
+        "conditionId": "Sunny",
         "link": {
           "language": "en-US",
           "rel": [
@@ -923,8 +920,8 @@
         }
       },
       "status": {
-        "clock": 680,
-        "displayClock": "11:20",
+        "clock": 198,
+        "displayClock": "3:18",
         "period": 3,
         "type": {
           "id": "2",
@@ -932,8 +929,8 @@
           "state": "in",
           "completed": false,
           "description": "In Progress",
-          "detail": "11:20 - 3rd Quarter",
-          "shortDetail": "11:20 - 3rd"
+          "detail": "3:18 - 3rd Quarter",
+          "shortDetail": "3:18 - 3rd"
         }
       }
     },
@@ -2497,7 +2494,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -2513,7 +2510,7 @@
                     ]
                   }
                 ],
-                "displayName": "Draft Kings"
+                "displayName": "DraftKings"
               },
               "details": "SEA -3.5",
               "overUnder": 38.5,
@@ -2556,7 +2553,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0ML84695443_1",
                       "text": "Home Bet",
@@ -2588,7 +2585,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0ML84695443_3",
                       "text": "Away Bet",
@@ -3362,6 +3359,116 @@
               "region": "us"
             }
           ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— A chance to win on the road in a dreary, sloppy game in front of not much more than a few thousand fans was there for the Texans.",
+              "shortLinkText": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
+              "video": [
+                {
+                  "id": 50876954,
+                  "source": "espn",
+                  "headline": "Houston Texans vs. Philadelphia Eagles: Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.jpg",
+                  "duration": 56,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NFL",
+                    "program": "espnnfl",
+                    "sportName": "football",
+                    "trackingId": "dm_20261225_NFL_houston_texans_vs_philadelphia_eagles_game_highlights",
+                    "trackingName": "COM_NFL Highlight (Houston Texans vs. Philadelphia Eagles: Game Highlights) 2026/12/25 ESHEET SOTFULL"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/c19f0e9f-db1d-459d-85d0-c7c9b02ced68"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50876954"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50876954/game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50876954"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50876954/game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50876954/game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50876954&videoDSI=16ed6e3ce37ab"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50876954/game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50876954/game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=16ed6e3ce37ab"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
           "highlights": [
             {
               "id": 50876954,
@@ -3478,116 +3585,6 @@
                 "trackingId": "dm_20261225_NFL_houston_texans_vs_philadelphia_eagles_game_highlights",
                 "trackingName": "COM_NFL Highlight (Houston Texans vs. Philadelphia Eagles: Game Highlights) 2026/12/25 ESHEET SOTFULL"
               }
-            }
-          ],
-          "headlines": [
-            {
-              "type": "Recap",
-              "description": "— A chance to win on the road in a dreary, sloppy game in front of not much more than a few thousand fans was there for the Texans.",
-              "shortLinkText": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
-              "video": [
-                {
-                  "id": 50876954,
-                  "source": "espn",
-                  "headline": "Houston Texans vs. Philadelphia Eagles: Game Highlights",
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.jpg",
-                  "duration": 56,
-                  "tracking": {
-                    "coverageType": "Final Game Highlight",
-                    "leagueName": "NFL",
-                    "program": "espnnfl",
-                    "sportName": "football",
-                    "trackingId": "dm_20261225_NFL_houston_texans_vs_philadelphia_eagles_game_highlights",
-                    "trackingName": "COM_NFL Highlight (Houston Texans vs. Philadelphia Eagles: Game Highlights) 2026/12/25 ESHEET SOTFULL"
-                  },
-                  "deviceRestrictions": {
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/c19f0e9f-db1d-459d-85d0-c7c9b02ced68"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50876954"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50876954/game-highlights",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50876954"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50876954/game-highlights"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50876954/game-highlights"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4",
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8",
-                        "9x16": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
-                        },
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
-                        },
-                        "cmaf": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8",
-                          "9x16": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
-                          },
-                          "cmb": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
-                          }
-                        },
-                        "cmb": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
-                        },
-                        "shield": {
-                          "href": "https://watch.auth.api.espn.com/video/auth/media/c19f0e9f-db1d-459d-85d0-c7c9b02ced68/asset"
-                        }
-                      },
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4"
-                      }
-                    },
-                    "sportscenter": {
-                      "href": "sportscenter://x-callback-url/showVideo?videoID=50876954&videoDSI=16ed6e3ce37ab"
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50876954/game-highlights",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50876954/game-highlights",
-                        "dsi": {
-                          "href": "https://www.espn.com/video/clip?id=16ed6e3ce37ab"
-                        }
-                      }
-                    }
-                  }
-                }
-              ]
             }
           ]
         }
@@ -4409,7 +4406,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -4467,7 +4464,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118268%3Foutcomes%3D0ML84695711_1",
                       "text": "Home Bet",
@@ -4499,7 +4496,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118268%3Foutcomes%3D0ML84695711_3",
                       "text": "Away Bet",
@@ -5491,7 +5488,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -5549,7 +5546,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118166%3Foutcomes%3D0ML84695599_1",
                       "text": "Home Bet",
@@ -5581,7 +5578,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118166%3Foutcomes%3D0ML84695599_3",
                       "text": "Away Bet",
@@ -6571,7 +6568,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -6629,7 +6626,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118066%3Foutcomes%3D0ML84695499_1",
                       "text": "Home Bet",
@@ -6661,7 +6658,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118066%3Foutcomes%3D0ML84695499_3",
                       "text": "Away Bet",
@@ -7651,7 +7648,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -7709,7 +7706,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118192%3Foutcomes%3D0ML84695625_1",
                       "text": "Home Bet",
@@ -7741,7 +7738,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118192%3Foutcomes%3D0ML84695625_3",
                       "text": "Away Bet",
@@ -8731,7 +8728,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -8789,7 +8786,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118007%3Foutcomes%3D0ML84695440_1",
                       "text": "Home Bet",
@@ -8814,14 +8811,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+222",
+                    "odds": "+223",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118007%3Foutcomes%3D0ML84695440_3",
                       "text": "Away Bet",
@@ -9811,7 +9808,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -9869,7 +9866,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0ML84695624_1",
                       "text": "Home Bet",
@@ -9901,7 +9898,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0ML84695624_3",
                       "text": "Away Bet",
@@ -10891,7 +10888,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -10949,7 +10946,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118072%3Foutcomes%3D0ML84695505_1",
                       "text": "Home Bet",
@@ -10981,7 +10978,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118072%3Foutcomes%3D0ML84695505_3",
                       "text": "Away Bet",
@@ -11638,6 +11635,24 @@
                 "current": 99
               },
               "statistics": [],
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Any",
+                  "type": "total",
+                  "summary": "8-6"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "6-1"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "2-5"
+                }
+              ],
               "leaders": [
                 {
                   "name": "passingLeader",
@@ -11758,24 +11773,6 @@
                       }
                     }
                   ]
-                }
-              ],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Any",
-                  "type": "total",
-                  "summary": "8-6"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "6-1"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "2-5"
                 }
               ]
             }
@@ -11937,7 +11934,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $30",
-              "numberAvailable": 5220,
+              "numberAvailable": 5196,
               "links": [
                 {
                   "href": "https://www.vividseats.com/baltimore-ravens-tickets-baltimore-mt-bank-stadium-3-2-2026/production/6487385?wsUser=717"
@@ -11971,7 +11968,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -12029,7 +12026,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118163%3Foutcomes%3D0ML84695596_1",
                       "text": "Home Bet",
@@ -12061,7 +12058,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118163%3Foutcomes%3D0ML84695596_3",
                       "text": "Away Bet",
@@ -13051,7 +13048,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -13109,7 +13106,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118245%3Foutcomes%3D0ML84695688_1",
                       "text": "Home Bet",
@@ -13141,7 +13138,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118245%3Foutcomes%3D0ML84695688_3",
                       "text": "Away Bet",
@@ -14097,7 +14094,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $263",
-              "numberAvailable": 1287,
+              "numberAvailable": 1275,
               "links": [
                 {
                   "href": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-8-2026/production/6491132?wsUser=717"
@@ -14131,7 +14128,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -14149,7 +14146,7 @@
                 ]
               },
               "details": "SF -3",
-              "overUnder": 47.5,
+              "overUnder": 46.5,
               "spread": 3,
               "awayTeamOdds": {
                 "favorite": true,
@@ -14182,14 +14179,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+137",
+                    "odds": "+134",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118262%3Foutcomes%3D0ML84695705_1",
                       "text": "Home Bet",
@@ -14214,14 +14211,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-163",
+                    "odds": "-159",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118262%3Foutcomes%3D0ML84695705_3",
                       "text": "Away Bet",
@@ -14251,7 +14248,7 @@
                 "home": {
                   "close": {
                     "line": "+3",
-                    "odds": "-113",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14285,7 +14282,7 @@
                 "away": {
                   "close": {
                     "line": "-3",
-                    "odds": "-106",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14322,8 +14319,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o47.5",
-                    "odds": "-101",
+                    "line": "o46.5",
+                    "odds": "-119",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14331,7 +14328,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118262%3Foutcomes%3D0OU84695705O4750_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118262%3Foutcomes%3D0OU84695705O4650_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -14344,7 +14341,7 @@
                           "gameId": 401873153,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:47.5"
+                          "betDetails": "Over:46.5"
                         }
                       }
                     }
@@ -14356,8 +14353,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u47.5",
-                    "odds": "-119",
+                    "line": "u46.5",
+                    "odds": "-101",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14365,7 +14362,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118262%3Foutcomes%3D0OU84695705U4750_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118262%3Foutcomes%3D0OU84695705U4650_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -14378,7 +14375,7 @@
                           "gameId": 401873153,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:47.5"
+                          "betDetails": "Under:46.5"
                         }
                       }
                     }
@@ -15211,7 +15208,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -15269,7 +15266,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0ML84695572_1",
                       "text": "Home Bet",
@@ -15301,7 +15298,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0ML84695572_3",
                       "text": "Away Bet",
@@ -16311,7 +16308,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -16369,7 +16366,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0ML84695649_1",
                       "text": "Home Bet",
@@ -16401,7 +16398,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0ML84695649_3",
                       "text": "Away Bet",
@@ -16660,7 +16657,7 @@
   ],
   "provider": {
     "id": "100",
-    "name": "Draft Kings",
+    "name": "DraftKings",
     "priority": 1,
     "logos": [
       {
@@ -16676,6 +16673,6 @@
         ]
       }
     ],
-    "displayName": "Draft Kings"
+    "displayName": "DraftKings"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T23:28:01.096Z",
+  "generated": "2026-12-25T23:44:13.712Z",
   "hasMoneyModel": false,
   "positions": [
     "QB",
@@ -1813,172 +1813,6 @@
       },
       "positionRank": 1,
       "positionCount": 3
-    },
-    {
-      "playerId": "15751",
-      "name": "Drake London",
-      "position": "WR",
-      "team": "ATL",
-      "standardTeam": "ATL",
-      "bye": 11,
-      "drafted": null,
-      "weeksBeforeAcquired": 0,
-      "weeks": [
-        {
-          "week": 1,
-          "status": "played",
-          "score": 5.5,
-          "owned": true,
-          "started": true,
-          "shouldStart": false,
-          "par": 11.3
-        },
-        {
-          "week": 2,
-          "status": "played",
-          "score": 8.9,
-          "owned": true,
-          "started": true,
-          "shouldStart": false,
-          "par": 9.65
-        },
-        {
-          "week": 3,
-          "status": "played",
-          "score": 33.4,
-          "owned": true,
-          "started": true,
-          "shouldStart": true,
-          "par": 12.5
-        },
-        {
-          "week": 4,
-          "status": "played",
-          "score": 14.6,
-          "owned": true,
-          "started": true,
-          "shouldStart": false,
-          "par": 12.6
-        },
-        {
-          "week": 5,
-          "status": "played",
-          "score": 21.8,
-          "owned": true,
-          "started": true,
-          "shouldStart": true,
-          "par": 19.8
-        },
-        {
-          "week": 6,
-          "status": "played",
-          "score": 12.2,
-          "owned": true,
-          "started": true,
-          "shouldStart": false,
-          "par": 14.3
-        },
-        {
-          "week": 7,
-          "status": "played",
-          "score": 18.6,
-          "owned": true,
-          "started": true,
-          "shouldStart": false,
-          "par": 11.9
-        },
-        {
-          "week": 8,
-          "status": "played",
-          "score": 1.8,
-          "owned": true,
-          "started": true,
-          "shouldStart": false,
-          "par": 13.7
-        },
-        {
-          "week": 9,
-          "status": "played",
-          "score": 11.8,
-          "owned": true,
-          "started": true,
-          "shouldStart": true,
-          "par": 11.3
-        },
-        {
-          "week": 10,
-          "status": "played",
-          "score": 19.9,
-          "owned": true,
-          "started": false,
-          "shouldStart": true,
-          "par": 12.7
-        },
-        {
-          "week": 11,
-          "status": "bye",
-          "score": null,
-          "owned": true,
-          "started": false,
-          "shouldStart": false,
-          "par": 15.7
-        },
-        {
-          "week": 12,
-          "status": "played",
-          "score": 19.8,
-          "owned": true,
-          "started": true,
-          "shouldStart": true,
-          "par": 14
-        },
-        {
-          "week": 13,
-          "status": "played",
-          "score": 21.8,
-          "owned": true,
-          "started": true,
-          "shouldStart": true,
-          "par": 9.4
-        },
-        {
-          "week": 14,
-          "status": "played",
-          "score": 28.6,
-          "owned": true,
-          "started": true,
-          "shouldStart": true,
-          "par": 20.3
-        },
-        {
-          "week": 15,
-          "status": "played",
-          "score": 0,
-          "owned": true,
-          "started": true,
-          "shouldStart": false,
-          "par": 15.25
-        }
-      ],
-      "consistency": {
-        "weeksPlayed": 14,
-        "weeksMissed": 0,
-        "weeksOnBye": 1,
-        "total": 218.7,
-        "perWeek": 15.621,
-        "best": 33.4,
-        "worst": 0,
-        "floor": 7.54,
-        "reliability": 0.643,
-        "downsideDeviation": 5.43,
-        "value": 12.906,
-        "recentForm": 17.55,
-        "recentWeeks": 4,
-        "availability": 1,
-        "lambda": 0.5
-      },
-      "positionRank": 3,
-      "positionCount": 6
     },
     {
       "playerId": "16615",
@@ -4303,6 +4137,172 @@
       },
       "positionRank": 2,
       "positionCount": 2
+    },
+    {
+      "playerId": "15751",
+      "name": "Drake London",
+      "position": "WR",
+      "team": "ATL",
+      "standardTeam": "ATL",
+      "bye": 11,
+      "drafted": null,
+      "weeksBeforeAcquired": 0,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 5.5,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 11.3
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 8.9,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 9.65
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 33.4,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 12.5
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 14.6,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 12.6
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 21.8,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 19.8
+        },
+        {
+          "week": 6,
+          "status": "played",
+          "score": 12.2,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 14.3
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 18.6,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 11.9
+        },
+        {
+          "week": 8,
+          "status": "played",
+          "score": 1.8,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 13.7
+        },
+        {
+          "week": 9,
+          "status": "played",
+          "score": 11.8,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 11.3
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 19.9,
+          "owned": true,
+          "started": false,
+          "shouldStart": true,
+          "par": 12.7
+        },
+        {
+          "week": 11,
+          "status": "bye",
+          "score": null,
+          "owned": true,
+          "started": false,
+          "shouldStart": false,
+          "par": 15.7
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 19.8,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 14
+        },
+        {
+          "week": 13,
+          "status": "played",
+          "score": 21.8,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 9.4
+        },
+        {
+          "week": 14,
+          "status": "played",
+          "score": 28.6,
+          "owned": true,
+          "started": true,
+          "shouldStart": true,
+          "par": 20.3
+        },
+        {
+          "week": 15,
+          "status": "played",
+          "score": 0,
+          "owned": true,
+          "started": true,
+          "shouldStart": false,
+          "par": 15.25
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 14,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 218.7,
+        "perWeek": 15.621,
+        "best": 33.4,
+        "worst": 0,
+        "floor": 7.54,
+        "reliability": 0.643,
+        "downsideDeviation": 5.43,
+        "value": 12.906,
+        "recentForm": 17.55,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 3,
+      "positionCount": 6
     }
   ],
   "thisWeek": {
@@ -4343,7 +4343,7 @@
     },
     "lineupCheck": {
       "available": true,
-      "fetchedAt": "2026-12-25T23:28:00.442Z",
+      "fetchedAt": "2026-12-25T23:44:13.466Z",
       "lockedCount": 1,
       "changes": [],
       "gain": 0,
@@ -4376,26 +4376,6 @@
                   "week": 17,
                   "gain": 3.63,
                   "projected": 15.12
-                }
-              ]
-            },
-            {
-              "playerId": "16846",
-              "name": "Jake Bates",
-              "position": "K",
-              "team": "DET",
-              "injury": null,
-              "total": 1.4,
-              "byWeek": [
-                {
-                  "week": 16,
-                  "gain": 1.4,
-                  "projected": 10.91
-                },
-                {
-                  "week": 17,
-                  "gain": 0,
-                  "projected": 8.59
                 }
               ]
             }
@@ -4607,18 +4587,6 @@
       ],
       "unprojected": [
         {
-          "playerId": "15751",
-          "name": "Drake London",
-          "position": "WR",
-          "injury": {
-            "status": "Out",
-            "label": "Out",
-            "bodyPart": "Concussion",
-            "out": true
-          },
-          "reason": "out"
-        },
-        {
           "playerId": "14136",
           "name": "Deebo Samuel",
           "position": "WR",
@@ -4632,28 +4600,7 @@
         }
       ]
     },
-    "pickups": [
-      {
-        "how": "start",
-        "roomVia": null,
-        "add": {
-          "playerId": "16846",
-          "name": "Jake Bates",
-          "position": "K",
-          "team": "DET",
-          "projected": 10.91,
-          "injury": null
-        },
-        "replaces": {
-          "name": "Ka'imi Fairbairn",
-          "projected": 9.51
-        },
-        "gain": 1.4,
-        "reshuffle": false,
-        "coversBye": [],
-        "alternatives": []
-      }
-    ],
+    "pickups": [],
     "spend": {
       "defaultLevel": 2,
       "levels": [
@@ -4665,7 +4612,7 @@
           "max": 5,
           "pickups": [
             {
-              "how": "start",
+              "how": "bench",
               "roomVia": null,
               "add": {
                 "playerId": "16846",
@@ -4676,10 +4623,10 @@
                 "injury": null
               },
               "replaces": {
-                "name": "Ka'imi Fairbairn",
-                "projected": 9.51
+                "name": "Joey Slye",
+                "projected": 9.07
               },
-              "gain": 1.4,
+              "gain": 1.84,
               "reshuffle": false,
               "coversBye": [],
               "alternatives": []
@@ -4693,28 +4640,7 @@
           "startBar": 1,
           "depthBar": 2.5,
           "max": 4,
-          "pickups": [
-            {
-              "how": "start",
-              "roomVia": null,
-              "add": {
-                "playerId": "16846",
-                "name": "Jake Bates",
-                "position": "K",
-                "team": "DET",
-                "projected": 10.91,
-                "injury": null
-              },
-              "replaces": {
-                "name": "Ka'imi Fairbairn",
-                "projected": 9.51
-              },
-              "gain": 1.4,
-              "reshuffle": false,
-              "coversBye": [],
-              "alternatives": []
-            }
-          ],
+          "pickups": [],
           "stash": null
         },
         {
@@ -4748,11 +4674,9 @@
     },
     "ir": {
       "slots": 1,
-      "open": 1,
-      "occupants": [],
-      "suggestion": {
-        "action": "place",
-        "place": {
+      "open": 0,
+      "occupants": [
+        {
           "playerId": "15751",
           "name": "Drake London",
           "position": "WR",
@@ -4766,15 +4690,23 @@
           "projected": null,
           "seasonPerWeek": 15.621
         }
-      }
+      ],
+      "suggestion": null
     },
     "divisionMoves": {
-      "since": "2026-12-25 23:27:55",
+      "since": "2026-12-25 23:44:08",
       "moves": []
     },
     "rosterLimit": 16,
-    "rosterUsed": 16,
-    "rosterReserved": [],
+    "rosterUsed": 15,
+    "rosterReserved": [
+      {
+        "playerId": "15751",
+        "name": "Drake London",
+        "position": "WR",
+        "status": "injured reserve"
+      }
+    ],
     "irLimit": 1,
     "taxiLimit": 0,
     "ready": true,
@@ -20255,12 +20187,6 @@
     "article": null,
     "projectedUnmatched": [
       {
-        "name": "Erik Ezukanma",
-        "team": "PHI",
-        "pos": "wr",
-        "position": "WR"
-      },
-      {
         "name": "Irvin Charles",
         "team": "SEA",
         "pos": "wr",
@@ -21887,11 +21813,6 @@
       },
       "unprojected": [
         {
-          "playerId": "15751",
-          "name": "Drake London",
-          "position": "WR"
-        },
-        {
           "playerId": "14136",
           "name": "Deebo Samuel",
           "position": "WR"
@@ -22019,26 +21940,19 @@
         "alsoWorthIt": [],
         "cap": null,
         "capReason": "no claim limit, but each costs $5 and a roster spot",
-        "spotsFree": 0,
-        "costsAPlayer": true,
-        "dropFloor": 2.924,
-        "positionFloor": {
-          "RB": 2.924,
-          "WR": 8.661,
-          "QB": 23.838,
-          "DEF": 11.76,
-          "K": 9.069,
-          "TE": 5.891
-        },
+        "spotsFree": 1,
+        "costsAPlayer": false,
+        "dropFloor": null,
+        "positionFloor": null,
         "mustCutFirst": 0
       }
     },
     "byes": {
-      "fullStrength": 130.679,
+      "fullStrength": 129.774,
       "weeks": [
         {
           "week": 16,
-          "total": 130.679,
+          "total": 129.774,
           "loss": 0,
           "unfilled": [],
           "onBye": [],
@@ -22046,7 +21960,7 @@
         },
         {
           "week": 17,
-          "total": 130.679,
+          "total": 129.774,
           "loss": 0,
           "unfilled": [],
           "onBye": [],
@@ -22054,7 +21968,7 @@
         },
         {
           "week": 18,
-          "total": 130.679,
+          "total": 129.774,
           "loss": 0,
           "unfilled": [],
           "onBye": [],
@@ -22066,7 +21980,7 @@
     },
     "projectionDir": "data/current_season/weeks/wk16/projections/",
     "scheduleLoaded": true,
-    "lineSource": "ESPN / Draft Kings",
+    "lineSource": "ESPN / DraftKings",
     "lineTotals": true,
     "lines": [
       {
@@ -22122,7 +22036,7 @@
       {
         "team": "KC",
         "spread": 3,
-        "total": 47.5
+        "total": 46.5
       },
       {
         "team": "LAC",
@@ -22182,7 +22096,7 @@
       {
         "team": "SF",
         "spread": -3,
-        "total": 47.5
+        "total": 46.5
       },
       {
         "team": "TB",
@@ -22220,25 +22134,6 @@
         "seasonPerWeek": 17.257,
         "floor": 9.44,
         "value": 15.965
-      },
-      {
-        "playerId": "15751",
-        "name": "Drake London",
-        "position": "WR",
-        "team": "ATL",
-        "onBye": false,
-        "spread": 3,
-        "gameTotal": 41.5,
-        "matchup": {
-          "opponent": "TB",
-          "isHome": true,
-          "rank": 20,
-          "against": "pass",
-          "favourable": "neutral"
-        },
-        "seasonPerWeek": 15.621,
-        "floor": 7.54,
-        "value": 12.906
       },
       {
         "playerId": "16615",
@@ -22399,7 +22294,7 @@
         "team": "SF",
         "onBye": false,
         "spread": -3,
-        "gameTotal": 47.5,
+        "gameTotal": 46.5,
         "matchup": {
           "opponent": "KC",
           "isHome": false,
@@ -22437,7 +22332,7 @@
         "team": "SF",
         "onBye": false,
         "spread": -3,
-        "gameTotal": 47.5,
+        "gameTotal": 46.5,
         "matchup": {
           "opponent": "KC",
           "isHome": false,
@@ -22505,6 +22400,25 @@
         "seasonPerWeek": 8.286,
         "floor": 4.6,
         "value": 5.995
+      },
+      {
+        "playerId": "15751",
+        "name": "Drake London",
+        "position": "WR",
+        "team": "ATL",
+        "onBye": false,
+        "spread": 3,
+        "gameTotal": 41.5,
+        "matchup": {
+          "opponent": "TB",
+          "isHome": true,
+          "rank": 20,
+          "against": "pass",
+          "favourable": "neutral"
+        },
+        "seasonPerWeek": 15.621,
+        "floor": 7.54,
+        "value": 12.906
       }
     ]
   },
