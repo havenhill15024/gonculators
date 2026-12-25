@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T11:02:01.655Z",
+  "generated": "2026-12-25T00:00:17.392Z",
   "hasMoneyModel": false,
   "positions": [
     "QB",
@@ -1719,7 +1719,7 @@
         "lambda": 0.5
       },
       "positionRank": 1,
-      "positionCount": 4
+      "positionCount": 3
     },
     {
       "playerId": "15751",
@@ -2549,7 +2549,7 @@
         "lambda": 0.5
       },
       "positionRank": 2,
-      "positionCount": 4
+      "positionCount": 3
     },
     {
       "playerId": "17070",
@@ -3047,7 +3047,7 @@
         "lambda": 0.5
       },
       "positionRank": 1,
-      "positionCount": 1
+      "positionCount": 2
     },
     {
       "playerId": "14782",
@@ -3710,8 +3710,8 @@
         "availability": 1,
         "lambda": 0.5
       },
-      "positionRank": 4,
-      "positionCount": 4
+      "positionRank": 3,
+      "positionCount": 3
     },
     {
       "playerId": "14138",
@@ -3880,172 +3880,6 @@
       "positionCount": 2
     },
     {
-      "playerId": "14086",
-      "name": "Justice Hill",
-      "position": "RB",
-      "team": "BAL",
-      "standardTeam": "BAL",
-      "bye": 13,
-      "drafted": null,
-      "weeksBeforeAcquired": 13,
-      "weeks": [
-        {
-          "week": 1,
-          "status": "played",
-          "score": 3.8,
-          "owned": false,
-          "started": null,
-          "shouldStart": null,
-          "par": 14.5
-        },
-        {
-          "week": 2,
-          "status": "played",
-          "score": 3.8,
-          "owned": false,
-          "started": null,
-          "shouldStart": null,
-          "par": 11.7
-        },
-        {
-          "week": 3,
-          "status": "played",
-          "score": 3.3,
-          "owned": false,
-          "started": null,
-          "shouldStart": null,
-          "par": 11.55
-        },
-        {
-          "week": 4,
-          "status": "played",
-          "score": 4.5,
-          "owned": false,
-          "started": null,
-          "shouldStart": null,
-          "par": 19.6
-        },
-        {
-          "week": 5,
-          "status": "played",
-          "score": 9.8,
-          "owned": false,
-          "started": null,
-          "shouldStart": null,
-          "par": 15.8
-        },
-        {
-          "week": 6,
-          "status": "played",
-          "score": 3.9,
-          "owned": false,
-          "started": null,
-          "shouldStart": null,
-          "par": 9.8
-        },
-        {
-          "week": 7,
-          "status": "played",
-          "score": 6.3,
-          "owned": false,
-          "started": null,
-          "shouldStart": null,
-          "par": 18.55
-        },
-        {
-          "week": 8,
-          "status": "played",
-          "score": 7.5,
-          "owned": false,
-          "started": null,
-          "shouldStart": null,
-          "par": 11.9
-        },
-        {
-          "week": 9,
-          "status": "played",
-          "score": 17.2,
-          "owned": false,
-          "started": null,
-          "shouldStart": null,
-          "par": 9.1
-        },
-        {
-          "week": 10,
-          "status": "played",
-          "score": 8.8,
-          "owned": false,
-          "started": null,
-          "shouldStart": null,
-          "par": 13.9
-        },
-        {
-          "week": 11,
-          "status": "played",
-          "score": 18.6,
-          "owned": false,
-          "started": null,
-          "shouldStart": null,
-          "par": 12.9
-        },
-        {
-          "week": 12,
-          "status": "played",
-          "score": 13.5,
-          "owned": false,
-          "started": null,
-          "shouldStart": null,
-          "par": 15.5
-        },
-        {
-          "week": 13,
-          "status": "bye",
-          "score": null,
-          "owned": true,
-          "started": false,
-          "shouldStart": false,
-          "par": 14.7
-        },
-        {
-          "week": 14,
-          "status": "played",
-          "score": 12.9,
-          "owned": true,
-          "started": false,
-          "shouldStart": false,
-          "par": 11.100000000000001
-        },
-        {
-          "week": 15,
-          "status": "played",
-          "score": 13,
-          "owned": false,
-          "started": null,
-          "shouldStart": null,
-          "par": null
-        }
-      ],
-      "consistency": {
-        "weeksPlayed": 14,
-        "weeksMissed": 0,
-        "weeksOnBye": 1,
-        "total": 126.9,
-        "perWeek": 9.064,
-        "best": 18.6,
-        "worst": 3.3,
-        "floor": 3.86,
-        "reliability": 0.231,
-        "downsideDeviation": 7.561,
-        "value": 5.284,
-        "recentForm": 14.5,
-        "recentWeeks": 4,
-        "availability": 1,
-        "lambda": 0.5
-      },
-      "positionRank": 3,
-      "positionCount": 4
-    },
-    {
       "playerId": "16186",
       "name": "Jordan Addison",
       "position": "WR",
@@ -4210,6 +4044,172 @@
       },
       "positionRank": 6,
       "positionCount": 6
+    },
+    {
+      "playerId": "14600",
+      "name": "Joey Slye",
+      "position": "K",
+      "team": "TEN",
+      "standardTeam": "TEN",
+      "bye": 9,
+      "drafted": null,
+      "weeksBeforeAcquired": 14,
+      "weeks": [
+        {
+          "week": 1,
+          "status": "played",
+          "score": 5,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 6.5
+        },
+        {
+          "week": 2,
+          "status": "played",
+          "score": 8,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 6.5
+        },
+        {
+          "week": 3,
+          "status": "played",
+          "score": 1,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 11
+        },
+        {
+          "week": 4,
+          "status": "played",
+          "score": 4,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 8.5
+        },
+        {
+          "week": 5,
+          "status": "played",
+          "score": 3,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 12
+        },
+        {
+          "week": 6,
+          "status": "played",
+          "score": 18,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 7.5
+        },
+        {
+          "week": 7,
+          "status": "played",
+          "score": 6,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 11
+        },
+        {
+          "week": 8,
+          "status": "played",
+          "score": 9,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 9.5
+        },
+        {
+          "week": 9,
+          "status": "bye",
+          "score": null,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 11.5
+        },
+        {
+          "week": 10,
+          "status": "played",
+          "score": 17,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 7
+        },
+        {
+          "week": 11,
+          "status": "played",
+          "score": 13,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 8.5
+        },
+        {
+          "week": 12,
+          "status": "played",
+          "score": 9,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 10
+        },
+        {
+          "week": 13,
+          "status": "played",
+          "score": 9,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 7.5
+        },
+        {
+          "week": 14,
+          "status": "played",
+          "score": 6,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": 14
+        },
+        {
+          "week": 15,
+          "status": "played",
+          "score": 8,
+          "owned": false,
+          "started": null,
+          "shouldStart": null,
+          "par": null
+        }
+      ],
+      "consistency": {
+        "weeksPlayed": 14,
+        "weeksMissed": 0,
+        "weeksOnBye": 1,
+        "total": 116,
+        "perWeek": 8.286,
+        "best": 18,
+        "worst": 1,
+        "floor": 4.6,
+        "reliability": 0.385,
+        "downsideDeviation": 4.754,
+        "value": 5.909,
+        "recentForm": 8,
+        "recentWeeks": 4,
+        "availability": 1,
+        "lambda": 0.5
+      },
+      "positionRank": 2,
+      "positionCount": 2
     }
   ],
   "thisWeek": {
@@ -4394,7 +4394,11 @@
           "team": "HOU",
           "projected": 10.52,
           "injury": null,
-          "closeCall": null
+          "closeCall": {
+            "name": "Joey Slye",
+            "projected": 9.36,
+            "gap": 1.16
+          }
         },
         {
           "slot": "DEF",
@@ -4425,6 +4429,14 @@
           "injury": null
         },
         {
+          "playerId": "14600",
+          "name": "Joey Slye",
+          "position": "K",
+          "team": "TEN",
+          "projected": 9.36,
+          "injury": null
+        },
+        {
           "playerId": "14136",
           "name": "Deebo Samuel",
           "position": "WR",
@@ -4452,19 +4464,6 @@
           "team": "WAS",
           "projected": 7.43,
           "injury": null
-        },
-        {
-          "playerId": "14086",
-          "name": "Justice Hill",
-          "position": "RB",
-          "team": "BAL",
-          "projected": 6.92,
-          "injury": {
-            "status": "Questionable",
-            "label": "Q",
-            "bodyPart": "Concussion",
-            "out": false
-          }
         },
         {
           "playerId": "17485",
@@ -4649,7 +4648,50 @@
     },
     "divisionMoves": {
       "since": "2026-12-22 00:00:03",
-      "moves": []
+      "moves": [
+        {
+          "franchiseId": "0008",
+          "added": [
+            {
+              "playerId": "17073",
+              "name": "Elic Ayomanor",
+              "position": "WR",
+              "team": "TEN"
+            }
+          ],
+          "dropped": [
+            {
+              "playerId": "16342",
+              "name": "Demario Douglas",
+              "position": "WR",
+              "team": "NEP"
+            }
+          ],
+          "franchiseName": "Pyr Pressure",
+          "moves": 2
+        },
+        {
+          "franchiseId": "0004",
+          "added": [
+            {
+              "playerId": "14600",
+              "name": "Joey Slye",
+              "position": "K",
+              "team": "TEN"
+            }
+          ],
+          "dropped": [
+            {
+              "playerId": "14086",
+              "name": "Justice Hill",
+              "position": "RB",
+              "team": "BAL"
+            }
+          ],
+          "franchiseName": "The Gonculators",
+          "moves": 2
+        }
+      ]
     },
     "rosterLimit": 16,
     "rosterUsed": 16,
@@ -20753,7 +20795,7 @@
       ],
       "currentTotal": 127.437,
       "unfilled": [],
-      "considered": 270,
+      "considered": 269,
       "poolSize": 847,
       "closeBand": 2,
       "board": [
@@ -20959,34 +21001,6 @@
           }
         },
         {
-          "playerId": "14600",
-          "name": "Joey Slye",
-          "position": "K",
-          "team": "TEN",
-          "projected": 9.357,
-          "gain": 0,
-          "starts": false,
-          "fillsEmptySlot": false,
-          "margin": -1.161,
-          "wouldBeat": {
-            "name": "Ka'imi Fairbairn",
-            "slot": "K",
-            "projected": 10.518
-          },
-          "verdict": "close",
-          "article": null,
-          "displaces": null,
-          "coversBye": [],
-          "claim": {
-            "verdict": "hold",
-            "reasons": [
-              "does not improve this week's lineup"
-            ],
-            "bar": 2,
-            "fillsGap": false
-          }
-        },
-        {
           "playerId": "17726",
           "name": "Drew Stevens",
           "position": "K",
@@ -21118,23 +21132,6 @@
           ]
         },
         {
-          "playerId": "17485",
-          "name": "Kaelon Black",
-          "position": "RB",
-          "projected": 3.206,
-          "depth": 4,
-          "slots": 2,
-          "surplus": 2,
-          "behind": 14.002,
-          "ceiling": 0.021,
-          "article": null,
-          "dropAdvised": false,
-          "reason": [
-            "4th of 4 at a position that starts 2",
-            "almost no chance of a big week"
-          ]
-        },
-        {
           "playerId": "14136",
           "name": "Deebo Samuel",
           "position": "WR",
@@ -21152,20 +21149,36 @@
           ]
         },
         {
-          "playerId": "14086",
-          "name": "Justice Hill",
+          "playerId": "17485",
+          "name": "Kaelon Black",
           "position": "RB",
-          "projected": 6.918,
+          "projected": 3.206,
           "depth": 3,
           "slots": 2,
           "surplus": 1,
-          "behind": 10.29,
-          "ceiling": 0.012,
+          "behind": 14.002,
+          "ceiling": 0.021,
           "article": null,
           "dropAdvised": false,
           "reason": [
             "first man past the starting slots",
             "almost no chance of a big week"
+          ]
+        },
+        {
+          "playerId": "14600",
+          "name": "Joey Slye",
+          "position": "K",
+          "projected": 9.357,
+          "depth": 2,
+          "slots": 1,
+          "surplus": 1,
+          "behind": 1.161,
+          "ceiling": 0,
+          "article": null,
+          "dropAdvised": false,
+          "reason": [
+            "first man past the starting slots"
           ]
         },
         {
@@ -21341,10 +21354,10 @@
             "displaces": null
           },
           {
-            "playerId": "14600",
-            "name": "Joey Slye",
-            "team": "TEN",
-            "projected": 9.357,
+            "playerId": "17726",
+            "name": "Drew Stevens",
+            "team": "WAS",
+            "projected": 9.104,
             "gain": 0,
             "starts": false,
             "displaces": null
@@ -21418,7 +21431,7 @@
       "budget": {
         "unlimited": true,
         "allowed": null,
-        "used": 10,
+        "used": 11,
         "remaining": null,
         "reserved": 0,
         "spendable": null,
@@ -21518,6 +21531,15 @@
           "dropped": [
             "Tre Tucker"
           ]
+        },
+        {
+          "at": "2026-12-24",
+          "added": [
+            "Joey Slye"
+          ],
+          "dropped": [
+            "Justice Hill"
+          ]
         }
       ],
       "gapPositions": [],
@@ -21568,7 +21590,7 @@
           "WR": 8.614,
           "QB": 21.78,
           "DEF": 8.47,
-          "K": 10.518,
+          "K": 9.357,
           "TE": 7.432
         },
         "mustCutFirst": 0
@@ -21898,25 +21920,6 @@
         "value": 9.317
       },
       {
-        "playerId": "14086",
-        "name": "Justice Hill",
-        "position": "RB",
-        "team": "BAL",
-        "onBye": false,
-        "spread": null,
-        "gameTotal": null,
-        "matchup": {
-          "opponent": "PIT",
-          "isHome": false,
-          "rank": 1,
-          "against": "rush",
-          "favourable": "bad"
-        },
-        "seasonPerWeek": 9.064,
-        "floor": 3.86,
-        "value": 5.284
-      },
-      {
         "playerId": "16186",
         "name": "Jordan Addison",
         "position": "WR",
@@ -21934,6 +21937,25 @@
         "seasonPerWeek": 9.16,
         "floor": 4.26,
         "value": 5.86
+      },
+      {
+        "playerId": "14600",
+        "name": "Joey Slye",
+        "position": "K",
+        "team": "TEN",
+        "onBye": false,
+        "spread": null,
+        "gameTotal": null,
+        "matchup": {
+          "opponent": "IND",
+          "isHome": true,
+          "rank": null,
+          "against": null,
+          "favourable": null
+        },
+        "seasonPerWeek": 8.286,
+        "floor": 4.6,
+        "value": 5.909
       }
     ]
   },
