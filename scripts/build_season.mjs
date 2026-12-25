@@ -1193,6 +1193,107 @@ const weakestAt = (() => {
   return m;
 })();
 
+// Haven Hill's waiver runs for the coming week. Claims are processed twice a
+// week and nowhere else: 24 hours before the week's first kickoff (the
+// Wednesday evening before Thursday night) and Saturday at 1:00 pm Eastern.
+// There are no free-agent adds in between (Chris, 2026-12-14). Pickup advice
+// is only actionable while one of these is still ahead, so the page and the
+// alerts are told which is next.
+const waiverRuns = (() => {
+  let firstKick = null;
+  try {
+    const sched = JSON.parse(readFileSync(join(weeksRoot, `wk${String(nextWeek).padStart(2, '0')}`, 'nflSchedule.json'), 'utf8'));
+    const ms = sched?.nflSchedule?.matchup;
+    const ks = (Array.isArray(ms) ? ms : ms ? [ms] : []).map(m => Number(m.kickoff) * 1000).filter(Boolean);
+    if (ks.length) firstKick = Math.min(...ks);
+  } catch { /* no schedule for the week yet */ }
+  if (!firstKick) return null;
+  // Saturday 1:00 pm in New York, in the same week: the first Saturday after
+  // the first kickoff. The UTC offset is looked up for that date so daylight
+  // time is handled.
+  const nyParts = d => Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', weekday: 'short' }).formatToParts(d).map(p => [p.type, p.value]));
+  let sat = new Date(firstKick);
+  for (let i = 0; i < 7 && nyParts(sat).weekday !== 'Sat'; i++) sat = new Date(sat.getTime() + 86400000);
+  const { year, month, day } = nyParts(sat);
+  const offsetFor = d => {
+    const name = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', timeZoneName: 'shortOffset' }).formatToParts(d).find(p => p.type === 'timeZoneName')?.value ?? 'GMT-5';
+    return Number(name.replace('GMT', '') || 0);
+  };
+  const guess = new Date(`${year}-${month}-${day}T13:00:00Z`);
+  const saturday = new Date(guess.getTime() - offsetFor(guess) * 3600000).getTime();
+  const runs = [
+    { day: 'Wednesday', at: new Date(firstKick - 86400000).toISOString() },
+    { day: 'Saturday', at: new Date(saturday).toISOString() },
+  ];
+  const now = Date.now();
+  const next = runs.find(r => new Date(r.at).getTime() > now) ?? null;
+  return { runs, next };
+})();
+
+// Kickoff per NFL team for the week ahead (epoch ms), so the page can show
+// each player's game day and time. Read from the same MFL schedule the
+// lineup check uses; empty if the schedule isn't posted yet.
+const kickoffByTeam = (() => {
+  const out = {};
+  try {
+    const sched = JSON.parse(readFileSync(join(weeksRoot, `wk${String(nextWeek).padStart(2, '0')}`, 'nflSchedule.json'), 'utf8'));
+    const ms = sched?.nflSchedule?.matchup;
+    for (const m of (Array.isArray(ms) ? ms : ms ? [ms] : [])) {
+      const k = Number(m.kickoff) * 1000;
+      if (!k) continue;
+      for (const t of (Array.isArray(m.team) ? m.team : [m.team])) if (t?.id) out[standardTeam(t.id)] = k;
+    }
+  } catch { /* no schedule yet */ }
+  return out;
+})();
+
+// Locked games (Chris, 2026-12-25). A pickup only arrives at the next waiver
+// run, and MFL locks each player at his own kickoff. So for THIS week:
+//   - a free agent whose game kicks off before that run cannot be started;
+//   - a rostered player whose game kicks off before that run cannot be
+//     swapped: a starter keeps his slot, a bench player cannot come in.
+// Found when the page told the Gonculators to add Jake Bates for Ka'imi
+// Fairbairn after Fairbairn had already played on Thursday night. With no
+// waiver run left this week, no pickup can help this week at all; bench adds
+// for later weeks are still judged as usual.
+const pickupCutoff = waiverRuns?.next ? Date.parse(waiverRuns.next.at) : null;
+const teamOfPlayer = id => {
+  const row = players.get(String(id));
+  return row ? standardTeam(row.team) : null;
+};
+const lockedForPickup = id => {
+  if (pickupCutoff == null) return true;
+  const k = kickoffByTeam[teamOfPlayer(id)];
+  return k != null && k <= pickupCutoff;
+};
+const lockedStarterIds = new Set((lineupThisWeek?.starters ?? [])
+  .filter(s => s.playerId && lockedForPickup(s.playerId)).map(s => String(s.playerId)));
+// The starting slots still open to change once the locked starters keep theirs.
+const openSlots = (() => {
+  const slots = (config.roster?.starters ?? []).map(sl => ({ ...sl, min_per_position: sl.min_per_position ? { ...sl.min_per_position } : undefined }));
+  for (const st of lineupThisWeek?.starters ?? []) {
+    if (!st.playerId || !lockedStarterIds.has(String(st.playerId))) continue;
+    const sl = slots.find(x => x.slot_name === st.slot || String(st.slot).startsWith(`${x.slot_name} (`));
+    if (!sl) continue;
+    sl.count = Math.max(0, (sl.count ?? 1) - 1);
+    const m = String(st.slot).match(/\((\w+)\)$/);
+    if (m && sl.min_per_position?.[m[1]]) sl.min_per_position[m[1]]--;
+  }
+  return slots.filter(sl => (sl.count ?? 1) > 0);
+})();
+// Gain to this week's lineup from one free agent, respecting locks. Null when
+// he could not be started this week.
+const lockAwareGain = (pool, cand) => {
+  if (lockedForPickup(cand.playerId)) return null;
+  const free = pool.filter(p => !lockedForPickup(p.playerId));
+  const base = optimalLineup(free, openSlots);
+  const withHim = optimalLineup([...free, cand], openSlots);
+  const before = new Set(base.lineup.filter(l => l.player).map(l => String(l.player.playerId)));
+  const after = new Set(withHim.lineup.filter(l => l.player).map(l => String(l.player.playerId)));
+  const droppedId = [...before].find(id => !after.has(id));
+  return { gain: withHim.total - base.total, dropped: droppedId ? free.find(p => String(p.playerId) === droppedId) : null };
+};
+
 // What a free agent adds to this week's BEST lineup, solved whole. Comparing
 // position by position misses the flex: a running back who does not beat the
 // starting RB can still move him to flex and push out the weakest receiver.
@@ -1208,12 +1309,7 @@ const lineupGain = c => {
   if (!lineupThisWeek || c.projected == null) return null;
   if (lineupGainCache.has(c.playerId)) return lineupGainCache.get(c.playerId);
   const me = { playerId: String(c.playerId), name: c.name, position: c.position, projected: c.projected };
-  const best = optimalLineup([...lineupPool, me], config.roster?.starters ?? []);
-  const before = new Set(lineupThisWeek.starters.filter(s => s.playerId).map(s => String(s.playerId)));
-  const after = new Set(best.lineup.filter(l => l.player).map(l => String(l.player.playerId)));
-  const droppedId = [...before].find(id => !after.has(id));
-  const dropped = droppedId ? lineupPool.find(p => p.playerId === droppedId) : null;
-  const r = { gain: best.total - lineupThisWeek.total, dropped };
+  const r = lockAwareGain(lineupPool, me) ?? { gain: null, dropped: null, late: true };
   lineupGainCache.set(c.playerId, r);
   return r;
 };
@@ -1227,9 +1323,11 @@ const pickupsAt = ({ startBar, depthBar, max }) => {
     // filling in; the pickup must beat the fill-in like any other upgrade.
     // (The Nov. 24 bye-coverage flaw, which the board's 'gap' route would
     // otherwise reintroduce here.)
-    if (c.fillsEmptySlot) return 'gap';
     const g = lineupGain(c);
-    if (g ? g.gain > startBar : (c.margin > startBar && c.displaces)) return 'start';
+    if (!g?.late) {
+      if (c.fillsEmptySlot) return 'gap';
+      if (g ? g.gain > startBar : (c.margin > startBar && c.displaces)) return 'start';
+    }
     const floor = weakestAt.get(c.position);
     if (floor && c.projected - floor.projected > depthBar) return 'bench';
     return null;
@@ -1380,7 +1478,9 @@ const playoffOutlook = (() => {
     const byWeek = weeks.map(W => {
       if (!W.pts.has(id) || !W.plays(id)) return { week: W.week, gain: 0, projected: null };
       const me = { playerId: id, position, projected: W.pts.get(id) };
-      const gain = optimalLineup([...W.pool, me], config.roster?.starters ?? []).total - W.base;
+      const gain = W.week === nextWeek
+        ? (lockAwareGain(W.pool, me)?.gain ?? 0)
+        : optimalLineup([...W.pool, me], config.roster?.starters ?? []).total - W.base;
       return { week: W.week, gain: Number(Math.max(0, gain).toFixed(2)), projected: Number(W.pts.get(id).toFixed(2)) };
     });
     const total = byWeek.reduce((a, b) => a + b.gain, 0);
@@ -1415,43 +1515,6 @@ const playoffOutlook = (() => {
     label: first > regular ? `Playoffs, weeks ${first} to ${last}` : `Weeks ${first} to ${last}`,
     levels,
   };
-})();
-
-// Haven Hill's waiver runs for the coming week. Claims are processed twice a
-// week and nowhere else: 24 hours before the week's first kickoff (the
-// Wednesday evening before Thursday night) and Saturday at 1:00 pm Eastern.
-// There are no free-agent adds in between (Chris, 2026-12-14). Pickup advice
-// is only actionable while one of these is still ahead, so the page and the
-// alerts are told which is next.
-const waiverRuns = (() => {
-  let firstKick = null;
-  try {
-    const sched = JSON.parse(readFileSync(join(weeksRoot, `wk${String(nextWeek).padStart(2, '0')}`, 'nflSchedule.json'), 'utf8'));
-    const ms = sched?.nflSchedule?.matchup;
-    const ks = (Array.isArray(ms) ? ms : ms ? [ms] : []).map(m => Number(m.kickoff) * 1000).filter(Boolean);
-    if (ks.length) firstKick = Math.min(...ks);
-  } catch { /* no schedule for the week yet */ }
-  if (!firstKick) return null;
-  // Saturday 1:00 pm in New York, in the same week: the first Saturday after
-  // the first kickoff. The UTC offset is looked up for that date so daylight
-  // time is handled.
-  const nyParts = d => Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', weekday: 'short' }).formatToParts(d).map(p => [p.type, p.value]));
-  let sat = new Date(firstKick);
-  for (let i = 0; i < 7 && nyParts(sat).weekday !== 'Sat'; i++) sat = new Date(sat.getTime() + 86400000);
-  const { year, month, day } = nyParts(sat);
-  const offsetFor = d => {
-    const name = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', timeZoneName: 'shortOffset' }).formatToParts(d).find(p => p.type === 'timeZoneName')?.value ?? 'GMT-5';
-    return Number(name.replace('GMT', '') || 0);
-  };
-  const guess = new Date(`${year}-${month}-${day}T13:00:00Z`);
-  const saturday = new Date(guess.getTime() - offsetFor(guess) * 3600000).getTime();
-  const runs = [
-    { day: 'Wednesday', at: new Date(firstKick - 86400000).toISOString() },
-    { day: 'Saturday', at: new Date(saturday).toISOString() },
-  ];
-  const now = Date.now();
-  const next = runs.find(r => new Date(r.at).getTime() > now) ?? null;
-  return { runs, next };
 })();
 
 // Lineup check: the lineup actually set in MFL against the recommended one.
@@ -1538,23 +1601,6 @@ const lineupCheck = (() => {
     gain: Number(worthRaising.reduce((a, c) => a + c.gain, 0).toFixed(2)),
     ok: worthRaising.length === 0,
   };
-})();
-
-// Kickoff per NFL team for the week ahead (epoch ms), so the page can show
-// each player's game day and time. Read from the same MFL schedule the
-// lineup check uses; empty if the schedule isn't posted yet.
-const kickoffByTeam = (() => {
-  const out = {};
-  try {
-    const sched = JSON.parse(readFileSync(join(weeksRoot, `wk${String(nextWeek).padStart(2, '0')}`, 'nflSchedule.json'), 'utf8'));
-    const ms = sched?.nflSchedule?.matchup;
-    for (const m of (Array.isArray(ms) ? ms : ms ? [ms] : [])) {
-      const k = Number(m.kickoff) * 1000;
-      if (!k) continue;
-      for (const t of (Array.isArray(m.team) ? m.team : [m.team])) if (t?.id) out[standardTeam(t.id)] = k;
-    }
-  } catch { /* no schedule yet */ }
-  return out;
 })();
 
 const thisWeek = {
