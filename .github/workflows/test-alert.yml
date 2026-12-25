@@ -1,0 +1,21 @@
+name: test-alert
+on:
+  push:
+    paths: ['.github/workflows/test-alert.yml']
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send Pushover test
+        env:
+          PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
+          PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
+        run: |
+          curl -sS --fail-with-body https://api.pushover.net/1/messages.json \
+            --form-string "token=$PUSHOVER_TOKEN" \
+            --form-string "user=$PUSHOVER_USER" \
+            --form-string "title=Gonculators: lineup needs a change (TEST)" \
+            --form-string "message=TEST ONLY, not real news. Drake London is ruled out but is in your MFL lineup. Open the page to see who should start in his place before kickoff." \
+            --form-string "priority=1" \
+            --form-string "url=https://havenhill15024.github.io/gonculators/" \
+            --form-string "url_title=Open the Gonculators page"
