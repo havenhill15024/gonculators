@@ -1,6 +1,6 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-25T23:44:13.098Z",
+ "fetchedAt": "2026-12-26T10:45:36.681Z",
  "week": 16,
  "players": [
   {
@@ -20,12 +20,20 @@
    "bodyPart": "Wrist"
   },
   {
-   "sleeperId": "8861",
-   "name": "Irvin Charles",
+   "sleeperId": "4983",
+   "name": "DJ Moore",
    "pos": "wr",
-   "team": "SEA",
+   "team": "BUF",
    "status": "Questionable",
-   "bodyPart": "Ribs"
+   "bodyPart": "Knee"
+  },
+  {
+   "sleeperId": "10236",
+   "name": "Dalton Kincaid",
+   "pos": "te",
+   "team": "BUF",
+   "status": "Questionable",
+   "bodyPart": "Leg"
   },
   {
    "sleeperId": "12534",
@@ -52,36 +60,12 @@
    "bodyPart": "Ribs"
   },
   {
-   "sleeperId": "13726",
-   "name": "Camden Brown",
-   "pos": "wr",
-   "team": "DAL",
-   "status": "Questionable",
-   "bodyPart": "Collarbone"
-  },
-  {
-   "sleeperId": "9482",
-   "name": "Michael Mayer",
-   "pos": "te",
-   "team": "LV",
-   "status": "Questionable",
-   "bodyPart": "Knee"
-  },
-  {
    "sleeperId": "11292",
    "name": "Tommy DeVito",
    "pos": "qb",
    "team": "NE",
    "status": "Questionable",
    "bodyPart": "Chest"
-  },
-  {
-   "sleeperId": "12490",
-   "name": "Bhayshul Tuten",
-   "pos": "rb",
-   "team": "JAX",
-   "status": "Questionable",
-   "bodyPart": "Ankle"
   },
   {
    "sleeperId": "12529",
@@ -114,14 +98,6 @@
    "team": "PIT",
    "status": "Questionable",
    "bodyPart": "Knee"
-  },
-  {
-   "sleeperId": "12544",
-   "name": "LeQuint Allen Jr.",
-   "pos": "rb",
-   "team": "JAX",
-   "status": "Questionable",
-   "bodyPart": "Shoulder"
   },
   {
    "sleeperId": "13417",
@@ -796,6 +772,14 @@
    "bodyPart": "Knee"
   },
   {
+   "sleeperId": "8861",
+   "name": "Irvin Charles",
+   "pos": "wr",
+   "team": "SEA",
+   "status": "Out",
+   "bodyPart": "Ribs"
+  },
+  {
    "sleeperId": "12656",
    "name": "Robbie Ouzts",
    "pos": "rb",
@@ -1220,6 +1204,14 @@
    "bodyPart": "Undisclosed"
   },
   {
+   "sleeperId": "13275",
+   "name": "Ty Simpson",
+   "pos": "qb",
+   "team": "LAR",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "8423",
    "name": "Brittain Brown",
    "pos": "rb",
@@ -1274,6 +1266,14 @@
    "team": null,
    "status": "Questionable",
    "bodyPart": "Undisclosed"
+  },
+  {
+   "sleeperId": "13726",
+   "name": "Camden Brown",
+   "pos": "wr",
+   "team": "DAL",
+   "status": "Out",
+   "bodyPart": "Collarbone"
   },
   {
    "sleeperId": "12536",
@@ -1564,14 +1564,6 @@
    "bodyPart": "Foot"
   },
   {
-   "sleeperId": "12500",
-   "name": "Quinn Ewers",
-   "pos": "qb",
-   "team": "JAX",
-   "status": "Questionable",
-   "bodyPart": "Hip"
-  },
-  {
    "sleeperId": "12521",
    "name": "Elijah Arroyo",
    "pos": "te",
@@ -1652,6 +1644,14 @@
    "bodyPart": "Undisclosed"
   },
   {
+   "sleeperId": "12544",
+   "name": "LeQuint Allen Jr.",
+   "pos": "rb",
+   "team": "JAX",
+   "status": "Out",
+   "bodyPart": "Shoulder"
+  },
+  {
    "sleeperId": "13943",
    "name": "Squirrel White",
    "pos": "wr",
@@ -1722,6 +1722,14 @@
    "team": null,
    "status": "Questionable",
    "bodyPart": "Undisclosed"
+  },
+  {
+   "sleeperId": "9482",
+   "name": "Michael Mayer",
+   "pos": "te",
+   "team": "LV",
+   "status": "Out",
+   "bodyPart": "Knee"
   },
   {
    "sleeperId": "8800",
@@ -1850,6 +1858,22 @@
    "team": "CLE",
    "status": "IR",
    "bodyPart": "Knee - ACL"
+  },
+  {
+   "sleeperId": "4464",
+   "name": "Nick Mullens",
+   "pos": "qb",
+   "team": "SEA",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
+   "sleeperId": "13011",
+   "name": "Brennan Presley",
+   "pos": "wr",
+   "team": "LAR",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "11963",
