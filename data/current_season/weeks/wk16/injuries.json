@@ -1,6 +1,6 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-26T10:45:36.681Z",
+ "fetchedAt": "2026-12-27T10:47:14.462Z",
  "week": 16,
  "players": [
   {
@@ -44,20 +44,12 @@
    "bodyPart": "Knee"
   },
   {
-   "sleeperId": "9224",
-   "name": "Chase Brown",
-   "pos": "rb",
-   "team": "CIN",
+   "sleeperId": "9229",
+   "name": "Anthony Richardson Sr.",
+   "pos": "qb",
+   "team": "IND",
    "status": "Questionable",
-   "bodyPart": "Ankle"
-  },
-  {
-   "sleeperId": "13477",
-   "name": "Colbie Young",
-   "pos": "wr",
-   "team": "CIN",
-   "status": "Questionable",
-   "bodyPart": "Ribs"
+   "bodyPart": "Arm"
   },
   {
    "sleeperId": "11292",
@@ -90,14 +82,6 @@
    "team": "LAC",
    "status": "Questionable",
    "bodyPart": "Knee - MCL"
-  },
-  {
-   "sleeperId": "7600",
-   "name": "Pat Freiermuth",
-   "pos": "te",
-   "team": "PIT",
-   "status": "Questionable",
-   "bodyPart": "Knee"
   },
   {
    "sleeperId": "13417",
@@ -140,14 +124,6 @@
    "bodyPart": "Pectoral"
   },
   {
-   "sleeperId": "1945",
-   "name": "Chris Boswell",
-   "pos": "pk",
-   "team": "PIT",
-   "status": "Questionable",
-   "bodyPart": "Back"
-  },
-  {
    "sleeperId": "4033",
    "name": "David Njoku",
    "pos": "te",
@@ -160,16 +136,8 @@
    "name": "Tyler Goodson",
    "pos": "rb",
    "team": "DAL",
-   "status": "IR",
-   "bodyPart": "Knee - ACL + MCL"
-  },
-  {
-   "sleeperId": "3048",
-   "name": "Chris Manhertz",
-   "pos": "te",
-   "team": "NYG",
    "status": "Questionable",
-   "bodyPart": "Knee"
+   "bodyPart": "Knee - ACL + MCL"
   },
   {
    "sleeperId": "8205",
@@ -178,14 +146,6 @@
    "team": "DET",
    "status": "Questionable",
    "bodyPart": "Ankle"
-  },
-  {
-   "sleeperId": "7090",
-   "name": "Darnell Mooney",
-   "pos": "wr",
-   "team": "NYG",
-   "status": "Questionable",
-   "bodyPart": "Knee"
   },
   {
    "sleeperId": "7547",
@@ -290,6 +250,14 @@
    "team": "PHI",
    "status": "IR",
    "bodyPart": "Ankle"
+  },
+  {
+   "sleeperId": "13418",
+   "name": "Robert Henry Jr.",
+   "pos": "rb",
+   "team": "WAS",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "11610",
@@ -450,6 +418,14 @@
    "team": null,
    "status": "Questionable",
    "bodyPart": "Hamstring"
+  },
+  {
+   "sleeperId": "13557",
+   "name": "Athan Kaliakmanis",
+   "pos": "qb",
+   "team": "WAS",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "10220",
@@ -1012,6 +988,14 @@
    "bodyPart": "Foot"
   },
   {
+   "sleeperId": "12775",
+   "name": "Max Brosmer",
+   "pos": "qb",
+   "team": "MIN",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "9226",
    "name": "De'Von Achane",
    "pos": "rb",
@@ -1058,6 +1042,14 @@
    "team": "ATL",
    "status": "Out",
    "bodyPart": "Knee"
+  },
+  {
+   "sleeperId": "8002",
+   "name": "Shane Buechele",
+   "pos": "qb",
+   "team": "IND",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "2028",
@@ -1156,6 +1148,14 @@
    "bodyPart": "Wrist"
   },
   {
+   "sleeperId": "7090",
+   "name": "Darnell Mooney",
+   "pos": "wr",
+   "team": "NYG",
+   "status": "Out",
+   "bodyPart": "Knee"
+  },
+  {
    "sleeperId": "12480",
    "name": "Moliki Matavao",
    "pos": "te",
@@ -1168,7 +1168,7 @@
    "name": "Reggie Gilliam",
    "pos": "rb",
    "team": "NE",
-   "status": "Out",
+   "status": "IR",
    "bodyPart": "Wrist"
   },
   {
@@ -1272,7 +1272,7 @@
    "name": "Camden Brown",
    "pos": "wr",
    "team": "DAL",
-   "status": "Out",
+   "status": "IR",
    "bodyPart": "Collarbone"
   },
   {
@@ -1516,12 +1516,28 @@
    "bodyPart": "Undisclosed"
   },
   {
+   "sleeperId": "3161",
+   "name": "Carson Wentz",
+   "pos": "qb",
+   "team": "MIN",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "12705",
    "name": "Graham Mertz",
    "pos": "qb",
    "team": "HOU",
    "status": "IR",
    "bodyPart": "Knee - ACL"
+  },
+  {
+   "sleeperId": "7600",
+   "name": "Pat Freiermuth",
+   "pos": "te",
+   "team": "PIT",
+   "status": "Out",
+   "bodyPart": "Knee"
   },
   {
    "sleeperId": "10212",
@@ -1562,6 +1578,22 @@
    "team": null,
    "status": "Questionable",
    "bodyPart": "Foot"
+  },
+  {
+   "sleeperId": "9224",
+   "name": "Chase Brown",
+   "pos": "rb",
+   "team": "CIN",
+   "status": "Out",
+   "bodyPart": "Ankle"
+  },
+  {
+   "sleeperId": "13477",
+   "name": "Colbie Young",
+   "pos": "wr",
+   "team": "CIN",
+   "status": "Out",
+   "bodyPart": "Ribs"
   },
   {
    "sleeperId": "12521",
@@ -1632,7 +1664,7 @@
    "name": "Brandon Aiyuk",
    "pos": "wr",
    "team": "WAS",
-   "status": "Questionable",
+   "status": "Out",
    "bodyPart": "Lower Body"
   },
   {
@@ -1906,6 +1938,14 @@
    "team": "CHI",
    "status": "IR",
    "bodyPart": "Knee - ACL"
+  },
+  {
+   "sleeperId": "11911",
+   "name": "Jeshaun Jones",
+   "pos": "wr",
+   "team": "MIN",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "9499",
