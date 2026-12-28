@@ -1,6 +1,6 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-27T20:07:17.847Z",
+ "fetchedAt": "2026-12-28T11:03:35.397Z",
  "week": 16,
  "players": [
   {
@@ -60,12 +60,28 @@
    "bodyPart": "Illness"
   },
   {
+   "sleeperId": "13305",
+   "name": "Mike Washington Jr.",
+   "pos": "rb",
+   "team": "LV",
+   "status": "Out",
+   "bodyPart": "Concussion"
+  },
+  {
    "sleeperId": "1373",
    "name": "Geno Smith",
    "pos": "qb",
    "team": "NYJ",
    "status": "Out",
    "bodyPart": "Knee"
+  },
+  {
+   "sleeperId": "13346",
+   "name": "Denzel Boston",
+   "pos": "wr",
+   "team": "CLE",
+   "status": "Questionable",
+   "bodyPart": "Abdomen"
   },
   {
    "sleeperId": "8146",
@@ -76,11 +92,51 @@
    "bodyPart": "Hand"
   },
   {
+   "sleeperId": "13394",
+   "name": "Josh Cameron",
+   "pos": "wr",
+   "team": "JAX",
+   "status": "Questionable",
+   "bodyPart": "Head"
+  },
+  {
    "sleeperId": "13417",
    "name": "De'Zhaun Stribling",
    "pos": "wr",
    "team": "SF",
    "status": "IR",
+   "bodyPart": "Ankle"
+  },
+  {
+   "sleeperId": "6786",
+   "name": "CeeDee Lamb",
+   "pos": "wr",
+   "team": "DAL",
+   "status": "Questionable",
+   "bodyPart": "Shoulder"
+  },
+  {
+   "sleeperId": "11631",
+   "name": "Brian Thomas Jr.",
+   "pos": "wr",
+   "team": "JAX",
+   "status": "Questionable",
+   "bodyPart": "Hamstring"
+  },
+  {
+   "sleeperId": "4995",
+   "name": "Ian Thomas",
+   "pos": "te",
+   "team": "LV",
+   "status": "Out",
+   "bodyPart": "Head"
+  },
+  {
+   "sleeperId": "10871",
+   "name": "Luke Schoonmaker",
+   "pos": "te",
+   "team": "DAL",
+   "status": "Out",
    "bodyPart": "Ankle"
   },
   {
@@ -90,14 +146,6 @@
    "team": "SF",
    "status": "PUP",
    "bodyPart": "Pectoral"
-  },
-  {
-   "sleeperId": "8207",
-   "name": "Tyler Goodson",
-   "pos": "rb",
-   "team": "DAL",
-   "status": "Questionable",
-   "bodyPart": "Knee - ACL + MCL"
   },
   {
    "sleeperId": "8205",
@@ -282,6 +330,14 @@
    "team": null,
    "status": "Questionable",
    "bodyPart": "Undisclosed"
+  },
+  {
+   "sleeperId": "4227",
+   "name": "Harrison Butker",
+   "pos": "pk",
+   "team": "KC",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "13047",
@@ -1212,6 +1268,14 @@
    "bodyPart": "Knee"
   },
   {
+   "sleeperId": "12477",
+   "name": "Kurtis Rourke",
+   "pos": "qb",
+   "team": "SF",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
+  },
+  {
    "sleeperId": "7204",
    "name": "Reggie Gilliam",
    "pos": "rb",
@@ -1698,6 +1762,14 @@
    "team": "HOU",
    "status": "IR",
    "bodyPart": "Knee - ACL"
+  },
+  {
+   "sleeperId": "13404",
+   "name": "Garrett Nussmeier",
+   "pos": "qb",
+   "team": "KC",
+   "status": "Out",
+   "bodyPart": "Coach's Decision"
   },
   {
    "sleeperId": "3202",
