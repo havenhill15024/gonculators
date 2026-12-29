@@ -324,7 +324,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "3727",
             "fullName": "Ford Field",
@@ -996,8 +996,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $426",
-              "numberAvailable": 1360,
+              "summary": "Tickets as low as $437",
+              "numberAvailable": 299,
               "links": [
                 {
                   "href": "https://www.vividseats.com/detroit-lions-tickets-detroit-ford-field-3-8-2026/production/6489904?wsUser=717"
@@ -1068,9 +1068,9 @@
                 ],
                 "displayName": "DraftKings"
               },
-              "details": "DET -6.5",
+              "details": "DET -7",
               "overUnder": 50.5,
-              "spread": -6.5,
+              "spread": -7,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -1102,7 +1102,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-329",
+                    "odds": "-342",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1134,7 +1134,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+266",
+                    "odds": "+275",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1170,8 +1170,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-6.5",
-                    "odds": "-117",
+                    "line": "-7",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1179,7 +1179,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0HC84695649N650_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0HC84695649N700_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -1192,7 +1192,7 @@
                           "gameId": 401873155,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:DET-6.5"
+                          "betDetails": "Spread:DET-7"
                         }
                       }
                     }
@@ -1204,8 +1204,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+6.5",
-                    "odds": "-103",
+                    "line": "+7",
+                    "odds": "-106",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1213,7 +1213,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0HC84695649P650_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0HC84695649P700_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -1226,7 +1226,7 @@
                           "gameId": 401873155,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:NYG+6.5"
+                          "betDetails": "Spread:NYG+7"
                         }
                       }
                     }
@@ -1243,7 +1243,7 @@
                 "over": {
                   "close": {
                     "line": "o50.5",
-                    "odds": "-111",
+                    "odds": "-113",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1277,7 +1277,7 @@
                 "under": {
                   "close": {
                     "line": "u50.5",
-                    "odds": "-108",
+                    "odds": "-107",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1367,8 +1367,8 @@
       ],
       "weather": {
         "displayValue": "Clear",
-        "temperature": 34,
-        "highTemperature": 34,
+        "temperature": 35,
+        "highTemperature": 35,
         "conditionId": "33",
         "link": {
           "language": "en-US",
@@ -1395,6 +1395,66 @@
           "detail": "Mon, December 28th at 8:15 PM EST",
           "shortDetail": "12/28 - 8:15 PM EST"
         }
+      },
+      "tuneInPrompt": {
+        "id": "9f3f1452eef59",
+        "isAutomated": false,
+        "title": "Scoring Streak",
+        "description": "Tune-in Prompt 401873155",
+        "caption": "Jahmyr Gibbs has a TD in 7 straight games.",
+        "dateModified": "2026-12-28T13:00:02Z",
+        "rating": "Unrated",
+        "shortText": "Jahmyr Gibbs has a TD in 7 straight games.",
+        "longText": "Jahmyr Gibbs has a TD in 7 straight games.",
+        "images": [
+          {
+            "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png",
+            "alt": "Jahmyr Gibbs"
+          }
+        ],
+        "imageType": "playerHeadshot",
+        "backgroundImages": [
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+            "width": 500,
+            "height": 500,
+            "rel": [
+              "full",
+              "default"
+            ]
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/det.png",
+            "width": 500,
+            "height": 500,
+            "rel": [
+              "full",
+              "dark"
+            ]
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+            "width": 500,
+            "height": 500,
+            "rel": [
+              "full",
+              "scoreboard"
+            ]
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/det.png",
+            "width": 500,
+            "height": 500,
+            "rel": [
+              "full",
+              "scoreboard",
+              "dark"
+            ]
+          }
+        ],
+        "color": "0076b6",
+        "alternateColor": "bbbbbb",
+        "categoryGuid": "d85aed19-e3b8-3788-935e-55f636ad86e9"
       }
     },
     {
@@ -2546,6 +2606,18 @@
           "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873141",
           "text": "Box Score",
           "shortText": "Box Score",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "highlights",
+            "desktop"
+          ],
+          "href": "https://www.espn.com/nfl/video?gameId=401873141",
+          "text": "Highlights",
+          "shortText": "Highlights",
           "isExternal": false,
           "isPremium": false
         },
@@ -7724,9 +7796,6 @@
                     "dsi": {
                       "href": "https://www.espn.com/video/clip?id=c6065b1f6e9a3"
                     }
-                  },
-                  "short": {
-                    "href": "https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home"
                   }
                 }
               },
@@ -9281,6 +9350,116 @@
               "region": "us"
             }
           ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— The Carolina Panthers defense spent most of the past two months largely doing just enough to get by while Bryce Young and the offense powered them to a second straight NFC South title.",
+              "shortLinkText": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory",
+              "video": [
+                {
+                  "id": 50894926,
+                  "source": "espn",
+                  "headline": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.jpg",
+                  "duration": 66,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NFL",
+                    "program": "espnnfl",
+                    "sportName": "football",
+                    "trackingId": "dm_20261227_NFL_carolina_panthers_vs_pittsburgh_steelers_game_highlights",
+                    "trackingName": "NFL_One-Play (Carolina Panthers vs. Pittsburgh Steelers Game Highlights) 2026/12/27 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/7e427df4-790e-421b-968c-823f92e0c74e"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50894926"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7e427df4-790e-421b-968c-823f92e0c74e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50894926"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7e427df4-790e-421b-968c-823f92e0c74e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7e427df4-790e-421b-968c-823f92e0c74e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/7e427df4-790e-421b-968c-823f92e0c74e/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50894926&videoDSI=f2a302cb8c5a7"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=f2a302cb8c5a7"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
           "highlights": [
             {
               "id": 50894926,
@@ -9397,116 +9576,6 @@
                 "trackingId": "dm_20261227_NFL_carolina_panthers_vs_pittsburgh_steelers_game_highlights",
                 "trackingName": "NFL_One-Play (Carolina Panthers vs. Pittsburgh Steelers Game Highlights) 2026/12/27 ESHEET"
               }
-            }
-          ],
-          "headlines": [
-            {
-              "type": "Recap",
-              "description": "— The Carolina Panthers defense spent most of the past two months largely doing just enough to get by while Bryce Young and the offense powered them to a second straight NFC South title.",
-              "shortLinkText": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory",
-              "video": [
-                {
-                  "id": 50894926,
-                  "source": "espn",
-                  "headline": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights",
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.jpg",
-                  "duration": 66,
-                  "tracking": {
-                    "coverageType": "Final Game Highlight",
-                    "leagueName": "NFL",
-                    "program": "espnnfl",
-                    "sportName": "football",
-                    "trackingId": "dm_20261227_NFL_carolina_panthers_vs_pittsburgh_steelers_game_highlights",
-                    "trackingName": "NFL_One-Play (Carolina Panthers vs. Pittsburgh Steelers Game Highlights) 2026/12/27 ESHEET"
-                  },
-                  "deviceRestrictions": {
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/7e427df4-790e-421b-968c-823f92e0c74e"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50894926"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7e427df4-790e-421b-968c-823f92e0c74e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50894926"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7e427df4-790e-421b-968c-823f92e0c74e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7e427df4-790e-421b-968c-823f92e0c74e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4",
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8",
-                        "9x16": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
-                        },
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
-                        },
-                        "cmaf": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8",
-                          "9x16": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
-                          },
-                          "cmb": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
-                          }
-                        },
-                        "cmb": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
-                        },
-                        "shield": {
-                          "href": "https://watch.auth.api.espn.com/video/auth/media/7e427df4-790e-421b-968c-823f92e0c74e/asset"
-                        }
-                      },
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
-                      }
-                    },
-                    "sportscenter": {
-                      "href": "sportscenter://x-callback-url/showVideo?videoID=50894926&videoDSI=f2a302cb8c5a7"
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
-                        "dsi": {
-                          "href": "https://www.espn.com/video/clip?id=f2a302cb8c5a7"
-                        }
-                      }
-                    }
-                  }
-                }
-              ]
             }
           ]
         }
@@ -10948,116 +11017,6 @@
               "region": "us"
             }
           ],
-          "headlines": [
-            {
-              "type": "Recap",
-              "description": "— Facing fourth-and-2 at the Titans 40-yard line late in the fourth quarter, Las Vegas Raiders coach Klint Kubiak put the game in the hands of rookie quarterback Fernando Mendoza.",
-              "shortLinkText": "Fernando Mendoza throws for 241 yards and Raiders beat Titans 16-10",
-              "video": [
-                {
-                  "id": 50896030,
-                  "source": "espn",
-                  "headline": "Tennessee Titans vs. Las Vegas Raiders: Game Highlights",
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.jpg",
-                  "duration": 41,
-                  "tracking": {
-                    "coverageType": "Final Game Highlight",
-                    "leagueName": "NFL",
-                    "program": "espnnfl",
-                    "sportName": "football",
-                    "trackingId": "dm_20261227_NFL_tennessee_titans_vs_las_vegas_raiders_game_highlights",
-                    "trackingName": "NFL_One-Play (Tennessee Titans vs. Las Vegas Raiders: Game Highlights) 2026/12/27 ESHEET"
-                  },
-                  "deviceRestrictions": {
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/499c18d5-e243-40db-aa4d-d0b42e728b2f"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50896030"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/499c18d5-e243-40db-aa4d-d0b42e728b2f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50896030/game-highlights",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50896030"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/499c18d5-e243-40db-aa4d-d0b42e728b2f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50896030/game-highlights"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/499c18d5-e243-40db-aa4d-d0b42e728b2f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50896030/game-highlights"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.mp4",
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8",
-                        "9x16": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8"
-                        },
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8"
-                        },
-                        "cmaf": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8",
-                          "9x16": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8"
-                          },
-                          "cmb": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8"
-                          }
-                        },
-                        "cmb": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8"
-                        },
-                        "shield": {
-                          "href": "https://watch.auth.api.espn.com/video/auth/media/499c18d5-e243-40db-aa4d-d0b42e728b2f/asset"
-                        }
-                      },
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.mp4"
-                      }
-                    },
-                    "sportscenter": {
-                      "href": "sportscenter://x-callback-url/showVideo?videoID=50896030&videoDSI=4349be8ffb2dd"
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50896030/game-highlights",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50896030/game-highlights",
-                        "dsi": {
-                          "href": "https://www.espn.com/video/clip?id=4349be8ffb2dd"
-                        }
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ],
           "highlights": [
             {
               "id": 50896030,
@@ -11171,6 +11130,116 @@
                 "trackingId": "dm_20261227_NFL_tennessee_titans_vs_las_vegas_raiders_game_highlights",
                 "trackingName": "NFL_One-Play (Tennessee Titans vs. Las Vegas Raiders: Game Highlights) 2026/12/27 ESHEET"
               }
+            }
+          ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— Facing fourth-and-2 at the Titans 40-yard line late in the fourth quarter, Las Vegas Raiders coach Klint Kubiak put the game in the hands of rookie quarterback Fernando Mendoza.",
+              "shortLinkText": "Fernando Mendoza throws for 241 yards and Raiders beat Titans 16-10",
+              "video": [
+                {
+                  "id": 50896030,
+                  "source": "espn",
+                  "headline": "Tennessee Titans vs. Las Vegas Raiders: Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.jpg",
+                  "duration": 41,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NFL",
+                    "program": "espnnfl",
+                    "sportName": "football",
+                    "trackingId": "dm_20261227_NFL_tennessee_titans_vs_las_vegas_raiders_game_highlights",
+                    "trackingName": "NFL_One-Play (Tennessee Titans vs. Las Vegas Raiders: Game Highlights) 2026/12/27 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/499c18d5-e243-40db-aa4d-d0b42e728b2f"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50896030"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/499c18d5-e243-40db-aa4d-d0b42e728b2f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50896030/game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50896030"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/499c18d5-e243-40db-aa4d-d0b42e728b2f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50896030/game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/499c18d5-e243-40db-aa4d-d0b42e728b2f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50896030/game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/499c18d5-e243-40db-aa4d-d0b42e728b2f/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50896030&videoDSI=4349be8ffb2dd"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50896030/game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50896030/game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=4349be8ffb2dd"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
             }
           ]
         }

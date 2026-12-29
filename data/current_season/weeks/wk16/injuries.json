@@ -1,6 +1,6 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-28T11:03:35.397Z",
+ "fetchedAt": "2026-12-29T00:05:16.811Z",
  "week": 16,
  "players": [
   {
@@ -26,6 +26,14 @@
    "team": "BUF",
    "status": "Questionable",
    "bodyPart": "Knee"
+  },
+  {
+   "sleeperId": "6865",
+   "name": "Colby Parkinson",
+   "pos": "te",
+   "team": "LAR",
+   "status": "Questionable",
+   "bodyPart": "Hip"
   },
   {
    "sleeperId": "10236",
@@ -132,6 +140,14 @@
    "bodyPart": "Head"
   },
   {
+   "sleeperId": "8161",
+   "name": "Malik Willis",
+   "pos": "qb",
+   "team": "MIA",
+   "status": "Out",
+   "bodyPart": "Abdomen"
+  },
+  {
    "sleeperId": "10871",
    "name": "Luke Schoonmaker",
    "pos": "te",
@@ -146,22 +162,6 @@
    "team": "SF",
    "status": "PUP",
    "bodyPart": "Pectoral"
-  },
-  {
-   "sleeperId": "8205",
-   "name": "Isiah Pacheco",
-   "pos": "rb",
-   "team": "DET",
-   "status": "Questionable",
-   "bodyPart": "Ankle"
-  },
-  {
-   "sleeperId": "7547",
-   "name": "Amon-Ra St. Brown",
-   "pos": "wr",
-   "team": "DET",
-   "status": "Questionable",
-   "bodyPart": "Ribs"
   },
   {
    "sleeperId": "6918",
@@ -474,6 +474,14 @@
    "team": "IND",
    "status": "IR",
    "bodyPart": "Hamstring"
+  },
+  {
+   "sleeperId": "8205",
+   "name": "Isiah Pacheco",
+   "pos": "rb",
+   "team": "DET",
+   "status": "Questionable",
+   "bodyPart": "Ankle"
   },
   {
    "sleeperId": "8110",
