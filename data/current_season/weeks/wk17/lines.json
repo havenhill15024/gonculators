@@ -995,8 +995,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $265",
-              "numberAvailable": 1723,
+              "summary": "Tickets as low as $272",
+              "numberAvailable": 1551,
               "links": [
                 {
                   "href": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-1-2026/production/6488960?wsUser=717"
@@ -1030,7 +1030,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -1046,11 +1046,11 @@
                     ]
                   }
                 ],
-                "displayName": "Draft Kings"
+                "displayName": "DraftKings"
               },
-              "details": "CIN -8.5",
+              "details": "CIN -10.5",
               "overUnder": 51.5,
-              "spread": -8.5,
+              "spread": -10.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -1082,14 +1082,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-465",
+                    "odds": "-516",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118117%3Foutcomes%3D0ML84695550_1",
                       "text": "Home Bet",
@@ -1114,14 +1114,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+360",
+                    "odds": "+394",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118117%3Foutcomes%3D0ML84695550_3",
                       "text": "Away Bet",
@@ -1150,8 +1150,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-8.5",
-                    "odds": "-105",
+                    "line": "-10.5",
+                    "odds": "-110",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1159,7 +1159,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118117%3Foutcomes%3D0HC84695550N850_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118117%3Foutcomes%3D0HC84695550N1050_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -1172,7 +1172,7 @@
                           "gameId": 401873156,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:CIN-8.5"
+                          "betDetails": "Spread:CIN-10.5"
                         }
                       }
                     }
@@ -1184,8 +1184,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+8.5",
-                    "odds": "-115",
+                    "line": "+10.5",
+                    "odds": "-109",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -1193,7 +1193,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118117%3Foutcomes%3D0HC84695550P850_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118117%3Foutcomes%3D0HC84695550P1050_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -1206,7 +1206,7 @@
                           "gameId": 401873156,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:BAL+8.5"
+                          "betDetails": "Spread:BAL+10.5"
                         }
                       }
                     }
@@ -1346,16 +1346,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Mostly cloudy",
-        "temperature": 34,
-        "highTemperature": 34,
-        "conditionId": "38",
+        "displayValue": "Partly cloudy",
+        "temperature": 32,
+        "highTemperature": 32,
+        "conditionId": "35",
         "link": {
           "language": "en-US",
           "rel": [
             "45202"
           ],
-          "href": "http://www.accuweather.com/en/us/paycor-stadium-oh/45212/hourly-weather-forecast/53622_poi?day=3&hbhhour=20&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/paycor-stadium-oh/45212/hourly-weather-forecast/53622_poi?day=2&hbhhour=20&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -2076,8 +2076,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $197",
-              "numberAvailable": 1101,
+              "summary": "Tickets as low as $182",
+              "numberAvailable": 1134,
               "links": [
                 {
                   "href": "https://www.vividseats.com/jacksonville-jaguars-tickets-jacksonville-everbank-stadium-3-7-2026/production/6490168?wsUser=717"
@@ -2111,7 +2111,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -2128,9 +2128,9 @@
                   }
                 ]
               },
-              "details": "JAX -7",
-              "overUnder": 45.5,
-              "spread": -7,
+              "details": "JAX -6.5",
+              "overUnder": 43.5,
+              "spread": -6.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -2162,14 +2162,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-304",
+                    "odds": "-293",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118256%3Foutcomes%3D0ML84695699_1",
                       "text": "Home Bet",
@@ -2194,14 +2194,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+248",
+                    "odds": "+239",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118256%3Foutcomes%3D0ML84695699_3",
                       "text": "Away Bet",
@@ -2230,8 +2230,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-7",
-                    "odds": "-104",
+                    "line": "-6.5",
+                    "odds": "-110",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2239,7 +2239,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118256%3Foutcomes%3D0HC84695699N700_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118256%3Foutcomes%3D0HC84695699N650_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -2252,7 +2252,7 @@
                           "gameId": 401873160,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:JAX-7"
+                          "betDetails": "Spread:JAX-6.5"
                         }
                       }
                     }
@@ -2264,8 +2264,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+7",
-                    "odds": "-115",
+                    "line": "+6.5",
+                    "odds": "-109",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2273,7 +2273,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118256%3Foutcomes%3D0HC84695699P700_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118256%3Foutcomes%3D0HC84695699P650_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -2286,7 +2286,7 @@
                           "gameId": 401873160,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:WSH+7"
+                          "betDetails": "Spread:WSH+6.5"
                         }
                       }
                     }
@@ -2302,8 +2302,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o45.5",
-                    "odds": "-112",
+                    "line": "o43.5",
+                    "odds": "-111",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2311,7 +2311,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118256%3Foutcomes%3D0OU84695699O4550_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118256%3Foutcomes%3D0OU84695699O4350_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -2324,7 +2324,7 @@
                           "gameId": 401873160,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:45.5"
+                          "betDetails": "Over:43.5"
                         }
                       }
                     }
@@ -2336,8 +2336,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u45.5",
-                    "odds": "-107",
+                    "line": "u43.5",
+                    "odds": "-108",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -2345,7 +2345,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118256%3Foutcomes%3D0OU84695699U4550_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118256%3Foutcomes%3D0OU84695699U4350_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -2358,7 +2358,7 @@
                           "gameId": 401873160,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:45.5"
+                          "betDetails": "Under:43.5"
                         }
                       }
                     }
@@ -2427,15 +2427,15 @@
       ],
       "weather": {
         "displayValue": "Mostly sunny",
-        "temperature": 67,
-        "highTemperature": 67,
+        "temperature": 64,
+        "highTemperature": 64,
         "conditionId": "2",
         "link": {
           "language": "en-US",
           "rel": [
             "32202"
           ],
-          "href": "http://www.accuweather.com/en/us/everbank-stadium-fl/32202/hourly-weather-forecast/53553_poi?day=5&hbhhour=16&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/everbank-stadium-fl/32202/hourly-weather-forecast/53553_poi?day=4&hbhhour=16&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -3156,8 +3156,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $54",
-              "numberAvailable": 4090,
+              "summary": "Tickets as low as $53",
+              "numberAvailable": 3763,
               "links": [
                 {
                   "href": "https://www.vividseats.com/los-angeles-chargers-tickets-inglewood-sofi-stadium-3-2-2026/production/6491352?wsUser=717"
@@ -3191,7 +3191,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -3208,9 +3208,9 @@
                   }
                 ]
               },
-              "details": "KC -7",
+              "details": "KC -7.5",
               "overUnder": 43.5,
-              "spread": 7,
+              "spread": 7.5,
               "awayTeamOdds": {
                 "favorite": true,
                 "underdog": false,
@@ -3242,14 +3242,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+271",
+                    "odds": "+310",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118150%3Foutcomes%3D0ML84695583_1",
                       "text": "Home Bet",
@@ -3274,14 +3274,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-337",
+                    "odds": "-391",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118150%3Foutcomes%3D0ML84695583_3",
                       "text": "Away Bet",
@@ -3310,7 +3310,7 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "+7",
+                    "line": "+7.5",
                     "odds": "-113",
                     "link": {
                       "language": "en-US",
@@ -3319,7 +3319,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118150%3Foutcomes%3D0HC84695583P700_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118150%3Foutcomes%3D0HC84695583P750_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -3332,7 +3332,7 @@
                           "gameId": 401873158,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:LAC+7"
+                          "betDetails": "Spread:LAC+7.5"
                         }
                       }
                     }
@@ -3344,8 +3344,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "-7",
-                    "odds": "-107",
+                    "line": "-7.5",
+                    "odds": "-106",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3353,7 +3353,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118150%3Foutcomes%3D0HC84695583N700_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118150%3Foutcomes%3D0HC84695583N750_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -3366,7 +3366,7 @@
                           "gameId": 401873158,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:KC-7"
+                          "betDetails": "Spread:KC-7.5"
                         }
                       }
                     }
@@ -3383,7 +3383,7 @@
                 "over": {
                   "close": {
                     "line": "o43.5",
-                    "odds": "-107",
+                    "odds": "-106",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3417,7 +3417,7 @@
                 "under": {
                   "close": {
                     "line": "u43.5",
-                    "odds": "-113",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -3506,16 +3506,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Mostly clear",
-        "temperature": 62,
-        "highTemperature": 62,
-        "conditionId": "34",
+        "displayValue": "Intermittent clouds",
+        "temperature": 60,
+        "highTemperature": 60,
+        "conditionId": "36",
         "link": {
           "language": "en-US",
           "rel": [
             "90301"
           ],
-          "href": "http://www.accuweather.com/en/us/sofi-stadium-ca/90301/hourly-weather-forecast/209205_poi?day=5&hbhhour=17&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/sofi-stadium-ca/90301/hourly-weather-forecast/209205_poi?day=4&hbhhour=17&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -3753,13 +3753,13 @@
                   "abbreviation": "RYDS",
                   "leaders": [
                     {
-                      "displayValue": "72 CAR, 276 YDS, 4 TD",
-                      "value": 276,
+                      "displayValue": "258 CAR, 1219 YDS, 7 TD",
+                      "value": 1219,
                       "athlete": {
-                        "id": "4241474",
-                        "fullName": "Brian Robinson Jr.",
-                        "displayName": "Brian Robinson Jr.",
-                        "shortName": "B. Robinson Jr.",
+                        "id": "4430807",
+                        "fullName": "Bijan Robinson",
+                        "displayName": "Bijan Robinson",
+                        "shortName": "B. Robinson",
                         "links": [
                           {
                             "rel": [
@@ -3767,11 +3767,11 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4241474/brian-robinson-jr"
+                            "href": "https://www.espn.com/nfl/player/_/id/4430807/bijan-robinson"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241474.png",
-                        "jersey": "15",
+                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430807.png",
+                        "jersey": "7",
                         "position": {
                           "abbreviation": "RB"
                         },
@@ -3793,13 +3793,13 @@
                   "abbreviation": "RECYDS",
                   "leaders": [
                     {
-                      "displayValue": "29 REC, 580 YDS, 3 TD",
-                      "value": 580,
+                      "displayValue": "72 REC, 1123 YDS, 3 TD",
+                      "value": 1123,
                       "athlete": {
-                        "id": "4361409",
-                        "fullName": "Jahan Dotson",
-                        "displayName": "Jahan Dotson",
-                        "shortName": "J. Dotson",
+                        "id": "4426502",
+                        "fullName": "Drake London",
+                        "displayName": "Drake London",
+                        "shortName": "D. London",
                         "links": [
                           {
                             "rel": [
@@ -3807,11 +3807,11 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4361409/jahan-dotson"
+                            "href": "https://www.espn.com/nfl/player/_/id/4426502/drake-london"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361409.png",
-                        "jersey": "4",
+                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426502.png",
+                        "jersey": "5",
                         "position": {
                           "abbreviation": "WR"
                         },
@@ -4152,13 +4152,13 @@
               "abbreviation": "RYDS",
               "leaders": [
                 {
-                  "displayValue": "121 CAR, 506 YDS, 2 TD",
-                  "value": 506,
+                  "displayValue": "258 CAR, 1219 YDS, 7 TD",
+                  "value": 1219,
                   "athlete": {
-                    "id": "4239996",
-                    "fullName": "Travis Etienne Jr.",
-                    "displayName": "Travis Etienne Jr.",
-                    "shortName": "T. Etienne Jr.",
+                    "id": "4430807",
+                    "fullName": "Bijan Robinson",
+                    "displayName": "Bijan Robinson",
+                    "shortName": "B. Robinson",
                     "links": [
                       {
                         "rel": [
@@ -4166,21 +4166,21 @@
                           "desktop",
                           "athlete"
                         ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4239996/travis-etienne-jr"
+                        "href": "https://www.espn.com/nfl/player/_/id/4430807/bijan-robinson"
                       }
                     ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239996.png",
-                    "jersey": "3",
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430807.png",
+                    "jersey": "7",
                     "position": {
                       "abbreviation": "RB"
                     },
                     "team": {
-                      "id": "18"
+                      "id": "1"
                     },
                     "active": true
                   },
                   "team": {
-                    "id": "18"
+                    "id": "1"
                   }
                 }
               ]
@@ -4236,8 +4236,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $58",
-              "numberAvailable": 4062,
+              "summary": "Tickets as low as $54",
+              "numberAvailable": 3628,
               "links": [
                 {
                   "href": "https://www.vividseats.com/atlanta-falcons-tickets-atlanta-mercedes-benz-stadium-3-2-2026/production/6487101?wsUser=717"
@@ -4271,7 +4271,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -4322,14 +4322,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+134",
+                    "odds": "+130",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118060%3Foutcomes%3D0ML84695493_1",
                       "text": "Home Bet",
@@ -4354,14 +4354,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-159",
+                    "odds": "-154",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118060%3Foutcomes%3D0ML84695493_3",
                       "text": "Away Bet",
@@ -4391,7 +4391,7 @@
                 "home": {
                   "close": {
                     "line": "+3",
-                    "odds": "-110",
+                    "odds": "-112",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -4425,7 +4425,7 @@
                 "away": {
                   "close": {
                     "line": "-3",
-                    "odds": "-109",
+                    "odds": "-107",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -4586,16 +4586,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Mostly sunny",
-        "temperature": 54,
-        "highTemperature": 54,
-        "conditionId": "2",
+        "displayValue": "Hazy sunshine",
+        "temperature": 52,
+        "highTemperature": 52,
+        "conditionId": "5",
         "link": {
           "language": "en-US",
           "rel": [
             "30313"
           ],
-          "href": "http://www.accuweather.com/en/us/mercedes-benz-stadium-ga/30303/hourly-weather-forecast/17252_poi?day=6&hbhhour=13&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/mercedes-benz-stadium-ga/30303/hourly-weather-forecast/17252_poi?day=5&hbhhour=13&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -5316,8 +5316,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $37",
-              "numberAvailable": 7826,
+              "summary": "Tickets as low as $36",
+              "numberAvailable": 7450,
               "links": [
                 {
                   "href": "https://www.vividseats.com/cleveland-browns-tickets-cleveland-huntington-bank-field-3-5-2026/production/6489430?wsUser=717"
@@ -5351,7 +5351,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -5402,14 +5402,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-227",
+                    "odds": "-228",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118098%3Foutcomes%3D0ML84695531_1",
                       "text": "Home Bet",
@@ -5441,7 +5441,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118098%3Foutcomes%3D0ML84695531_3",
                       "text": "Away Bet",
@@ -5543,7 +5543,7 @@
                 "over": {
                   "close": {
                     "line": "o40.5",
-                    "odds": "-107",
+                    "odds": "-115",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -5577,7 +5577,7 @@
                 "under": {
                   "close": {
                     "line": "u40.5",
-                    "odds": "-112",
+                    "odds": "-104",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -5666,16 +5666,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Partly sunny",
+        "displayValue": "Mostly sunny",
         "temperature": 40,
         "highTemperature": 40,
-        "conditionId": "3",
+        "conditionId": "2",
         "link": {
           "language": "en-US",
           "rel": [
             "44114"
           ],
-          "href": "http://www.accuweather.com/en/us/huntington-bank-field-oh/44113/hourly-weather-forecast/41494_poi?day=6&hbhhour=13&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/huntington-bank-field-oh/44113/hourly-weather-forecast/41494_poi?day=5&hbhhour=13&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -6124,13 +6124,13 @@
                   "abbreviation": "PYDS",
                   "leaders": [
                     {
-                      "displayValue": "160/275, 2075 YDS, 9 TD, 6 INT",
-                      "value": 2075,
+                      "displayValue": "98/171, 1054 YDS, 8 TD, 6 INT",
+                      "value": 1054,
                       "athlete": {
-                        "id": "4433970",
-                        "fullName": "J.J. McCarthy",
-                        "displayName": "J.J. McCarthy",
-                        "shortName": "J.J. McCarthy",
+                        "id": "2969939",
+                        "fullName": "Jameis Winston",
+                        "displayName": "Jameis Winston",
+                        "shortName": "J. Winston",
                         "links": [
                           {
                             "rel": [
@@ -6138,11 +6138,11 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy"
+                            "href": "https://www.espn.com/nfl/player/_/id/2969939/jameis-winston"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4433970.png",
-                        "jersey": "18",
+                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2969939.png",
+                        "jersey": "19",
                         "position": {
                           "abbreviation": "QB"
                         },
@@ -6396,8 +6396,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $30",
-              "numberAvailable": 6914,
+              "summary": "Tickets as low as $25",
+              "numberAvailable": 6367,
               "links": [
                 {
                   "href": "https://www.vividseats.com/dallas-cowboys-tickets-arlington-att-stadium-3-3-2026/production/6489518?wsUser=717"
@@ -6431,7 +6431,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -6448,9 +6448,9 @@
                   }
                 ]
               },
-              "details": "DAL -3",
+              "details": "DAL -3.5",
               "overUnder": 53.5,
-              "spread": -3,
+              "spread": -3.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -6482,14 +6482,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-159",
+                    "odds": "-184",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118125%3Foutcomes%3D0ML84695558_1",
                       "text": "Home Bet",
@@ -6514,14 +6514,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+134",
+                    "odds": "+155",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118125%3Foutcomes%3D0ML84695558_3",
                       "text": "Away Bet",
@@ -6550,8 +6550,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-3",
-                    "odds": "-110",
+                    "line": "-3.5",
+                    "odds": "-107",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -6559,7 +6559,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118125%3Foutcomes%3D0HC84695558N300_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118125%3Foutcomes%3D0HC84695558N350_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -6572,7 +6572,7 @@
                           "gameId": 401873165,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:DAL-3"
+                          "betDetails": "Spread:DAL-3.5"
                         }
                       }
                     }
@@ -6584,8 +6584,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+3",
-                    "odds": "-109",
+                    "line": "+3.5",
+                    "odds": "-112",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -6593,7 +6593,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118125%3Foutcomes%3D0HC84695558P300_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118125%3Foutcomes%3D0HC84695558P350_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -6606,7 +6606,7 @@
                           "gameId": 401873165,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:NYG+3"
+                          "betDetails": "Spread:NYG+3.5"
                         }
                       }
                     }
@@ -6746,16 +6746,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Intermittent clouds",
+        "displayValue": "Rain",
         "temperature": 64,
         "highTemperature": 64,
-        "conditionId": "4",
+        "conditionId": "18",
         "link": {
           "language": "en-US",
           "rel": [
             "76011"
           ],
-          "href": "http://www.accuweather.com/en/us/at-t-stadium-tx/76010/hourly-weather-forecast/53644_poi?day=6&hbhhour=12&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/at-t-stadium-tx/76010/hourly-weather-forecast/53644_poi?day=5&hbhhour=12&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -7033,13 +7033,13 @@
                   "abbreviation": "RECYDS",
                   "leaders": [
                     {
-                      "displayValue": "38 REC, 519 YDS, 4 TD",
-                      "value": 519,
+                      "displayValue": "59 REC, 932 YDS, 4 TD",
+                      "value": 932,
                       "athlete": {
-                        "id": "4883647",
-                        "fullName": "Elic Ayomanor",
-                        "displayName": "Elic Ayomanor",
-                        "shortName": "E. Ayomanor",
+                        "id": "4871023",
+                        "fullName": "Carnell Tate",
+                        "displayName": "Carnell Tate",
+                        "shortName": "C. Tate",
                         "links": [
                           {
                             "rel": [
@@ -7047,11 +7047,11 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4883647/elic-ayomanor"
+                            "href": "https://www.espn.com/nfl/player/_/id/4871023/carnell-tate"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4883647.png",
-                        "jersey": "5",
+                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4871023.png",
+                        "jersey": "14",
                         "position": {
                           "abbreviation": "WR"
                         },
@@ -7432,13 +7432,13 @@
               "abbreviation": "RECYDS",
               "leaders": [
                 {
-                  "displayValue": "56 REC, 734 YDS, 3 TD",
-                  "value": 734,
+                  "displayValue": "59 REC, 932 YDS, 4 TD",
+                  "value": 932,
                   "athlete": {
-                    "id": "4047650",
-                    "fullName": "DK Metcalf",
-                    "displayName": "DK Metcalf",
-                    "shortName": "D. Metcalf",
+                    "id": "4871023",
+                    "fullName": "Carnell Tate",
+                    "displayName": "Carnell Tate",
+                    "shortName": "C. Tate",
                     "links": [
                       {
                         "rel": [
@@ -7446,21 +7446,21 @@
                           "desktop",
                           "athlete"
                         ],
-                        "href": "https://www.espn.com/nfl/player/_/id/4047650/dk-metcalf"
+                        "href": "https://www.espn.com/nfl/player/_/id/4871023/carnell-tate"
                       }
                     ],
-                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4047650.png",
-                    "jersey": "4",
+                    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4871023.png",
+                    "jersey": "14",
                     "position": {
                       "abbreviation": "WR"
                     },
                     "team": {
-                      "id": "23"
+                      "id": "10"
                     },
                     "active": true
                   },
                   "team": {
-                    "id": "23"
+                    "id": "10"
                   }
                 }
               ]
@@ -7476,8 +7476,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $122",
-              "numberAvailable": 2077,
+              "summary": "Tickets as low as $106",
+              "numberAvailable": 2162,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tennessee-titans-tickets-nashville-nissan-stadium-3-5-2027/production/6493546?wsUser=717"
@@ -7523,7 +7523,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -7540,9 +7540,9 @@
                   }
                 ]
               },
-              "details": "PIT -1.5",
+              "details": "PIT -2.5",
               "overUnder": 37.5,
-              "spread": 1.5,
+              "spread": 2.5,
               "awayTeamOdds": {
                 "favorite": true,
                 "underdog": false,
@@ -7574,14 +7574,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+105",
+                    "odds": "+116",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118235%3Foutcomes%3D0ML84695678_1",
                       "text": "Home Bet",
@@ -7606,14 +7606,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-124",
+                    "odds": "-137",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118235%3Foutcomes%3D0ML84695678_3",
                       "text": "Away Bet",
@@ -7642,8 +7642,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "+1.5",
-                    "odds": "-112",
+                    "line": "+2.5",
+                    "odds": "-109",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -7651,7 +7651,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118235%3Foutcomes%3D0HC84695678P150_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118235%3Foutcomes%3D0HC84695678P250_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -7664,7 +7664,7 @@
                           "gameId": 401873166,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:TEN+1.5"
+                          "betDetails": "Spread:TEN+2.5"
                         }
                       }
                     }
@@ -7676,8 +7676,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "-1.5",
-                    "odds": "-107",
+                    "line": "-2.5",
+                    "odds": "-110",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -7685,7 +7685,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118235%3Foutcomes%3D0HC84695678N150_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118235%3Foutcomes%3D0HC84695678N250_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -7698,7 +7698,7 @@
                           "gameId": 401873166,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:PIT-1.5"
+                          "betDetails": "Spread:PIT-2.5"
                         }
                       }
                     }
@@ -7839,15 +7839,15 @@
       ],
       "weather": {
         "displayValue": "Hazy sunshine",
-        "temperature": 56,
-        "highTemperature": 56,
+        "temperature": 57,
+        "highTemperature": 57,
         "conditionId": "5",
         "link": {
           "language": "en-US",
           "rel": [
             "37213"
           ],
-          "href": "http://www.accuweather.com/en/us/nissan-stadium-tn/37219/hourly-weather-forecast/53638_poi?day=6&hbhhour=12&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/nissan-stadium-tn/37219/hourly-weather-forecast/53638_poi?day=5&hbhhour=12&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -8568,8 +8568,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $151",
-              "numberAvailable": 3884,
+              "summary": "Tickets as low as $150",
+              "numberAvailable": 3634,
               "links": [
                 {
                   "href": "https://www.vividseats.com/miami-dolphins-tickets-miami-gardens-hard-rock-stadium-3-1-2026/production/6492054?wsUser=717"
@@ -8603,7 +8603,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -8654,14 +8654,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+900",
+                    "odds": "+770",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118181%3Foutcomes%3D0ML84695614_1",
                       "text": "Home Bet",
@@ -8686,14 +8686,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-1600",
+                    "odds": "-1260",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118181%3Foutcomes%3D0ML84695614_3",
                       "text": "Away Bet",
@@ -8757,7 +8757,7 @@
                 "away": {
                   "close": {
                     "line": "-17.5",
-                    "odds": "-101",
+                    "odds": "-102",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -8918,16 +8918,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Mostly cloudy",
-        "temperature": 74,
-        "highTemperature": 74,
-        "conditionId": "6",
+        "displayValue": "Sunny",
+        "temperature": 75,
+        "highTemperature": 75,
+        "conditionId": "1",
         "link": {
           "language": "en-US",
           "rel": [
             "33056"
           ],
-          "href": "http://www.accuweather.com/en/us/hard-rock-stadium-fl/33056/hourly-weather-forecast/53559_poi?day=6&hbhhour=13&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/hard-rock-stadium-fl/33056/hourly-weather-forecast/53559_poi?day=5&hbhhour=13&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -9648,8 +9648,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $66",
-              "numberAvailable": 3350,
+              "summary": "Tickets as low as $65",
+              "numberAvailable": 3853,
               "links": [
                 {
                   "href": "https://www.vividseats.com/new-york-jets-tickets-east-rutherford-metlife-stadium-3-2-2027/production/6494597?wsUser=717"
@@ -9683,7 +9683,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -9734,14 +9734,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+175",
+                    "odds": "+171",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118201%3Foutcomes%3D0ML84695634_1",
                       "text": "Home Bet",
@@ -9766,14 +9766,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-210",
+                    "odds": "-204",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118201%3Foutcomes%3D0ML84695634_3",
                       "text": "Away Bet",
@@ -9999,15 +9999,15 @@
       ],
       "weather": {
         "displayValue": "Sunny",
-        "temperature": 40,
-        "highTemperature": 40,
+        "temperature": 39,
+        "highTemperature": 39,
         "conditionId": "1",
         "link": {
           "language": "en-US",
           "rel": [
             "07073"
           ],
-          "href": "http://www.accuweather.com/en/us/metlife-stadium-nj/07073/hourly-weather-forecast/52866_poi?day=6&hbhhour=13&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/metlife-stadium-nj/07073/hourly-weather-forecast/52866_poi?day=5&hbhhour=13&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -10728,8 +10728,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $51",
-              "numberAvailable": 5843,
+              "summary": "Tickets as low as $54",
+              "numberAvailable": 5801,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tampa-bay-buccaneers-tickets-tampa-raymond-james-stadium-3-6-2027/production/6496275?wsUser=717"
@@ -10763,7 +10763,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -10814,14 +10814,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+159",
+                    "odds": "+163",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118148%3Foutcomes%3D0ML84695581_1",
                       "text": "Home Bet",
@@ -10846,14 +10846,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-189",
+                    "odds": "-195",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118148%3Foutcomes%3D0ML84695581_3",
                       "text": "Away Bet",
@@ -10955,7 +10955,7 @@
                 "over": {
                   "close": {
                     "line": "o40.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -10989,7 +10989,7 @@
                 "under": {
                   "close": {
                     "line": "u40.5",
-                    "odds": "-109",
+                    "odds": "-115",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -11078,16 +11078,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Mostly sunny",
+        "displayValue": "Sunny",
         "temperature": 70,
         "highTemperature": 70,
-        "conditionId": "2",
+        "conditionId": "1",
         "link": {
           "language": "en-US",
           "rel": [
             "33607"
           ],
-          "href": "http://www.accuweather.com/en/us/raymond-james-stadium-fl/33602/hourly-weather-forecast/53558_poi?day=6&hbhhour=13&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/raymond-james-stadium-fl/33602/hourly-weather-forecast/53558_poi?day=5&hbhhour=13&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -11808,8 +11808,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $118",
-              "numberAvailable": 2956,
+              "summary": "Tickets as low as $113",
+              "numberAvailable": 2778,
               "links": [
                 {
                   "href": "https://www.vividseats.com/carolina-panthers-tickets-charlotte-bank-of-america-stadium-3-8-2026/production/6488727?wsUser=717"
@@ -11855,7 +11855,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -11872,9 +11872,9 @@
                   }
                 ]
               },
-              "details": "SEA -3",
+              "details": "SEA -3.5",
               "overUnder": 45.5,
-              "spread": 3,
+              "spread": 3.5,
               "awayTeamOdds": {
                 "favorite": true,
                 "underdog": false,
@@ -11906,14 +11906,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+145",
+                    "odds": "+154",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118037%3Foutcomes%3D0ML84695470_1",
                       "text": "Home Bet",
@@ -11938,14 +11938,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-172",
+                    "odds": "-183",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118037%3Foutcomes%3D0ML84695470_3",
                       "text": "Away Bet",
@@ -11974,8 +11974,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "+3",
-                    "odds": "-101",
+                    "line": "+3.5",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -11983,7 +11983,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118037%3Foutcomes%3D0HC84695470P300_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118037%3Foutcomes%3D0HC84695470P350_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -11996,7 +11996,7 @@
                           "gameId": 401873167,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:CAR+3"
+                          "betDetails": "Spread:CAR+3.5"
                         }
                       }
                     }
@@ -12008,8 +12008,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "-3",
-                    "odds": "-118",
+                    "line": "-3.5",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -12017,7 +12017,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118037%3Foutcomes%3D0HC84695470N300_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118037%3Foutcomes%3D0HC84695470N350_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -12030,7 +12030,7 @@
                           "gameId": 401873167,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:SEA-3"
+                          "betDetails": "Spread:SEA-3.5"
                         }
                       }
                     }
@@ -12170,16 +12170,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Intermittent clouds",
-        "temperature": 49,
-        "highTemperature": 49,
-        "conditionId": "4",
+        "displayValue": "Mostly cloudy",
+        "temperature": 51,
+        "highTemperature": 51,
+        "conditionId": "6",
         "link": {
           "language": "en-US",
           "rel": [
             "28202"
           ],
-          "href": "http://www.accuweather.com/en/us/bank-of-america-stadium-nc/28202/hourly-weather-forecast/53601_poi?day=6&hbhhour=13&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/bank-of-america-stadium-nc/28202/hourly-weather-forecast/53601_poi?day=5&hbhhour=13&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -12377,13 +12377,13 @@
                   "abbreviation": "PYDS",
                   "leaders": [
                     {
-                      "displayValue": "39/72, 405 YDS, 2 TD, 6 INT",
-                      "value": 405,
+                      "displayValue": "32/51, 524 YDS, 4 TD, 3 INT",
+                      "value": 524,
                       "athlete": {
-                        "id": "4430841",
-                        "fullName": "Carson Beck",
-                        "displayName": "Carson Beck",
-                        "shortName": "C. Beck",
+                        "id": "4428512",
+                        "fullName": "Kedon Slovis",
+                        "displayName": "Kedon Slovis",
+                        "shortName": "K. Slovis",
                         "links": [
                           {
                             "rel": [
@@ -12391,11 +12391,11 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/nfl/player/_/id/4430841/carson-beck"
+                            "href": "https://www.espn.com/nfl/player/_/id/4428512/kedon-slovis"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430841.png",
-                        "jersey": "19",
+                        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428512.png",
+                        "jersey": "15",
                         "position": {
                           "abbreviation": "QB"
                         },
@@ -12900,8 +12900,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $102",
-              "numberAvailable": 1924,
+              "summary": "Tickets as low as $95",
+              "numberAvailable": 1857,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arizona-cardinals-tickets-glendale-state-farm-stadium-3-4-2026/production/6486979?wsUser=717"
@@ -12935,7 +12935,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -12952,9 +12952,9 @@
                   }
                 ]
               },
-              "details": "LV -5.5",
+              "details": "LV -6",
               "overUnder": 46.5,
-              "spread": 5.5,
+              "spread": 6,
               "awayTeamOdds": {
                 "favorite": true,
                 "underdog": false,
@@ -12986,14 +12986,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+223",
+                    "odds": "+221",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118126%3Foutcomes%3D0ML84695559_1",
                       "text": "Home Bet",
@@ -13018,14 +13018,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-272",
+                    "odds": "-269",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118126%3Foutcomes%3D0ML84695559_3",
                       "text": "Away Bet",
@@ -13054,8 +13054,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "+5.5",
-                    "odds": "-107",
+                    "line": "+6",
+                    "odds": "-112",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -13063,7 +13063,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118126%3Foutcomes%3D0HC84695559P550_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118126%3Foutcomes%3D0HC84695559P600_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -13076,7 +13076,7 @@
                           "gameId": 401873168,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:ARI+5.5"
+                          "betDetails": "Spread:ARI+6"
                         }
                       }
                     }
@@ -13088,8 +13088,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "-5.5",
-                    "odds": "-112",
+                    "line": "-6",
+                    "odds": "-107",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -13097,7 +13097,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118126%3Foutcomes%3D0HC84695559N550_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118126%3Foutcomes%3D0HC84695559N600_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -13110,7 +13110,7 @@
                           "gameId": 401873168,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:LV-5.5"
+                          "betDetails": "Spread:LV-6"
                         }
                       }
                     }
@@ -13250,16 +13250,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Partly sunny",
-        "temperature": 59,
-        "highTemperature": 59,
-        "conditionId": "3",
+        "displayValue": "Intermittent clouds",
+        "temperature": 60,
+        "highTemperature": 60,
+        "conditionId": "4",
         "link": {
           "language": "en-US",
           "rel": [
             "85305"
           ],
-          "href": "http://www.accuweather.com/en/us/state-farm-stadium-az/85301/hourly-weather-forecast/53536_poi?day=6&hbhhour=14&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/state-farm-stadium-az/85301/hourly-weather-forecast/53536_poi?day=5&hbhhour=14&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -13981,7 +13981,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $496",
-              "numberAvailable": 2364,
+              "numberAvailable": 2552,
               "links": [
                 {
                   "href": "https://www.vividseats.com/chicago-bears-tickets-chicago-soldier-field-3-1-2026/production/6488759?wsUser=717"
@@ -14015,7 +14015,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -14032,9 +14032,9 @@
                   }
                 ]
               },
-              "details": "CHI -4.5",
-              "overUnder": 51.5,
-              "spread": -4.5,
+              "details": "CHI -5.5",
+              "overUnder": 49.5,
+              "spread": -5.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -14066,14 +14066,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-217",
+                    "odds": "-226",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118227%3Foutcomes%3D0ML84695660_1",
                       "text": "Home Bet",
@@ -14098,14 +14098,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+180",
+                    "odds": "+188",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118227%3Foutcomes%3D0ML84695660_3",
                       "text": "Away Bet",
@@ -14134,8 +14134,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-4.5",
-                    "odds": "-112",
+                    "line": "-5.5",
+                    "odds": "-107",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14143,7 +14143,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118227%3Foutcomes%3D0HC84695660N450_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118227%3Foutcomes%3D0HC84695660N550_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -14156,7 +14156,7 @@
                           "gameId": 401873169,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:CHI-4.5"
+                          "betDetails": "Spread:CHI-5.5"
                         }
                       }
                     }
@@ -14168,8 +14168,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+4.5",
-                    "odds": "-107",
+                    "line": "+5.5",
+                    "odds": "-113",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14177,7 +14177,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118227%3Foutcomes%3D0HC84695660P450_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118227%3Foutcomes%3D0HC84695660P550_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -14190,7 +14190,7 @@
                           "gameId": 401873169,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:DET+4.5"
+                          "betDetails": "Spread:DET+5.5"
                         }
                       }
                     }
@@ -14206,8 +14206,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o51.5",
-                    "odds": "-103",
+                    "line": "o49.5",
+                    "odds": "-112",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14215,7 +14215,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118227%3Foutcomes%3D0OU84695660O5150_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118227%3Foutcomes%3D0OU84695660O4950_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -14228,7 +14228,7 @@
                           "gameId": 401873169,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:51.5"
+                          "betDetails": "Over:49.5"
                         }
                       }
                     }
@@ -14240,8 +14240,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u51.5",
-                    "odds": "-117",
+                    "line": "u49.5",
+                    "odds": "-107",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -14249,7 +14249,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118227%3Foutcomes%3D0OU84695660U5150_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118227%3Foutcomes%3D0OU84695660U4950_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -14262,7 +14262,7 @@
                           "gameId": 401873169,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:51.5"
+                          "betDetails": "Under:49.5"
                         }
                       }
                     }
@@ -14331,15 +14331,15 @@
       ],
       "weather": {
         "displayValue": "Hazy sunshine",
-        "temperature": 42,
-        "highTemperature": 42,
+        "temperature": 43,
+        "highTemperature": 43,
         "conditionId": "5",
         "link": {
           "language": "en-US",
           "rel": [
             "60605"
           ],
-          "href": "http://www.accuweather.com/en/us/soldier-field-il/60608/hourly-weather-forecast/18170_poi?day=6&hbhhour=15&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/soldier-field-il/60608/hourly-weather-forecast/18170_poi?day=5&hbhhour=15&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -15060,8 +15060,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $203",
-              "numberAvailable": 3804,
+              "summary": "Tickets as low as $148",
+              "numberAvailable": 3763,
               "links": [
                 {
                   "href": "https://www.vividseats.com/san-francisco-49ers-tickets-santa-clara-levis-stadium-3-6-2027/production/6495887?wsUser=717"
@@ -15095,7 +15095,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -15112,9 +15112,9 @@
                   }
                 ]
               },
-              "details": "SF -17.5",
-              "overUnder": 41.5,
-              "spread": -17.5,
+              "details": "SF -16.5",
+              "overUnder": 40.5,
+              "spread": -16.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -15146,14 +15146,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-1580",
+                    "odds": "-1520",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118059%3Foutcomes%3D0ML84695492_1",
                       "text": "Home Bet",
@@ -15178,14 +15178,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+900",
+                    "odds": "+880",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118059%3Foutcomes%3D0ML84695492_3",
                       "text": "Away Bet",
@@ -15214,8 +15214,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-17.5",
-                    "odds": "-103",
+                    "line": "-16.5",
+                    "odds": "-118",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -15223,7 +15223,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118059%3Foutcomes%3D0HC84695492N1750_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118059%3Foutcomes%3D0HC84695492N1650_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -15236,7 +15236,7 @@
                           "gameId": 401873170,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:SF-17.5"
+                          "betDetails": "Spread:SF-16.5"
                         }
                       }
                     }
@@ -15248,8 +15248,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+17.5",
-                    "odds": "-116",
+                    "line": "+16.5",
+                    "odds": "-101",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -15257,7 +15257,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118059%3Foutcomes%3D0HC84695492P1750_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118059%3Foutcomes%3D0HC84695492P1650_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -15270,7 +15270,7 @@
                           "gameId": 401873170,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:PHI+17.5"
+                          "betDetails": "Spread:PHI+16.5"
                         }
                       }
                     }
@@ -15286,8 +15286,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o41.5",
-                    "odds": "-109",
+                    "line": "o40.5",
+                    "odds": "-110",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -15295,7 +15295,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118059%3Foutcomes%3D0OU84695492O4150_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118059%3Foutcomes%3D0OU84695492O4050_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -15308,7 +15308,7 @@
                           "gameId": 401873170,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:41.5"
+                          "betDetails": "Over:40.5"
                         }
                       }
                     }
@@ -15320,8 +15320,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u41.5",
-                    "odds": "-110",
+                    "line": "u40.5",
+                    "odds": "-109",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -15329,7 +15329,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118059%3Foutcomes%3D0OU84695492U4150_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118059%3Foutcomes%3D0OU84695492U4050_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -15342,7 +15342,7 @@
                           "gameId": 401873170,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:41.5"
+                          "betDetails": "Under:40.5"
                         }
                       }
                     }
@@ -15411,15 +15411,15 @@
       ],
       "weather": {
         "displayValue": "Rain",
-        "temperature": 56,
-        "highTemperature": 56,
+        "temperature": 58,
+        "highTemperature": 58,
         "conditionId": "18",
         "link": {
           "language": "en-US",
           "rel": [
             "95054"
           ],
-          "href": "http://www.accuweather.com/en/us/levis-stadium-ca/95050/hourly-weather-forecast/53539_poi?day=6&hbhhour=13&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/levis-stadium-ca/95050/hourly-weather-forecast/53539_poi?day=5&hbhhour=13&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -16140,8 +16140,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $111",
-              "numberAvailable": 2533,
+              "summary": "Tickets as low as $100",
+              "numberAvailable": 2461,
               "links": [
                 {
                   "href": "https://www.vividseats.com/new-england-patriots-tickets-foxborough-gillette-stadium-3-2-2027/production/6492604?wsUser=717"
@@ -16175,7 +16175,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -16192,9 +16192,9 @@
                   }
                 ]
               },
-              "details": "DEN -3",
+              "details": "DEN -2.5",
               "overUnder": 38.5,
-              "spread": 3,
+              "spread": 2.5,
               "awayTeamOdds": {
                 "favorite": true,
                 "underdog": false,
@@ -16226,14 +16226,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+130",
+                    "odds": "+120",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118218%3Foutcomes%3D0ML84695651_1",
                       "text": "Home Bet",
@@ -16258,14 +16258,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-153",
+                    "odds": "-142",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118218%3Foutcomes%3D0ML84695651_3",
                       "text": "Away Bet",
@@ -16294,8 +16294,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "+3",
-                    "odds": "-110",
+                    "line": "+2.5",
+                    "odds": "-104",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -16303,7 +16303,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118218%3Foutcomes%3D0HC84695651P300_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118218%3Foutcomes%3D0HC84695651P250_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -16316,7 +16316,7 @@
                           "gameId": 401873157,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:NE+3"
+                          "betDetails": "Spread:NE+2.5"
                         }
                       }
                     }
@@ -16328,8 +16328,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "-3",
-                    "odds": "-109",
+                    "line": "-2.5",
+                    "odds": "-116",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -16337,7 +16337,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118218%3Foutcomes%3D0HC84695651N300_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118218%3Foutcomes%3D0HC84695651N250_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -16350,7 +16350,7 @@
                           "gameId": 401873157,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:DEN-3"
+                          "betDetails": "Spread:DEN-2.5"
                         }
                       }
                     }
@@ -16490,16 +16490,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Partly cloudy",
-        "temperature": 25,
-        "highTemperature": 25,
-        "conditionId": "35",
+        "displayValue": "Mostly clear",
+        "temperature": 28,
+        "highTemperature": 28,
+        "conditionId": "34",
         "link": {
           "language": "en-US",
           "rel": [
             "02035"
           ],
-          "href": "http://www.accuweather.com/en/us/gillette-stadium-ma/02035/hourly-weather-forecast/53587_poi?day=6&hbhhour=20&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/gillette-stadium-ma/02035/hourly-weather-forecast/53587_poi?day=5&hbhhour=20&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -17220,8 +17220,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $56",
-              "numberAvailable": 1871,
+              "summary": "Tickets as low as $50",
+              "numberAvailable": 1977,
               "links": [
                 {
                   "href": "https://www.vividseats.com/green-bay-packers-tickets-green-bay-lambeau-field-3-8-2026/production/6489962?wsUser=717"
@@ -17257,7 +17257,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -17275,7 +17275,7 @@
                 ]
               },
               "details": "GB -3.5",
-              "overUnder": 42.5,
+              "overUnder": 41.5,
               "spread": -3.5,
               "awayTeamOdds": {
                 "favorite": false,
@@ -17308,14 +17308,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-179",
+                    "odds": "-177",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118194%3Foutcomes%3D0ML84695627_1",
                       "text": "Home Bet",
@@ -17340,14 +17340,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+150",
+                    "odds": "+149",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118194%3Foutcomes%3D0ML84695627_3",
                       "text": "Away Bet",
@@ -17377,7 +17377,7 @@
                 "home": {
                   "close": {
                     "line": "-3.5",
-                    "odds": "-111",
+                    "odds": "-107",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -17411,7 +17411,7 @@
                 "away": {
                   "close": {
                     "line": "+3.5",
-                    "odds": "-108",
+                    "odds": "-112",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -17448,8 +17448,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o42.5",
-                    "odds": "-116",
+                    "line": "o41.5",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -17457,7 +17457,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118194%3Foutcomes%3D0OU84695627O4250_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118194%3Foutcomes%3D0OU84695627O4150_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -17470,7 +17470,7 @@
                           "gameId": 401873171,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:42.5"
+                          "betDetails": "Over:41.5"
                         }
                       }
                     }
@@ -17482,8 +17482,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u42.5",
-                    "odds": "-103",
+                    "line": "u41.5",
+                    "odds": "-106",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -17491,7 +17491,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118194%3Foutcomes%3D0OU84695627U4250_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118194%3Foutcomes%3D0OU84695627U4150_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -17504,7 +17504,7 @@
                           "gameId": 401873171,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:42.5"
+                          "betDetails": "Under:41.5"
                         }
                       }
                     }
@@ -17572,16 +17572,16 @@
         }
       ],
       "weather": {
-        "displayValue": "Cloudy",
+        "displayValue": "Showers",
         "temperature": 38,
         "highTemperature": 38,
-        "conditionId": "7",
+        "conditionId": "12",
         "link": {
           "language": "en-US",
           "rel": [
             "54304"
           ],
-          "href": "http://www.accuweather.com/en/us/lambeau-field-wi/54303/hourly-weather-forecast/29742_poi?day=7&hbhhour=19&lang=en-us",
+          "href": "http://www.accuweather.com/en/us/lambeau-field-wi/54303/hourly-weather-forecast/29742_poi?day=6&hbhhour=19&lang=en-us",
           "text": "Weather",
           "shortText": "Weather",
           "isExternal": true,
@@ -17606,7 +17606,7 @@
   ],
   "provider": {
     "id": "100",
-    "name": "Draft Kings",
+    "name": "DraftKings",
     "priority": 1,
     "logos": [
       {
@@ -17622,6 +17622,6 @@
         ]
       }
     ],
-    "displayName": "Draft Kings"
+    "displayName": "DraftKings"
   }
 }
