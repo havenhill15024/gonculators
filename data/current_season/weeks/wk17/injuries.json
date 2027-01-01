@@ -1,6 +1,6 @@
 {
  "source": "sleeper",
- "fetchedAt": "2026-12-31T23:59:17.506Z",
+ "fetchedAt": "2027-01-01T10:57:11.181Z",
  "week": 17,
  "players": [
   {
@@ -292,14 +292,6 @@
    "bodyPart": "Wrist"
   },
   {
-   "sleeperId": "11435",
-   "name": "Emanuel Wilson",
-   "pos": "rb",
-   "team": "SEA",
-   "status": "Questionable",
-   "bodyPart": "Shoulder"
-  },
-  {
    "sleeperId": "11729",
    "name": "Sione Vaki",
    "pos": "rb",
@@ -330,14 +322,6 @@
    "team": "PHI",
    "status": "Questionable",
    "bodyPart": "Knee"
-  },
-  {
-   "sleeperId": "4034",
-   "name": "Christian McCaffrey",
-   "pos": "rb",
-   "team": "SF",
-   "status": "Doubtful",
-   "bodyPart": "Abdomen"
   },
   {
    "sleeperId": "6865",
@@ -994,6 +978,14 @@
    "team": "NE",
    "status": "IR",
    "bodyPart": "Hamstring"
+  },
+  {
+   "sleeperId": "4034",
+   "name": "Christian McCaffrey",
+   "pos": "rb",
+   "team": "SF",
+   "status": "Doubtful",
+   "bodyPart": "Abdomen"
   },
   {
    "sleeperId": "6699",
